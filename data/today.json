@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "sites": [
     {
       "source": "microsoft",
       "sourceName": "Microsoft Design",
       "sourceUrl": "https://microsoft.design/",
-      "updatedAt": "2026-12-08T04:50:52.977Z",
+      "updatedAt": "2026-12-09T01:42:35.828Z",
       "updatedAtRelative": "刚刚",
       "items": [
         {
@@ -19,7 +19,7 @@
             "用户体验"
           ],
           "publishedAt": "2026-12-03T17:00:00.000Z",
-          "publishedAtRelative": "4天前"
+          "publishedAtRelative": "5天前"
         },
         {
           "id": "microsoft-002",
@@ -138,7 +138,7 @@
       "source": "google",
       "sourceName": "Google Design",
       "sourceUrl": "https://design.google/",
-      "updatedAt": "2026-12-08T04:50:55.569Z",
+      "updatedAt": "2026-12-09T01:42:38.358Z",
       "updatedAtRelative": "刚刚",
       "items": [
         {
@@ -172,11 +172,24 @@
       "source": "figma",
       "sourceName": "Figma",
       "sourceUrl": "https://www.figma.com",
-      "updatedAt": "2026-12-08T04:50:58.059Z",
+      "updatedAt": "2026-12-09T01:42:40.899Z",
       "updatedAtRelative": "刚刚",
       "items": [
         {
           "id": "figma-001",
+          "title": "Inside a Figma PM’s AI toolkit",
+          "url": "https://www.figma.com/blog/inside-a-figma-pms-ai-toolkit/",
+          "thumbnail": "",
+          "summary": "Figma Product Manager Ezra Mechaber shares how he uses AI to keep up with everyday work, and how his experiments became a shared toolkit for other PMs.",
+          "tags": [
+            "AI",
+            "工具"
+          ],
+          "publishedAt": "2026-12-08T16:00:00.000Z",
+          "publishedAtRelative": "9小时前"
+        },
+        {
+          "id": "figma-002",
           "title": "How to prevent drift in your design system",
           "url": "https://www.figma.com/blog/how-to-prevent-drift-in-your-design-system/",
           "thumbnail": "",
@@ -186,10 +199,10 @@
             "设计系统"
           ],
           "publishedAt": "2026-12-02T16:00:00.000Z",
-          "publishedAtRelative": "5天前"
+          "publishedAtRelative": "6天前"
         },
         {
-          "id": "figma-002",
+          "id": "figma-003",
           "title": "How we secure Figma’s multiplayer agent platform",
           "url": "https://www.figma.com/blog/how-we-secure-figmas-multiplayer-agent-platform/",
           "thumbnail": "",
@@ -199,18 +212,6 @@
             "AI"
           ],
           "publishedAt": "2026-12-01T16:00:00.000Z",
-          "publishedAtRelative": "6天前"
-        },
-        {
-          "id": "figma-003",
-          "title": "Australia is one of Figma’s most collaborative and AI-forward markets",
-          "url": "https://www.figma.com/blog/australia-team-collaboration-ai-adoption/",
-          "thumbnail": "",
-          "summary": "According to Figma’s new research, Australia is ahead of the global average on team collaboration and AI adoption. The quality of AI output is the next challenge.",
-          "tags": [
-            "AI"
-          ],
-          "publishedAt": "2026-11-30T16:00:00.000Z",
           "publishedAtRelative": "0个月前"
         },
         {
@@ -260,7 +261,7 @@
             "AI"
           ],
           "publishedAt": "2026-11-08T16:00:00.000Z",
-          "publishedAtRelative": "0个月前"
+          "publishedAtRelative": "1个月前"
         },
         {
           "id": "figma-008",
@@ -305,7 +306,7 @@
       "source": "anthropic",
       "sourceName": "Anthropic",
       "sourceUrl": "https://www.anthropic.com",
-      "updatedAt": "2026-12-08T04:51:02.605Z",
+      "updatedAt": "2026-12-09T01:42:45.842Z",
       "updatedAtRelative": "刚刚",
       "items": [
         {
@@ -319,7 +320,7 @@
             "AI"
           ],
           "publishedAt": "2026-12-04T16:00:00.000Z",
-          "publishedAtRelative": "3天前"
+          "publishedAtRelative": "4天前"
         },
         {
           "id": "anthropic-002",
@@ -331,7 +332,7 @@
             "Claude"
           ],
           "publishedAt": "2026-11-08T16:00:00.000Z",
-          "publishedAtRelative": "0个月前"
+          "publishedAtRelative": "1个月前"
         },
         {
           "id": "anthropic-003",
@@ -440,26 +441,51 @@
       "source": "openai",
       "sourceName": "Wired AI",
       "sourceUrl": "https://www.wired.com/tag/artificial-intelligence/",
-      "updatedAt": "2026-12-08T04:51:06.699Z",
+      "updatedAt": "2026-12-09T01:42:49.998Z",
       "updatedAtRelative": "刚刚",
       "items": [
         {
           "id": "openai-001",
           "title": "artificial intelligence",
-          "url": "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/",
+          "url": "https://www.wired.com/story/google-wants-ai-art-to-grow-up-and-hired-an-ex-apple-designer-to-lead-the-effort/",
           "thumbnail": "",
-          "summary": "<source media=\"(max-width: 767px)\" srcSet=\"https://media.wired.com/photos/6b12ed5d1894440aea0bcfeb/16:9/w_120,c_limit/GettyImages-1245691514.jpg 120w, https://media.wired.com/photos/6b12ed5d1894440aea0bcfeb/16:9/w_240,c_limit/GettyImages-1245691514.jpg 240w, https://media.wired.com/photos/6b12ed5d1894440aea0bcfeb/16:9/w_320,c_limit/GettyImages-1245691514.jpg 320w, https://media.wired.com/photos/6b12ed5d1894440aea0bcfeb/16:9/w_640,c_limit/GettyImages-1245691514.jpg 640w, https://media.wired.com/photos/6b12ed5d1894440aea0bcfeb/16:9/w_768,c_limit/GettyImages-1245691514.jpg 768w, https://media.wired.com/photos/6b12ed5d1894440aea0bcfeb/16:9/w_960,c_limit/GettyImages-1245691514.jpg 960w\" sizes=\"100vw\"/><source media=\"(min-width: 768px)\" srcSet=\"https://media.wired.com/photos/6b12ed5d1894440aea0bcfeb/3:2/w_120,c_limit/GettyImages-1245691514.jpg 120w, https://media.wired.com/photos/6b12ed5d1894440aea0bcfeb/3:2/w_240,c_limit/GettyImages-1245691514.jpg 240w, https://media.wired.com/photos/6b12ed5d1894440aea0bcfeb/3:2/w_320,c_limit/GettyImages-1245691514.jpg 320w, https://media.wired.com/photos/6b12ed5d1894440aea0bcfeb/3:2/w_640,c_limit/GettyImages-1245691514.jpg 640w, https://media.wired.com/photos/6b12ed5d1894440aea0bcfeb/3:2/w_768,c_limit/GettyImages-1245691514.jpg 768w, https://media.wired.com/photos/6b12ed5d1894440aea0bcfeb/3:2/w_960,c_limit/GettyImages-1245691514.jpg 960w, https://media.wired.com/photos/6b12ed5d1894440aea0bcfeb/3:2/w_1280,c_limit/GettyImages-1245691514.jpg 1280w\" sizes=\"100vw\"/><img alt=\"Tidal Is Building a Safe Haven From AI Music Slop\" class=\"ResponsiveImageContainer-dkeESL cQPiWi responsive-image__image\" src=\"https://media.wired.com/photos/6b12ed5d1894440aea0bcfeb/3:2/w_1280%2Cc_limit/GettyImages-1245691514.jpg\" data-src=\"https://media.wired.com/photos/6b12ed5d1894440aea0bcfeb/3:2/w_1280%2Cc_limit/GettyImages-1245691514.jpg\"/>GearTidal Is Building a Safe Haven From AI Music SlopBy Reece Rogers<source media=\"(max-width: 767px)\" srcSet=\"https://media.wired.com/photos/6b13160fca0103b386d88fa8/16:9/w_120,c_limit/Kernel-Panic-Bad-Messaging-AI-Panic-Security.jpg 120w, https://media.wired.com/photos/6b13160fca0103b386d88fa8/16:9/w_240,c_limit/Kernel-Panic-Bad-Messaging-AI-Panic-Security.jpg 240w, https://media.wired.com/photos/6b13160fca0103b386d88fa8/16:9/w_320,c_limit/Kernel-Panic-Bad-Messaging-AI-Panic-Security.jpg 320w, https://media.wired.com/photos/6b13160fca0103b386d88fa8/16:9/w_640,c_limit/Kernel-Panic-Bad-Messaging-AI-Panic-Security.jpg 640w, https://media.wired.com/photos/6b13160fca0103b386d88fa8/16:9/w_768,c_limit/Kernel-Panic-Bad-Messaging-AI-Panic-Security.jpg 768w, https://media.wired.com/photos/6b13160fca0103b386d88fa8/16:9/w_960,c_limit/Kernel-Panic-Bad-Messaging-AI-Panic-Security.jpg 960w\" sizes=\"100vw\"/><source media=\"(min-width: 768px)\" srcSet=\"https://media.wired.com/photos/6b13160fca0103b386d88fa8/3:2/w_120,c_limit/Kernel-Panic-Bad-Messaging-AI-Panic-Security.jpg 120w, https://media.wired.com/photos/6b13160fca0103b386d88fa8/3:2/w_240,c_limit/Kernel-Panic-Bad-Messaging-AI-Panic-Security.jpg 240w, https://media.wired.com/photos/6b13160fca0103b386d88fa8/3:2/w_320,c_limit/Kernel-Panic-Bad-Messaging-AI-Panic-Security.jpg 320w, https://media.wired.com/photos/6b13160fca0103b386d88fa8/3:2/w_640,c_limit/Kernel-Panic-Bad-Messaging-AI-Panic-Security.jpg 640w, https://media.wired.com/photos/6b13160fca0103b386d88fa8/3:2/w_768,c_limit/Kernel-Panic-Bad-Messaging-AI-Panic-Security.jpg 768w, https://media.wired.com/photos/6b13160fca0103b386d88fa8/3:2/w_960,c_limit/Kernel-Panic-Bad-Messaging-AI-Panic-Security.jpg 960w, https://media.wired.com/photos/6b13160fca0103b386d88fa8/3:2/w_1280,c_limit/Kernel-Panic-Bad-Messaging-AI-Panic-Security.jpg 1280w\" sizes=\"100vw\"/><img alt=\"Vagueposting Is Fueling Encryption Panic\" class=\"ResponsiveImageContainer-dkeESL cQPiWi responsive-image__image\" src=\"https://media.wired.com/photos/6b13160fca0103b386d88fa8/3:2/w_1280%2Cc_limit/Kernel-Panic-Bad-Messaging-AI-Panic-Security.jpg\" data-src=\"https://media.wired.com/photos/6b13160fca0103b386d88fa8/3:2/w_1280%2Cc_limit/Kernel-Panic-Bad-Messaging-AI-Panic-Security.jpg\"/>SecurityVagueposting Is Fueling Encryption PanicBy Lily Hay Newman<source media=\"(max-width: 767px)\" srcSet=\"https://media.wired.com/photos/6b129ae328b0476d76c8d5c7/16:9/w_120,c_limit/GettyImages-2244624735.jpg 120w, https://media.wired.com/photos/6b129ae328b0476d76c8d5c7/16:9/w_240,c_limit/GettyImages-2244624735.jpg 240w, https://media.wired.com/photos/6b129ae328b0476d76c8d5c7/16:9/w_320,c_limit/GettyImages-2244624735.jpg 320w, https://media.wired.com/photos/6b129ae328b0476d76c8d5c7/16:9/w_640,c_limit/GettyImages-2244624735.jpg 640w, https://media.wired.com/photos/6b129ae328b0476d76c8d5c7/16:9/w_768,c_limit/GettyImages-2244624735.jpg 768w, https://media.wired.com/photos/6b129ae328b0476d76c8d5c7/16:9/w_960,c_limit/GettyImages-2244624735.jpg 960w\" sizes=\"100vw\"/><source media=\"(min-width: 768px)\" srcSet=\"https://media.wired.com/photos/6b129ae328b0476d76c8d5c7/3:2/w_120,c_limit/GettyImages-2244624735.jpg 120w, https://media.wired.com/photos/6b129ae328b0476d76c8d5c7/3:2/w_240,c_limit/GettyImages-2244624735.jpg 240w, https://media.wired.com/photos/6b129ae328b0476d76c8d5c7/3:2/w_320,c_limit/GettyImages-2244624735.jpg 320w, https://media.wired.com/photos/6b129ae328b0476d76c8d5c7/3:2/w_640,c_limit/GettyImages-2244624735.jpg 640w, https://media.wired.com/photos/6b129ae328b0476d76c8d5c7/3:2/w_768,c_limit/GettyImages-2244624735.jpg 768w, https://media.wired.com/photos/6b129ae328b0476d76c8d5c7/3:2/w_960,c_limit/GettyImages-2244624735.jpg 960w, https://media.wired.com/photos/6b129ae328b0476d76c8d5c7/3:2/w_1280,c_limit/GettyImages-2244624735.jpg 1280w\" sizes=\"100vw\"/><img alt=\"AI Toys Are Facing Extinction This Christmas\" class=\"ResponsiveImageContainer-dkeESL cQPiWi responsive-image__image\" src=\"https://media.wired.com/photos/6b129ae328b0476d76c8d5c7/3:2/w_1280%2Cc_limit/GettyImages-2244624735.jpg\" data-src=\"https://media.wired.com/photos/6b129ae328b0476d76c8d5c7/3:2/w_1280%2Cc_limit/GettyImages-2244624735.jpg\"/>GearAI Toys Are Facing Extinction This ChristmasBy Sophie Charara<source media=\"(max-width: 767px)\" srcSet=\"https://media.wired.com/photos/6b044bb153bb4d55d8bfbeda/16:9/w_120,c_limit/112326-AI%20Math%20Error.jpg 120w, https://media.wired.com/photos/6b044bb153bb4d55d8bfbeda/16:9/w_240,c_limit/112326-AI%20Math%20Error.jpg 240w, https://media.wired.com/photos/6b044bb153bb4d55d8bfbeda/16:9/w_320,c_limit/112326-AI%20Math%20Error.jpg 320w, https://media.wired.com/photos/6b044bb153bb4d55d8bfbeda/16:9/w_640,c_limit/112326-AI%20Math%20Error.jpg 640w, https://media.wired.com/photos/6b044bb153bb4d55d8bfbeda/16:9/w_768,c_limit/112326-AI%20Math%20Error.jpg 768w, https://media.wired.com/photos/6b044bb153bb4d55d8bfbeda/16:9/w_960,c_limit/112326-AI%20Math%20Error.jpg 960w\" sizes=\"100vw\"/><source media=\"(min-width: 768px)\" srcSet=\"https://media.wired.com/photos/6b044bb153bb4d55d8bfbeda/3:2/w_120,c_limit/112326-AI%20Math%20Error.jpg 120w, https://media.wired.com/photos/6b044bb153bb4d55d8bfbeda/3:2/w_240,c_limit/112326-AI%20Math%20Error.jpg 240w, https://media.wired.com/photos/6b044bb153bb4d55d8bfbeda/3:2/w_320,c_limit/112326-AI%20Math%20Error.jpg 320w, https://media.wired.com/photos/6b044bb153bb4d55d8bfbeda/3:2/w_640,c_limit/112326-AI%20Math%20Error.jpg 640w, https://media.wired.com/photos/6b044bb153bb4d55d8bfbeda/3:2/w_768,c_limit/112326-AI%20Math%20Error.jpg 768w, https://media.wired.com/photos/6b044bb153bb4d55d8bfbeda/3:2/w_960,c_limit/112326-AI%20Math%20Error.jpg 960w, https://media.wired.com/photos/6b044bb153bb4d55d8bfbeda/3:2/w_1280,c_limit/112326-AI%20Math%20Error.jpg 1280w\" sizes=\"100vw\"/><img alt=\"AI-Generated Math Is Littered With Problems. Humans Are Trying to Fix It With AI\" class=\"ResponsiveImageContainer-dkeESL cQPiWi responsive-image__image\" src=\"https://media.wired.com/photos/6b044bb153bb4d55d8bfbeda/3:2/w_1280%2Cc_limit/112326-AI%2520Math%2520Error.jpg\" data-src=\"https://media.wired.com/photos/6b044bb153bb4d55d8bfbeda/3:2/w_1280%2Cc_limit/112326-AI%2520Math%2520Error.jpg\"/>ScienceAI-Generated Math Is Littered With Problems. Humans Are Trying to Fix It With AIBy Isabella Ward<source media=\"(max-width: 767px)\" srcSet=\"https://media.wired.com/photos/6b0f3c3f04e6194498e45ac8/16:9/w_120,c_limit/Model-Behavior-Jensen-Testifies-Business.jpg 120w, https://media.wired.com/photos/6b0f3c3f04e6194498e45ac8/16:9/w_240,c_limit/Model-Behavior-Jensen-Testifies-Business.jpg 240w, https://media.wired.com/photos/6b0f3c3f04e6194498e45ac8/16:9/w_320,c_limit/Model-Behavior-Jensen-Testifies-Business.jpg 320w, https://media.wired.com/photos/6b0f3c3f04e6194498e45ac8/16:9/w_640,c_limit/Model-Behavior-Jensen-Testifies-Business.jpg 640w, https://media.wired.com/photos/6b0f3c3f04e6194498e45ac8/16:9/w_768,c_limit/Model-Behavior-Jensen-Testifies-Business.jpg 768w, https://media.wired.com/photos/6b0f3c3f04e6194498e45ac8/16:9/w_960,c_limit/Model-Behavior-Jensen-Testifies-Business.jpg 960w\" sizes=\"100vw\"/><source media=\"(min-width: 768px)\" srcSet=\"https://media.wired.com/photos/6b0f3c3f04e6194498e45ac8/3:2/w_120,c_limit/Model-Behavior-Jensen-Testifies-Business.jpg 120w, https://media.wired.com/photos/6b0f3c3f04e6194498e45ac8/3:2/w_240,c_limit/Model-Behavior-Jensen-Testifies-Business.jpg 240w, https://media.wired.com/photos/6b0f3c3f04e6194498e45ac8/3:2/w_320,c_limit/Model-Behavior-Jensen-Testifies-Business.jpg 320w, https://media.wired.com/photos/6b0f3c3f04e6194498e45ac8/3:2/w_640,c_limit/Model-Behavior-Jensen-Testifies-Business.jpg 640w, https://media.wired.com/photos/6b0f3c3f04e6194498e45ac8/3:2/w_768,c_limit/Model-Behavior-Jensen-Testifies-Business.jpg 768w, https://media.wired.com/photos/6b0f3c3f04e6194498e45ac8/3:2/w_960,c_limit/Model-Behavior-Jensen-Testifies-Business.jpg 960w, https://media.wired.com/photos/6b0f3c3f04e6194498e45ac8/3:2/w_1280,c_limit/Model-Behavior-Jensen-Testifies-Business.jpg 1280w\" sizes=\"100vw\"/><img alt=\"Jensen Huang’s Story Keeps Changing\" class=\"ResponsiveImageContainer-dkeESL cQPiWi responsive-image__image\" src=\"https://media.wired.com/photos/6b0f3c3f04e6194498e45ac8/3:2/w_1280%2Cc_limit/Model-Behavior-Jensen-Testifies-Business.jpg\" data-src=\"https://media.wired.com/photos/6b0f3c3f04e6194498e45ac8/3:2/w_1280%2Cc_limit/Model-Behavior-Jensen-Testifies-Business.jpg\"/>BusinessJensen Huang’s Story Keeps ChangingBy Lauren Goode and Louise Matsakis<source media=\"(max-width: 767px)\" srcSet=\"https://media.wired.com/photos/6b1167ec897a7b478d44f9b6/16:9/w_120,c_limit/IMG_1924.JPG 120w, https://media.wired.com/photos/6b1167ec897a7b478d44f9b6/16:9/w_240,c_limit/IMG_1924.JPG 240w, https://media.wired.com/photos/6b1167ec897a7b478d44f9b6/16:9/w_320,c_limit/IMG_1924.JPG 320w, https://media.wired.com/photos/6b1167ec897a7b478d44f9b6/16:9/w_640,c_limit/IMG_1924.JPG 640w, https://media.wired.com/photos/6b1167ec897a7b478d44f9b6/16:9/w_768,c_limit/IMG_1924.JPG 768w, https://media.wired.com/photos/6b1167ec897a7b478d44f9b6/16:9/w_960,c_limit/IMG_1924.JPG 960w\" sizes=\"100vw\"/><source media=\"(min-width: 768px)\" srcSet=\"https://media.wired.com/photos/6b1167ec897a7b478d44f9b6/3:2/w_120,c_limit/IMG_1924.JPG 120w, https://media.wired.com/photos/6b1167ec897a7b478d44f9b6/3:2/w_240,c_limit/IMG_1924.JPG 240w, https://media.wired.com/photos/6b1167ec897a7b478d44f9b6/3:2/w_320,c_limit/IMG_1924.JPG 320w, https://media.wired.com/photos/6b1167ec897a7b478d44f9b6/3:2/w_640,c_limit/IMG_1924.JPG 640w, https://media.wired.com/photos/6b1167ec897a7b478d44f9b6/3:2/w_768,c_limit/IMG_1924.JPG 768w, https://media.wired.com/photos/6b1167ec897a7b478d44f9b6/3:2/w_960,c_limit/IMG_1924.JPG 960w, https://media.wired.com/photos/6b1167ec897a7b478d44f9b6/3:2/w_1280,c_limit/IMG_1924.JPG 1280w\" sizes=\"100vw\"/><img alt=\"That Dystopian AI Breakup Service Is Actually a Marketing Stunt\" class=\"ResponsiveImageContainer-dkeESL cQPiWi responsive-image__image\" src=\"https://media.wired.com/photos/6b1167ec897a7b478d44f9b6/3:2/w_1280%2Cc_limit/IMG_1924.JPG\" data-src=\"https://media.wired.com/photos/6b1167ec897a7b478d44f9b6/3:2/w_1280%2Cc_limit/IMG_1924.JPG\"/>CultureThat Dystopian AI Breakup Service Is Actually a Marketing StuntBy Jason Parham<source media=\"(max-width: 767px)\" srcSet=\"https://media.wired.com/photos/6b10607c8eb2493e59e273b7/16:9/w_120,c_limit/OpenAI-Faces-Major-Complaint-UN-Business-2305723022.jpg 120w, https://media.wired.com/photos/6b10607c8eb2493e59e273b7/16:9/w_240,c_limit/OpenAI-Faces-Major-Complaint-UN-Business-2305723022.jpg 240w, https://media.wired.com/photos/6b10607c8eb2493e59e273b7/16:9/w_320,c_limit/OpenAI-Faces-Major-Complaint-UN-Business-2305723022.jpg 320w, https://media.wired.com/photos/6b10607c8eb2493e59e273b7/16:9/w_640,c_limit/OpenAI-Faces-Major-Complaint-UN-Business-2305723022.jpg 640w, https://media.wired.com/photos/6b10607c8eb2493e59e273b7/16:9/w_768,c_limit/OpenAI-Faces-Major-Complaint-UN-Business-2305723022.jpg 768w, https://media.wired.com/photos/6b10607c8eb2493e59e273b7/16:9/w_960,c_limit/OpenAI-Faces-Major-Complaint-UN-Business-2305723022.jpg 960w\" sizes=\"100vw\"/><source media=\"(min-width: 768px)\" srcSet=\"https://media.wired.com/photos/6b10607c8eb2493e59e273b7/3:2/w_120,c_limit/OpenAI-Faces-Major-Complaint-UN-Business-2305723022.jpg 120w, https://media.wired.com/photos/6b10607c8eb2493e59e273b7/3:2/w_240,c_limit/OpenAI-Faces-Major-Complaint-UN-Business-2305723022.jpg 240w, https://media.wired.com/photos/6b10607c8eb2493e59e273b7/3:2/w_320,c_limit/OpenAI-Faces-Major-Complaint-UN-Business-2305723022.jpg 320w, https://media.wired.com/photos/6b10607c8eb2493e59e273b7/3:2/w_640,c_limit/OpenAI-Faces-Major-Complaint-UN-Business-2305723022.jpg 640w, https://media.wired.com/photos/6b10607c8eb2493e59e273b7/3:2/w_768,c_limit/OpenAI-Faces-Major-Complaint-UN-Business-2305723022.jpg 768w, https://media.wired.com/photos/6b10607c8eb2493e59e273b7/3:2/w_960,c_limit/OpenAI-Faces-Major-Complaint-UN-Business-2305723022.jpg 960w, https://media.wired.com/photos/6b10607c8eb2493e59e273b7/3:2/w_1280,c_limit/OpenAI-Faces-Major-Complaint-UN-Business-2305723022.jpg 1280w\" sizes=\"100vw\"/><img alt=\"New Human Rights Complaint Targets OpenAI’s Emissions\" class=\"ResponsiveImageContainer-dkeESL cQPiWi responsive-image__image\" src=\"https://media.wired.com/photos/6b10607c8eb2493e59e273b7/3:2/w_1280%2Cc_limit/OpenAI-Faces-Major-Complaint-UN-Business-2305723022.jpg\" data-src=\"https://media.wired.com/photos/6b10607c8eb2493e59e273b7/3:2/w_1280%2Cc_limit/OpenAI-Faces-Major-Complaint-UN-Business-2305723022.jpg\"/>ScienceNew Human Rights Complaint Targets OpenAI’s EmissionsBy Molly Taft<source media=\"(max-width: 767px)\" srcSet=\"https://media.wired.com/photos/6b0f408a3c014997828470dd/16:9/w_120,c_limit/AI-Lab-Recursive-Self-Improvement-AI-Business.jpg 120w, https://media.wired.com/photos/6b0f408a3c014997828470dd/16:9/w_240,c_limit/AI-Lab-Recursive-Self-Improvement-AI-Business.jpg 240w, https://media.wired.com/photos/6b0f408a3c014997828470dd/16:9/w_320,c_limit/AI-Lab-Recursive-Self-Improvement-AI-Business.jpg 320w, https://media.wired.com/photos/6b0f408a3c014997828470dd/16:9/w_640,c_limit/AI-Lab-Recursive-Self-Improvement-AI-Business.jpg 640w, https://media.wired.com/photos/6b0f408a3c014997828470dd/16:9/w_768,c_limit/AI-Lab-Recursive-Self-Improvement-AI-Business.jpg 768w, https://media.wired.com/photos/6b0f408a3c014997828470dd/16:9/w_960,c_limit/AI-Lab-Recursive-Self-Improvement-AI-Business.jpg 960w\" sizes=\"100vw\"/><source media=\"(min-width: 768px)\" srcSet=\"https://media.wired.com/photos/6b0f408a3c014997828470dd/3:2/w_120,c_limit/AI-Lab-Recursive-Self-Improvement-AI-Business.jpg 120w, https://media.wired.com/photos/6b0f408a3c014997828470dd/3:2/w_240,c_limit/AI-Lab-Recursive-Self-Improvement-AI-Business.jpg 240w, https://media.wired.com/photos/6b0f408a3c014997828470dd/3:2/w_320,c_limit/AI-Lab-Recursive-Self-Improvement-AI-Business.jpg 320w, https://media.wired.com/photos/6b0f408a3c014997828470dd/3:2/w_640,c_limit/AI-Lab-Recursive-Self-Improvement-AI-Business.jpg 640w, https://media.wired.com/photos/6b0f408a3c014997828470dd/3:2/w_768,c_limit/AI-Lab-Recursive-Self-Improvement-AI-Business.jpg 768w, https://media.wired.com/photos/6b0f408a3c014997828470dd/3:2/w_960,c_limit/AI-Lab-Recursive-Self-Improvement-AI-Business.jpg 960w, https://media.wired.com/photos/6b0f408a3c014997828470dd/3:2/w_1280,c_limit/AI-Lab-Recursive-Self-Improvement-AI-Business.jpg 1280w\" sizes=\"100vw\"/><img alt=\"Don’t Panic: AI Is Still Too Lazy to Improve Itself (For Now)\" class=\"ResponsiveImageContainer-dkeESL cQPiWi responsive-image__image\" src=\"https://media.wired.com/photos/6b0f408a3c014997828470dd/3:2/w_1280%2Cc_limit/AI-Lab-Recursive-Self-Improvement-AI-Business.jpg\" data-src=\"https://media.wired.com/photos/6b0f408a3c014997828470dd/3:2/w_1280%2Cc_limit/AI-Lab-Recursive-Self-Improvement-AI-Business.jpg\"/>BusinessDon’t Panic: AI Is Still Too Lazy to Improve Itself (For Now)By Will Knight<source media=\"(max-width: 767px)\" srcSet=\"https://media.wired.com/photos/6b103afb386974474b215cab/16:9/w_120,c_limit/120226-EU%20Deepfake%20Porn.jpg 120w, https://media.wired.com/photos/6b103afb386974474b215cab/16:9/w_240,c_limit/120226-EU%20Deepfake%20Porn.jpg 240w, https://media.wired.com/photos/6b103afb386974474b215cab/16:9/w_320,c_limit/120226-EU%20Deepfake%20Porn.jpg 320w, https://media.wired.com/photos/6b103afb386974474b215cab/16:9/w_640,c_limit/120226-EU%20Deepfake%20Porn.jpg 640w, https://media.wired.com/photos/6b103afb386974474b215cab/16:9/w_768,c_limit/120226-EU%20Deepfake%20Porn.jpg 768w, https://media.wired.com/photos/6b103afb386974474b215cab/16:9/w_960,c_limit/120226-EU%20Deepfake%20Porn.jpg 960w\" sizes=\"100vw\"/><source media=\"(min-width: 768px)\" srcSet=\"https://media.wired.com/photos/6b103afb386974474b215cab/3:2/w_120,c_limit/120226-EU%20Deepfake%20Porn.jpg 120w, https://media.wired.com/photos/6b103afb386974474b215cab/3:2/w_240,c_limit/120226-EU%20Deepfake%20Porn.jpg 240w, https://media.wired.com/photos/6b103afb386974474b215cab/3:2/w_320,c_limit/120226-EU%20Deepfake%20Porn.jpg 320w, https://media.wired.com/photos/6b103afb386974474b215cab/3:2/w_640,c_limit/120226-EU%20Deepfake%20Porn.jpg 640w, https://media.wired.com/photos/6b103afb386974474b215cab/3:2/w_768,c_limit/120226-EU%20Deepfake%20Porn.jpg 768w, https://media.wired.com/photos/6b103afb386974474b215cab/3:2/w_960,c_limit/120226-EU%20Deepfake%20Porn.jpg 960w, https://media.wired.com/photos/6b103afb386974474b215cab/3:2/w_1280,c_limit/120226-EU%20Deepfake%20Porn.jpg 1280w\" sizes=\"100vw\"/><img alt=\"Popular Deepfake ‘Nudify’ Apps Are Still Available in Europe Despite Ban\" class=\"ResponsiveImageContainer-dkeESL cQPiWi responsive-image__image\" src=\"https://media.wired.com/photos/6b103afb386974474b215cab/3:2/w_1280%2Cc_limit/120226-EU%2520Deepfake%2520Porn.jpg\" data-src=\"https://media.wired.com/photos/6b103afb386974474b215cab/3:2/w_1280%2Cc_limit/120226-EU%2520Deepfake%2520Porn.jpg\"/>BusinessPopular Deepfake ‘Nudify’ Apps Are Still Available in Europe Despite BanBy Joel Khalili<source media=\"(max-width: 767px)\" srcSet=\"https://media.wired.com/photos/6b06f4d2c3af37e5a5191f64/16:9/w_120,c_limit/Local-AI-still.jpg 120w, https://media.wired.com/photos/6b06f4d2c3af37e5a5191f64/16:9/w_240,c_limit/Local-AI-still.jpg 240w, https://media.wired.com/photos/6b06f4d2c3af37e5a5191f64/16:9/w_320,c_limit/Local-AI-still.jpg 320w, https://media.wired.com/photos/6b06f4d2c3af37e5a5191f64/16:9/w_640,c_limit/Local-AI-still.jpg 640w, https://media.wired.com/photos/6b06f4d2c3af37e5a5191f64/16:9/w_768,c_limit/Local-AI-still.jpg 768w, https://media.wired.com/photos/6b06f4d2c3af37e5a5191f64/16:9/w_960,c_limit/Local-AI-still.jpg 960w\" sizes=\"100vw\"/><source media=\"(min-width: 768px)\" srcSet=\"https://media.wired.com/photos/6b06f4d2c3af37e5a5191f64/3:2/w_120,c_limit/Local-AI-still.jpg 120w, https://media.wired.com/photos/6b06f4d2c3af37e5a5191f64/3:2/w_240,c_limit/Local-AI-still.jpg 240w, https://media.wired.com/photos/6b06f4d2c3af37e5a5191f64/3:2/w_320,c_limit/Local-AI-still.jpg 320w, https://media.wired.com/photos/6b06f4d2c3af37e5a5191f64/3:2/w_640,c_limit/Local-AI-still.jpg 640w, https://media.wired.com/photos/6b06f4d2c3af37e5a5191f64/3:2/w_768,c_limit/Local-AI-still.jpg 768w, https://media.wired.com/photos/6b06f4d2c3af37e5a5191f64/3:2/w_960,c_limit/Local-AI-still.jpg 960w, https://media.wired.com/photos/6b06f4d2c3af37e5a5191f64/3:2/w_1280,c_limit/Local-AI-still.jpg 1280w\" sizes=\"100vw\"/><img alt=\"AI Has So Many Problems. Local AI Might Solve Them All\" class=\"ResponsiveImageContainer-dkeESL cQPiWi responsive-image__image\" src=\"https://media.wired.com/photos/6b06f4d2c3af37e5a5191f64/3:2/w_1280%2Cc_limit/Local-AI-still.jpg\" data-src=\"https://media.wired.com/photos/6b06f4d2c3af37e5a5191f64/3:2/w_1280%2Cc_limit/Local-AI-still.jpg\"/>The Big StoryAI Has So Many Problems. Local AI Might Solve Them AllBy Anthony Lydgate<source media=\"(max-width: 767px)\" srcSet=\"https://media.wired.com/photos/6b0db87536ddeb589ef175ca/16:9/w_120,c_limit/Science_Elonneuralink_v3.jpg 120w, https://media.wired.com/photos/6b0db87536ddeb589ef175ca/16:9/w_240,c_limit/Science_Elonneuralink_v3.jpg 240w, https://media.wired.com/photos/6b0db87536ddeb589ef175ca/16:9/w_320,c_limit/Science_Elonneuralink_v3.jpg 320w, https://media.wired.com/photos/6b0db87536ddeb589ef175ca/16:9/w_640,c_limit/Science_Elonneuralink_v3.jpg 640w, https://media.wired.com/photos/6b0db87536ddeb589ef175ca/16:9/w_768,c_limit/Science_Elonneuralink_v3.jpg 768w, https://media.wired.com/photos/6b0db87536ddeb589ef175ca/16:9/w_960,c_limit/Science_Elonneuralink_v3.jpg 960w\" sizes=\"100vw\"/><source media=\"(min-width: 768px)\" srcSet=\"https://media.wired.com/photos/6b0db87536ddeb589ef175ca/3:2/w_120,c_limit/Science_Elonneuralink_v3.jpg 120w, https://media.wired.com/photos/6b0db87536ddeb589ef175ca/3:2/w_240,c_limit/Science_Elonneuralink_v3.jpg 240w, https://media.wired.com/photos/6b0db87536ddeb589ef175ca/3:2/w_320,c_limit/Science_Elonneuralink_v3.jpg 320w, https://media.wired.com/photos/6b0db87536ddeb589ef175ca/3:2/w_640,c_limit/Science_Elonneuralink_v3.jpg 640w, https://media.wired.com/photos/6b0db87536ddeb589ef175ca/3:2/w_768,c_limit/Science_Elonneuralink_v3.jpg 768w, https://media.wired.com/photos/6b0db87536ddeb589ef175ca/3:2/w_960,c_limit/Science_Elonneuralink_v3.jpg 960w, https://media.wired.com/photos/6b0db87536ddeb589ef175ca/3:2/w_1280,c_limit/Science_Elonneuralink_v3.jpg 1280w\" sizes=\"100vw\"/><img alt=\"Elon Musk’s Neuralink Widens Its Lead in the Brain Implant Race\" class=\"ResponsiveImageContainer-dkeESL cQPiWi responsive-image__image\" src=\"https://media.wired.com/photos/6b0db87536ddeb589ef175ca/3:2/w_1280%2Cc_limit/Science_Elonneuralink_v3.jpg\" data-src=\"https://media.wired.com/photos/6b0db87536ddeb589ef175ca/3:2/w_1280%2Cc_limit/Science_Elonneuralink_v3.jpg\"/>ScienceElon Musk’s Neuralink Widens Its Lead in the Brain Implant RaceBy Emily Mullin<source media=\"(max-width: 767px)\" srcSet=\"https://media.wired.com/photos/6b0f028f18a8cf8c7ea0605b/16:9/w_120,c_limit/image%20(1).png 120w, https://media.wired.com/photos/6b0f028f18a8cf8c7ea0605b/16:9/w_240,c_limit/image%20(1).png 240w, https://media.wired.com/photos/6b0f028f18a8cf8c7ea0605b/16:9/w_320,c_limit/image%20(1).png 320w, https://media.wired.com/photos/6b0f028f18a8cf8c7ea0605b/16:9/w_640,c_limit/image%20(1).png 640w, https://media.wired.com/photos/6b0f028f18a8cf8c7ea0605b/16:9/w_768,c_limit/image%20(1).png 768w, https://media.wired.com/photos/6b0f028f18a8cf8c7ea0605b/16:9/w_960,c_limit/image%20(1).png 960w\" sizes=\"100vw\"/><source media=\"(min-width: 768px)\" srcSet=\"https://media.wired.com/photos/6b0f028f18a8cf8c7ea0605b/3:2/w_120,c_limit/image%20(1).png 120w, https://media.wired.com/photos/6b0f028f18a8cf8c7ea0605b/3:2/w_240,c_limit/image%20(1).png 240w, https://media.wired.com/photos/6b0f028f18a8cf8c7ea0605b/3:2/w_320,c_limit/image%20(1).png 320w, https://media.wired.com/photos/6b0f028f18a8cf8c7ea0605b/3:2/w_640,c_limit/image%20(1).png 640w, https://media.wired.com/photos/6b0f028f18a8cf8c7ea0605b/3:2/w_768,c_limit/image%20(1).png 768w, https://media.wired.com/photos/6b0f028f18a8cf8c7ea0605b/3:2/w_960,c_limit/image%20(1).png 960w, https://media.wired.com/photos/6b0f028f18a8cf8c7ea0605b/3:2/w_1280,c_limit/image%20(1).png 1280w\" sizes=\"100vw\"/><img alt=\"Amazon Says Its Open-Weight Ergo AI Model Is the ‘Most Capable’ to Date\" class=\"ResponsiveImageContainer-dkeESL cQPiWi responsive-image__image\" src=\"https://media.wired.com/photos/6b0f028f18a8cf8c7ea0605b/3:2/w_1280%2Cc_limit/image%2520(1).png\" data-src=\"https://media.wired.com/photos/6b0f028f18a8cf8c7ea0605b/3:2/w_1280%2Cc_limit/image%2520(1).png\"/>BusinessAmazon Says Its Open-Weight Ergo AI Model Is the ‘Most Capable’ to DateBy Will Knight<source media=\"(max-width: 767px)\" srcSet=\"https://media.wired.com/photos/6b0e162851db91d7e4aa5fdd/16:9/w_120,c_limit/Losing-Our-Greats-Culture.jpg 120w, https://media.wired.com/photos/6b0e162851db91d7e4aa5fdd/16:9/w_240,c_limit/Losing-Our-Greats-Culture.jpg 240w, https://media.wired.com/photos/6b0e162851db91d7e4aa5fdd/16:9/w_320,c_limit/Losing-Our-Greats-Culture.jpg 320w, https://media.wired.com/photos/6b0e162851db91d7e4aa5fdd/16:9/w_640,c_limit/Losing-Our-Greats-Culture.jpg 640w, https://media.wired.com/photos/6b0e162851db91d7e4aa5fdd/16:9/w_768,c_limit/Losing-Our-Greats-Culture.jpg 768w, https://media.wired.com/photos/6b0e162851db91d7e4aa5fdd/16:9/w_960,c_limit/Losing-Our-Greats-Culture.jpg 960w\" sizes=\"100vw\"/><source media=\"(min-width: 768px)\" srcSet=\"https://media.wired.com/photos/6b0e162851db91d7e4aa5fdd/3:2/w_120,c_limit/Losing-Our-Greats-Culture.jpg 120w, https://media.wired.com/photos/6b0e162851db91d7e4aa5fdd/3:2/w_240,c_limit/Losing-Our-Greats-Culture.jpg 240w, https://media.wired.com/photos/6b0e162851db91d7e4aa5fdd/3:2/w_320,c_limit/Losing-Our-Greats-Culture.jpg 320w, https://media.wired.com/photos/6b0e162851db91d7e4aa5fdd/3:2/w_640,c_limit/Losing-Our-Greats-Culture.jpg 640w, https://media.wired.com/photos/6b0e162851db91d7e4aa5fdd/3:2/w_768,c_limit/Losing-Our-Greats-Culture.jpg 768w, https://media.wired.com/photos/6b0e162851db91d7e4aa5fdd/3:2/w_960,c_limit/Losing-Our-Greats-Culture.jpg 960w, https://media.wired.com/photos/6b0e162851db91d7e4aa5fdd/3:2/w_1280,c_limit/Losing-Our-Greats-Culture.jpg 1280w\" sizes=\"100vw\"/><img alt=\"Major Artists and Creatives Are Pissing Off Fans With AI\" class=\"ResponsiveImageContainer-dkeESL cQPiWi responsive-image__image\" src=\"https://media.wired.com/photos/6b0e162851db91d7e4aa5fdd/3:2/w_1280%2Cc_limit/Losing-Our-Greats-Culture.jpg\" data-src=\"https://media.wired.com/photos/6b0e162851db91d7e4aa5fdd/3:2/w_1280%2Cc_limit/Losing-Our-Greats-Culture.jpg\"/>CultureMajor Artists and Creatives Are Pissing Off Fans With AIBy Miles Klee<source media=\"(max-width: 767px)\" srcSet=\"https://media.wired.com/photos/6b0e834bd3b8ee10bb22cf39/16:9/w_120,c_limit/Cover%20-%20YouTube%20Recap.png 120w, https://media.wired.com/photos/6b0e834bd3b8ee10bb22cf39/16:9/w_240,c_limit/Cover%20-%20YouTube%20Recap.png 240w, https://media.wired.com/photos/6b0e834bd3b8ee10bb22cf39/16:9/w_320,c_limit/Cover%20-%20YouTube%20Recap.png 320w, https://media.wired.com/photos/6b0e834bd3b8ee10bb22cf39/16:9/w_640,c_limit/Cover%20-%20YouTube%20Recap.png 640w, https://media.wired.com/photos/6b0e834bd3b8ee10bb22cf39/16:9/w_768,c_limit/Cover%20-%20YouTube%20Recap.png 768w, https://media.wired.com/photos/6b0e834bd3b8ee10bb22cf39/16:9/w_960,c_limit/Cover%20-%20YouTube%20Recap.png 960w\" sizes=\"100vw\"/><source media=\"(min-width: 768px)\" srcSet=\"https://media.wired.com/photos/6b0e834bd3b8ee10bb22cf39/3:2/w_120,c_limit/Cover%20-%20YouTube%20Recap.png 120w, https://media.wired.com/photos/6b0e834bd3b8ee10bb22cf39/3:2/w_240,c_limit/Cover%20-%20YouTube%20Recap.png 240w, https://media.wired.com/photos/6b0e834bd3b8ee10bb22cf39/3:2/w_320,c_limit/Cover%20-%20YouTube%20Recap.png 320w, https://media.wired.com/photos/6b0e834bd3b8ee10bb22cf39/3:2/w_640,c_limit/Cover%20-%20YouTube%20Recap.png 640w, https://media.wired.com/photos/6b0e834bd3b8ee10bb22cf39/3:2/w_768,c_limit/Cover%20-%20YouTube%20Recap.png 768w, https://media.wired.com/photos/6b0e834bd3b8ee10bb22cf39/3:2/w_960,c_limit/Cover%20-%20YouTube%20Recap.png 960w, https://media.wired.com/photos/6b0e834bd3b8ee10bb22cf39/3:2/w_1280,c_limit/Cover%20-%20YouTube%20Recap.png 1280w\" sizes=\"100vw\"/><img alt=\"YouTube Used AI to Make Your Year-End Recap Extremely Personal\" class=\"ResponsiveImageContainer-dkeESL cQPiWi responsive-image__image\" src=\"https://media.wired.com/photos/6b0e834bd3b8ee10bb22cf39/3:2/w_1280%2Cc_limit/Cover%2520-%2520YouTube%2520Recap.png\" data-src=\"https://media.wired.com/photos/6b0e834bd3b8ee10bb22cf39/3:2/w_1280%2Cc_limit/Cover%2520-%2520YouTube%2520Recap.png\"/>GearYouTube Used AI to Make Your Year-End Recap Extremely PersonalBy Reece Rogers<source media=\"(max-width: 767px)\" srcSet=\"https://media.wired.com/photos/6b00c5fa35cb0e2956884521/16:9/w_120,c_limit/Michelle-Hunter-BR2099-4.jpg 120w, https://media.wired.com/photos/6b00c5fa35cb0e2956884521/16:9/w_240,c_limit/Michelle-Hunter-BR2099-4.jpg 240w, https://media.wired.com/photos/6b00c5fa35cb0e2956884521/16:9/w_320,c_limit/Michelle-Hunter-BR2099-4.jpg 320w, https://media.wired.com/photos/6b00c5fa35cb0e2956884521/16:9/w_640,c_limit/Michelle-Hunter-BR2099-4.jpg 640w, https://media.wired.com/photos/6b00c5fa35cb0e2956884521/16:9/w_768,c_limit/Michelle-Hunter-BR2099-4.jpg 768w, https://media.wired.com/photos/6b00c5fa35cb0e2956884521/16:9/w_960,c_limit/Michelle-Hunter-BR2099-4.jpg 960w\" sizes=\"100vw\"/><source media=\"(min-width: 768px)\" srcSet=\"https://media.wired.com/photos/6b00c5fa35cb0e2956884521/3:2/w_120,c_limit/Michelle-Hunter-BR2099-4.jpg 120w, https://media.wired.com/photos/6b00c5fa35cb0e2956884521/3:2/w_240,c_limit/Michelle-Hunter-BR2099-4.jpg 240w, https://media.wired.com/photos/6b00c5fa35cb0e2956884521/3:2/w_320,c_limit/Michelle-Hunter-BR2099-4.jpg 320w, https://media.wired.com/photos/6b00c5fa35cb0e2956884521/3:2/w_640,c_limit/Michelle-Hunter-BR2099-4.jpg 640w, https://media.wired.com/photos/6b00c5fa35cb0e2956884521/3:2/w_768,c_limit/Michelle-Hunter-BR2099-4.jpg 768w, https://media.wired.com/photos/6b00c5fa35cb0e2956884521/3:2/w_960,c_limit/Michelle-Hunter-BR2099-4.jpg 960w, https://media.wired.com/photos/6b00c5fa35cb0e2956884521/3:2/w_1280,c_limit/Michelle-Hunter-BR2099-4.jpg 1280w\" sizes=\"100vw\"/><img alt=\"Hunter Schafer and Michelle Yeoh Are Sci-Fi’s New Favorite Duo\" class=\"ResponsiveImageContainer-dkeESL cQPiWi responsive-image__image\" src=\"https://media.wired.com/photos/6b00c5fa35cb0e2956884521/3:2/w_1280%2Cc_limit/Michelle-Hunter-BR2099-4.jpg\" data-src=\"https://media.wired.com/photos/6b00c5fa35cb0e2956884521/3:2/w_1280%2Cc_limit/Michelle-Hunter-BR2099-4.jpg\"/>CultureHunter Schafer and Michelle Yeoh Are Sci-Fi’s New Favorite DuoBy Angela Watercutter<source media=\"(max-width: 767px)\" srcSet=\"https://media.wired.com/photos/6b00a81e4b64152328996629/16:9/w_120,c_limit/Blade-Runner-BTS-Culture-BLDR_S1_SpinnerRock_UT_240903_ENOCLA_00320-1_V5.jpg 120w, https://media.wired.com/photos/6b00a81e4b64152328996629/16:9/w_240,c_limit/Blade-Runner-BTS-Culture-BLDR_S1_SpinnerRock_UT_240903_ENOCLA_00320-1_V5.jpg 240w, https://media.wired.com/photos/6b00a81e4b64152328996629/16:9/w_320,c_limit/Blade-Runner-BTS-Culture-BLDR_S1_SpinnerRock_UT_240903_ENOCLA_00320-1_V5.jpg 320w, https://media.wired.com/photos/6b00a81e4b64152328996629/16:9/w_640,c_limit/Blade-Runner-BTS-Culture-BLDR_S1_SpinnerRock_UT_240903_ENOCLA_00320-1_V5.jpg 640w, https://media.wired.com/photos/6b00a81e4b64152328996629/16:9/w_768,c_limit/Blade-Runner-BTS-Culture-BLDR_S1_SpinnerRock_UT_240903_ENOCLA_00320-1_V5.jpg 768w, https://media.wired.com/photos/6b00a81e4b64152328996629/16:9/w_960,c_limit/Blade-Runner-BTS-Culture-BLDR_S1_SpinnerRock_UT_240903_ENOCLA_00320-1_V5.jpg 960w\" sizes=\"100vw\"/><source media=\"(min-width: 768px)\" srcSet=\"https://media.wired.com/photos/6b00a81e4b64152328996629/3:2/w_120,c_limit/Blade-Runner-BTS-Culture-BLDR_S1_SpinnerRock_UT_240903_ENOCLA_00320-1_V5.jpg 120w, https://media.wired.com/photos/6b00a81e4b64152328996629/3:2/w_240,c_limit/Blade-Runner-BTS-Culture-BLDR_S1_SpinnerRock_UT_240903_ENOCLA_00320-1_V5.jpg 240w, https://media.wired.com/photos/6b00a81e4b64152328996629/3:2/w_320,c_limit/Blade-Runner-BTS-Culture-BLDR_S1_SpinnerRock_UT_240903_ENOCLA_00320-1_V5.jpg 320w, https://media.wired.com/photos/6b00a81e4b64152328996629/3:2/w_640,c_limit/Blade-Runner-BTS-Culture-BLDR_S1_SpinnerRock_UT_240903_ENOCLA_00320-1_V5.jpg 640w, https://media.wired.com/photos/6b00a81e4b64152328996629/3:2/w_768,c_limit/Blade-Runner-BTS-Culture-BLDR_S1_SpinnerRock_UT_240903_ENOCLA_00320-1_V5.jpg 768w, https://media.wired.com/photos/6b00a81e4b64152328996629/3:2/w_960,c_limit/Blade-Runner-BTS-Culture-BLDR_S1_SpinnerRock_UT_240903_ENOCLA_00320-1_V5.jpg 960w, https://media.wired.com/photos/6b00a81e4b64152328996629/3:2/w_1280,c_limit/Blade-Runner-BTS-Culture-BLDR_S1_SpinnerRock_UT_240903_ENOCLA_00320-1_V5.jpg 1280w\" sizes=\"100vw\"/><img alt=\"The Inside Story of How Blade Runner 2099 Re-Creates One of Sci-Fi’s Most Iconic Worlds\" class=\"ResponsiveImageContainer-dkeESL cQPiWi responsive-image__image\" src=\"https://media.wired.com/photos/6b00a81e4b64152328996629/3:2/w_1280%2Cc_limit/Blade-Runner-BTS-Culture-BLDR_S1_SpinnerRock_UT_240903_ENOCLA_00320-1_V5.jpg\" data-src=\"https://media.wired.com/photos/6b00a81e4b64152328996629/3:2/w_1280%2Cc_limit/Blade-Runner-BTS-Culture-BLDR_S1_SpinnerRock_UT_240903_ENOCLA_00320-1_V5.jpg\"/>CultureThe Inside Story of How Blade Runner 2099 Re-Creates One of Sci-Fi’s Most Iconic WorldsBy Angela Watercutter<source media=\"(max-width: 767px)\" srcSet=\"https://media.wired.com/photos/6b0dab1b632dff09d99e1d26/16:9/w_120,c_limit/113026-Abtrophic.jpg 120w, https://media.wired.com/photos/6b0dab1b632dff09d99e1d26/16:9/w_240,c_limit/113026-Abtrophic.jpg 240w, https://media.wired.com/photos/6b0dab1b632dff09d99e1d26/16:9/w_320,c_limit/113026-Abtrophic.jpg 320w, https://media.wired.com/photos/6b0dab1b632dff09d99e1d26/16:9/w_640,c_limit/113026-Abtrophic.jpg 640w, https://media.wired.com/photos/6b0dab1b632dff09d99e1d26/16:9/w_768,c_limit/113026-Abtrophic.jpg 768w, https://media.wired.com/photos/6b0dab1b632dff09d99e1d26/16:9/w_960,c_limit/113026-Abtrophic.jpg 960w\" sizes=\"100vw\"/><source media=\"(min-width: 768px)\" srcSet=\"https://media.wired.com/photos/6b0dab1b632dff09d99e1d26/3:2/w_120,c_limit/113026-Abtrophic.jpg 120w, https://media.wired.com/photos/6b0dab1b632dff09d99e1d26/3:2/w_240,c_limit/113026-Abtrophic.jpg 240w, https://media.wired.com/photos/6b0dab1b632dff09d99e1d26/3:2/w_320,c_limit/113026-Abtrophic.jpg 320w, https://media.wired.com/photos/6b0dab1b632dff09d99e1d26/3:2/w_640,c_limit/113026-Abtrophic.jpg 640w, https://media.wired.com/photos/6b0dab1b632dff09d99e1d26/3:2/w_768,c_limit/113026-Abtrophic.jpg 768w, https://media.wired.com/photos/6b0dab1b632dff09d99e1d26/3:2/w_960,c_limit/113026-Abtrophic.jpg 960w, https://media.wired.com/photos/6b0dab1b632dff09d99e1d26/3:2/w_1280,c_limit/113026-Abtrophic.jpg 1280w\" sizes=\"100vw\"/><img alt=\"Relax, Anthropic Probably Didn’t Break Encryption. But It Could Pose a Post-Quantum Threat\" class=\"ResponsiveImageContainer-dkeESL cQPiWi responsive-image__image\" src=\"https://media.wired.com/photos/6b0dab1b632dff09d99e1d26/3:2/w_1280%2Cc_limit/113026-Abtrophic.jpg\" data-src=\"https://media.wired.com/photos/6b0dab1b632dff09d99e1d26/3:2/w_1280%2Cc_limit/113026-Abtrophic.jpg\"/>SecurityRelax, Anthropic Probably Didn’t Break Encryption. But It Could Pose a Post-Quantum ThreatBy Andy Greenberg and Lily Hay Newman<source media=\"(max-width: 767px)\" srcSet=\"https://media.wired.com/photos/6b05f7489c1c2c0e9c925d88/16:9/w_120,c_limit/Security_TheFirstEnd-to-EndEncryptedAIChatbotHasArrive.gif 120w, https://media.wired.com/photos/6b05f7489c1c2c0e9c925d88/16:9/w_240,c_limit/Security_TheFirstEnd-to-EndEncryptedAIChatbotHasArrive.gif 240w, https://media.wired.com/photos/6b05f7489c1c2c0e9c925d88/16:9/w_320,c_limit/Security_TheFirstEnd-to-EndEncryptedAIChatbotHasArrive.gif 320w, https://media.wired.com/photos/6b05f7489c1c2c0e9c925d88/16:9/w_640,c_limit/Security_TheFirstEnd-to-EndEncryptedAIChatbotHasArrive.gif 640w, https://media.wired.com/photos/6b05f7489c1c2c0e9c925d88/16:9/w_768,c_limit/Security_TheFirstEnd-to-EndEncryptedAIChatbotHasArrive.gif 768w, https://media.wired.com/photos/6b05f7489c1c2c0e9c925d88/16:9/w_960,c_limit/Security_TheFirstEnd-to-EndEncryptedAIChatbotHasArrive.gif 960w\" sizes=\"100vw\"/><source media=\"(min-width: 768px)\" srcSet=\"https://media.wired.com/photos/6b05f7489c1c2c0e9c925d88/3:2/w_120,c_limit/Security_TheFirstEnd-to-EndEncryptedAIChatbotHasArrive.gif 120w, https://media.wired.com/photos/6b05f7489c1c2c0e9c925d88/3:2/w_240,c_limit/Security_TheFirstEnd-to-EndEncryptedAIChatbotHasArrive.gif 240w, https://media.wired.com/photos/6b05f7489c1c2c0e9c925d88/3:2/w_320,c_limit/Security_TheFirstEnd-to-EndEncryptedAIChatbotHasArrive.gif 320w, https://media.wired.com/photos/6b05f7489c1c2c0e9c925d88/3:2/w_640,c_limit/Security_TheFirstEnd-to-EndEncryptedAIChatbotHasArrive.gif 640w, https://media.wired.com/photos/6b05f7489c1c2c0e9c925d88/3:2/w_768,c_limit/Security_TheFirstEnd-to-EndEncryptedAIChatbotHasArrive.gif 768w, https://media.wired.com/photos/6b05f7489c1c2c0e9c925d88/3:2/w_960,c_limit/Security_TheFirstEnd-to-EndEncryptedAIChatbotHasArrive.gif 960w, https://media.wired.com/photos/6b05f7489c1c2c0e9c925d88/3:2/w_1280,c_limit/Security_TheFirstEnd-to-EndEncryptedAIChatbotHasArrive.gif 1280w\" sizes=\"100vw\"/><img alt=\"An Actual End-to-End Encrypted AI Chatbot Has Arrived—Sort Of\" class=\"ResponsiveImageContainer-dkeESL cQPiWi responsive-image__image\" src=\"https://media.wired.com/photos/6b05f7489c1c2c0e9c925d88/3:2/w_1280%2Cc_limit/Security_TheFirstEnd-to-EndEncryptedAIChatbotHasArrive.gif\" data-src=\"https://media.wired.com/photos/6b05f7489c1c2c0e9c925d88/3:2/w_1280%2Cc_limit/Security_TheFirstEnd-to-EndEncryptedAIChatbotHasArrive.gif\"/>SecurityAn Actual End-to-End Encrypted AI Chatbot Has Arrived—Sort OfBy Andy Greenberg<source media=\"(max-width: 767px)\" srcSet=\"https://media.wired.com/photos/6afcd5f19b8ae6ebe897d2d8/16:9/w_120,c_limit/business_alcoholics_anonymous_ai.jpg 120w, https://media.wired.com/photos/6afcd5f19b8ae6ebe897d2d8/16:9/w_240,c_limit/business_alcoholics_anonymous_ai.jpg 240w, https://media.wired.com/photos/6afcd5f19b8ae6ebe897d2d8/16:9/w_320,c_limit/business_alcoholics_anonymous_ai.jpg 320w, https://media.wired.com/photos/6afcd5f19b8ae6ebe897d2d8/16:9/w_640,c_limit/business_alcoholics_anonymous_ai.jpg 640w, https://media.wired.com/photos/6afcd5f19b8ae6ebe897d2d8/16:9/w_768,c_limit/business_alcoholics_anonymous_ai.jpg 768w, https://media.wired.com/photos/6afcd5f19b8ae6ebe897d2d8/16:9/w_960,c_limit/business_alcoholics_anonymous_ai.jpg 960w\" sizes=\"100vw\"/><source media=\"(min-width: 768px)\" srcSet=\"https://media.wired.com/photos/6afcd5f19b8ae6ebe897d2d8/3:2/w_120,c_limit/business_alcoholics_anonymous_ai.jpg 120w, https://media.wired.com/photos/6afcd5f19b8ae6ebe897d2d8/3:2/w_240,c_limit/business_alcoholics_anonymous_ai.jpg 240w, https://media.wired.com/photos/6afcd5f19b8ae6ebe897d2d8/3:2/w_320,c_limit/business_alcoholics_anonymous_ai.jpg 320w, https://media.wired.com/photos/6afcd5f19b8ae6ebe897d2d8/3:2/w_640,c_limit/business_alcoholics_anonymous_ai.jpg 640w, https://media.wired.com/photos/6afcd5f19b8ae6ebe897d2d8/3:2/w_768,c_limit/business_alcoholics_anonymous_ai.jpg 768w, https://media.wired.com/photos/6afcd5f19b8ae6ebe897d2d8/3:2/w_960,c_limit/business_alcoholics_anonymous_ai.jpg 960w, https://media.wired.com/photos/6afcd5f19b8ae6ebe897d2d8/3:2/w_1280,c_limit/business_alcoholics_anonymous_ai.jpg 1280w\" sizes=\"100vw\"/><img alt=\"‘Like Being Friends With Your Drug Dealer’:    Inside AA for AI\" class=\"ResponsiveImageContainer-dkeESL cQPiWi responsive-image__image\" src=\"https://media.wired.com/photos/6afcd5f19b8ae6ebe897d2d8/3:2/w_1280%2Cc_limit/business_alcoholics_anonymous_ai.jpg\" data-src=\"https://media.wired.com/photos/6afcd5f19b8ae6ebe897d2d8/3:2/w_1280%2Cc_limit/business_alcoholics_anonymous_ai.jpg\"/>Artificial Intelligence‘Like Being Friends With Your Drug Dealer’:    Inside AA for AIBy Sam Cunningham<source media=\"(max-width: 767px)\" srcSet=\"https://media.wired.com/photos/6b073e1d34813a006d725bef/16:9/w_120,c_limit/QANT-CEO-QandA-Business.jpg 120w, https://media.wired.com/photos/6b073e1d34813a006d725bef/16:9/w_240,c_limit/QANT-CEO-QandA-Business.jpg 240w, https://media.wired.com/photos/6b073e1d34813a006d725bef/16:9/w_320,c_limit/QANT-CEO-QandA-Business.jpg 320w, https://media.wired.com/photos/6b073e1d34813a006d725bef/16:9/w_640,c_limit/QANT-CEO-QandA-Business.jpg 640w, https://media.wired.com/photos/6b073e1d34813a006d725bef/16:9/w_768,c_limit/QANT-CEO-QandA-Business.jpg 768w, https://media.wired.com/photos/6b073e1d34813a006d725bef/16:9/w_960,c_limit/QANT-CEO-QandA-Business.jpg 960w\" sizes=\"100vw\"/><source media=\"(min-width: 768px)\" srcSet=\"https://media.wired.com/photos/6b073e1d34813a006d725bef/3:2/w_120,c_limit/QANT-CEO-QandA-Business.jpg 120w, https://media.wired.com/photos/6b073e1d34813a006d725bef/3:2/w_240,c_limit/QANT-CEO-QandA-Business.jpg 240w, https://media.wired.com/photos/6b073e1d34813a006d725bef/3:2/w_320,c_limit/QANT-CEO-QandA-Business.jpg 320w, https://media.wired.com/photos/6b073e1d34813a006d725bef/3:2/w_640,c_limit/QANT-CEO-QandA-Business.jpg 640w, https://media.wired.com/photos/6b073e1d34813a006d725bef/3:2/w_768,c_limit/QANT-CEO-QandA-Business.jpg 768w, https://media.wired.com/photos/6b073e1d34813a006d725bef/3:2/w_960,c_limit/QANT-CEO-QandA-Business.jpg 960w, https://media.wired.com/photos/6b073e1d34813a006d725bef/3:2/w_1280,c_limit/QANT-CEO-QandA-Business.jpg 1280w\" sizes=\"100vw\"/><img alt=\"A New Breed of Chip Runs AI Models Using Waves of Light\" class=\"ResponsiveImageContainer-dkeESL cQPiWi responsive-image__image\" src=\"https://media.wired.com/photos/6b073e1d34813a006d725bef/3:2/w_1280%2Cc_limit/QANT-CEO-QandA-Business.jpg\" data-src=\"https://media.wired.com/photos/6b073e1d34813a006d725bef/3:2/w_1280%2Cc_limit/QANT-CEO-QandA-Business.jpg\"/>BusinessA New Breed of Chip Runs AI Models Using Waves of LightBy Joel Khalili<source media=\"(max-width: 767px)\" srcSet=\"https://media.wired.com/photos/6b07201067745997b8ffd8ed/16:9/w_120,c_limit/Meta-Refused-to-Share-Muse-for-Testing-Business-2300550254.jpg 120w, https://media.wired.com/photos/6b07201067745997b8ffd8ed/16:9/w_240,c_limit/Meta-Refused-to-Share-Muse-for-Testing-Business-2300550254.jpg 240w, https://media.wired.com/photos/6b07201067745997b8ffd8ed/16:9/w_320,c_limit/Meta-Refused-to-Share-Muse-for-Testing-Business-2300550254.jpg 320w, https://media.wired.com/photos/6b07201067745997b8ffd8ed/16:9/w_640,c_limit/Meta-Refused-to-Share-Muse-for-Testing-Business-2300550254.jpg 640w, https://media.wired.com/photos/6b07201067745997b8ffd8ed/16:9/w_768,c_limit/Meta-Refused-to-Share-Muse-for-Testing-Business-2300550254.jpg 768w, https://media.wired.com/photos/6b07201067745997b8ffd8ed/16:9/w_960,c_limit/Meta-Refused-to-Share-Muse-for-Testing-Business-2300550254.jpg 960w\" sizes=\"100vw\"/><source media=\"(min-width: 768px)\" srcSet=\"https://media.wired.com/photos/6b07201067745997b8ffd8ed/3:2/w_120,c_limit/Meta-Refused-to-Share-Muse-for-Testing-Business-2300550254.jpg 120w, https://media.wired.com/photos/6b07201067745997b8ffd8ed/3:2/w_240,c_limit/Meta-Refused-to-Share-Muse-for-Testing-Business-2300550254.jpg 240w, https://media.wired.com/photos/6b07201067745997b8ffd8ed/3:2/w_320,c_limit/Meta-Refused-to-Share-Muse-for-Testing-Business-2300550254.jpg 320w, https://media.wired.com/photos/6b07201067745997b8ffd8ed/3:2/w_640,c_limit/Meta-Refused-to-Share-Muse-for-Testing-Business-2300550254.jpg 640w, https://media.wired.com/photos/6b07201067745997b8ffd8ed/3:2/w_768,c_limit/Meta-Refused-to-Share-Muse-for-Testing-Business-2300550254.jpg 768w, https://media.wired.com/photos/6b07201067745997b8ffd8ed/3:2/w_960,c_limit/Meta-Refused-to-Share-Muse-for-Testing-Business-2300550254.jpg 960w, https://media.wired.com/photos/6b07201067745997b8ffd8ed/3:2/w_1280,c_limit/Meta-Refused-to-Share-Muse-for-Testing-Business-2300550254.jpg 1280w\" sizes=\"100vw\"/><img alt=\"Meta Refused to Share Muse for Testing, UK Financial Watchdog Complains\" class=\"ResponsiveImageContainer-dkeESL cQPiWi responsive-image__image\" src=\"https://media.wired.com/photos/6b07201067745997b8ffd8ed/3:2/w_1280%2Cc_limit/Meta-Refused-to-Share-Muse-for-Testing-Business-2300550254.jpg\" data-src=\"https://media.wired.com/photos/6b07201067745997b8ffd8ed/3:2/w_1280%2Cc_limit/Meta-Refused-to-Share-Muse-for-Testing-Business-2300550254.jpg\"/>BusinessMeta Refused to Share Muse for Testing, UK Financial Watchdog ComplainsBy Isabella Ward<source media=\"(max-width: 767px)\" srcSet=\"https://media.wired.com/photos/6b0548d39ef0144d4a117a16/16:9/w_120,c_limit/GettyImages-1291069581.jpg 120w, https://media.wired.com/photos/6b0548d39ef0144d4a117a16/16:9/w_240,c_limit/GettyImages-1291069581.jpg 240w, https://media.wired.com/photos/6b0548d39ef0144d4a117a16/16:9/w_320,c_limit/GettyImages-1291069581.jpg 320w, https://media.wired.com/photos/6b0548d39ef0144d4a117a16/16:9/w_640,c_limit/GettyImages-1291069581.jpg 640w, https://media.wired.com/photos/6b0548d39ef0144d4a117a16/16:9/w_768,c_limit/GettyImages-1291069581.jpg 768w, https://media.wired.com/photos/6b0548d39ef0144d4a117a16/16:9/w_960,c_limit/GettyImages-1291069581.jpg 960w\" sizes=\"100vw\"/><source media=\"(min-width: 768px)\" srcSet=\"https://media.wired.com/photos/6b0548d39ef0144d4a117a16/3:2/w_120,c_limit/GettyImages-1291069581.jpg 120w, https://media.wired.com/photos/6b0548d39ef0144d4a117a16/3:2/w_240,c_limit/GettyImages-1291069581.jpg 240w, https://media.wired.com/photos/6b0548d39ef0144d4a117a16/3:2/w_320,c_limit/GettyImages-1291069581.jpg 320w, https://media.wired.com/photos/6b0548d39ef0144d4a117a16/3:2/w_640,c_limit/GettyImages-1291069581.jpg 640w, https://media.wired.com/photos/6b0548d39ef0144d4a117a16/3:2/w_768,c_limit/GettyImages-1291069581.jpg 768w, https://media.wired.com/photos/6b0548d39ef0144d4a117a16/3:2/w_960,c_limit/GettyImages-1291069581.jpg 960w, https://media.wired.com/photos/6b0548d39ef0144d4a117a16/3:2/w_1280,c_limit/GettyImages-1291069581.jpg 1280w\" sizes=\"100vw\"/><img alt=\"Airplane Turbulence Is Extremely Hard to Predict, but Maybe Not for Long\" class=\"ResponsiveImageContainer-dkeESL cQPiWi responsive-image__image\" src=\"https://media.wired.com/photos/6b0548d39ef0144d4a117a16/3:2/w_1280%2Cc_limit/GettyImages-1291069581.jpg\" data-src=\"https://media.wired.com/photos/6b0548d39ef0144d4a117a16/3:2/w_1280%2Cc_limit/GettyImages-1291069581.jpg\"/>GearAirplane Turbulence Is Extremely Hard to Predict, but Maybe Not for LongBy Aarian Marshall<source media=\"(max-width: 767px)\" srcSet=\"https://media.wired.com/photos/6b05a2cb470266bfec0ce9be/16:9/w_120,c_limit/GettyImages-2306037065.jpg 120w, https://media.wired.com/photos/6b05a2cb470266bfec0ce9be/16:9/w_240,c_limit/GettyImages-2306037065.jpg 240w, https://media.wired.com/photos/6b05a2cb470266bfec0ce9be/16:9/w_320,c_limit/GettyImages-2306037065.jpg 320w, https://media.wired.com/photos/6b05a2cb470266bfec0ce9be/16:9/w_640,c_limit/GettyImages-2306037065.jpg 640w, https://media.wired.com/photos/6b05a2cb470266bfec0ce9be/16:9/w_768,c_limit/GettyImages-2306037065.jpg 768w, https://media.wired.com/photos/6b05a2cb470266bfec0ce9be/16:9/w_960,c_limit/GettyImages-2306037065.jpg 960w\" sizes=\"100vw\"/><source media=\"(min-width: 768px)\" srcSet=\"https://media.wired.com/photos/6b05a2cb470266bfec0ce9be/3:2/w_120,c_limit/GettyImages-2306037065.jpg 120w, https://media.wired.com/photos/6b05a2cb470266bfec0ce9be/3:2/w_240,c_limit/GettyImages-2306037065.jpg 240w, https://media.wired.com/photos/6b05a2cb470266bfec0ce9be/3:2/w_320,c_limit/GettyImages-2306037065.jpg 320w, https://media.wired.com/photos/6b05a2cb470266bfec0ce9be/3:2/w_640,c_limit/GettyImages-2306037065.jpg 640w, https://media.wired.com/photos/6b05a2cb470266bfec0ce9be/3:2/w_768,c_limit/GettyImages-2306037065.jpg 768w, https://media.wired.com/photos/6b05a2cb470266bfec0ce9be/3:2/w_960,c_limit/GettyImages-2306037065.jpg 960w, https://media.wired.com/photos/6b05a2cb470266bfec0ce9be/3:2/w_1280,c_limit/GettyImages-2306037065.jpg 1280w\" sizes=\"100vw\"/><img alt=\"Jensen Huang’s Return Shows Nvidia Is Too Big to Police\" class=\"ResponsiveImageContainer-dkeESL cQPiWi responsive-image__image\" src=\"https://media.wired.com/photos/6b05a2cb470266bfec0ce9be/3:2/w_1280%2Cc_limit/GettyImages-2306037065.jpg\" data-src=\"https://media.wired.com/photos/6b05a2cb470266bfec0ce9be/3:2/w_1280%2Cc_limit/GettyImages-2306037065.jpg\"/>SecurityJensen Huang’s Return Shows Nvidia Is Too Big to PoliceBy Dell Cameron<source media=\"(max-width: 767px)\" srcSet=\"https://media.wired.com/photos/6b04bcaa13580ca4e2bfb763/16:9/w_120,c_limit/Business_Anthropic%20Created%20a%20Honeypot%20to%20Lure%20AI%20Agents%20Into%20Misbehaving_v1.jpg 120w, https://media.wired.com/photos/6b04bcaa13580ca4e2bfb763/16:9/w_240,c_limit/Business_Anthropic%20Created%20a%20Honeypot%20to%20Lure%20AI%20Agents%20Into%20Misbehaving_v1.jpg 240w, https://media.wired.com/photos/6b04bcaa13580ca4e2bfb763/16:9/w_320,c_limit/Business_Anthropic%20Created%20a%20Honeypot%20to%20Lure%20AI%20Agents%20Into%20Misbehaving_v1.jpg 320w, https://media.wired.com/photos/6b04bcaa13580ca4e2bfb763/16:9/w_640,c_limit/Business_Anthropic%20Created%20a%20Honeypot%20to%20Lure%20AI%20Agents%20Into%20Misbehaving_v1.jpg 640w, https://media.wired.com/photos/6b04bcaa13580ca4e2bfb763/16:9/w_768,c_limit/Business_Anthropic%20Created%20a%20Honeypot%20to%20Lure%20AI%20Agents%20Into%20Misbehaving_v1.jpg 768w, https://media.wired.com/photos/6b04bcaa13580ca4e2bfb763/16:9/w_960,c_limit/Business_Anthropic%20Created%20a%20Honeypot%20to%20Lure%20AI%20Agents%20Into%20Misbehaving_v1.jpg 960w\" sizes=\"100vw\"/><source media=\"(min-width: 768px)\" srcSet=\"https://media.wired.com/photos/6b04bcaa13580ca4e2bfb763/3:2/w_120,c_limit/Business_Anthropic%20Created%20a%20Honeypot%20to%20Lure%20AI%20Agents%20Into%20Misbehaving_v1.jpg 120w, https://media.wired.com/photos/6b04bcaa13580ca4e2bfb763/3:2/w_240,c_limit/Business_Anthropic%20Created%20a%20Honeypot%20to%20Lure%20AI%20Agents%20Into%20Misbehaving_v1.jpg 240w, https://media.wired.com/photos/6b04bcaa13580ca4e2bfb763/3:2/w_320,c_limit/Business_Anthropic%20Created%20a%20Honeypot%20to%20Lure%20AI%20Agents%20Into%20Misbehaving_v1.jpg 320w, https://media.wired.com/photos/6b04bcaa13580ca4e2bfb763/3:2/w_640,c_limit/Business_Anthropic%20Created%20a%20Honeypot%20to%20Lure%20AI%20Agents%20Into%20Misbehaving_v1.jpg 640w, https://media.wired.com/photos/6b04bcaa13580ca4e2bfb763/3:2/w_768,c_limit/Business_Anthropic%20Created%20a%20Honeypot%20to%20Lure%20AI%20Agents%20Into%20Misbehaving_v1.jpg 768w, https://media.wired.com/photos/6b04bcaa13580ca4e2bfb763/3:2/w_960,c_limit/Business_Anthropic%20Created%20a%20Honeypot%20to%20Lure%20AI%20Agents%20Into%20Misbehaving_v1.jpg 960w, https://media.wired.com/photos/6b04bcaa13580ca4e2bfb763/3:2/w_1280,c_limit/Business_Anthropic%20Created%20a%20Honeypot%20to%20Lure%20AI%20Agents%20Into%20Misbehaving_v1.jpg 1280w\" sizes=\"100vw\"/><img alt=\"Anthropic Created a Honeypot to Lure AI Agents Into Misbehaving\" class=\"ResponsiveImageContainer-dkeESL cQPiWi responsive-image__image\" src=\"https://media.wired.com/photos/6b04bcaa13580ca4e2bfb763/3:2/w_1280%2Cc_limit/Business_Anthropic%2520Created%2520a%2520Honeypot%2520to%2520Lure%2520AI%2520Agents%2520Into%2520Misbehaving_v1.jpg\" data-src=\"https://media.wired.com/photos/6b04bcaa13580ca4e2bfb763/3:2/w_1280%2Cc_limit/Business_Anthropic%2520Created%2520a%2520Honeypot%2520to%2520Lure%2520AI%2520Agents%2520Into%2520Misbehaving_v1.jpg\"/>BusinessAnthropic Created a Honeypot to Lure AI Agents Into MisbehavingBy Will KnightMore StoriesMost Popular<source media=\"(max-width: 767px)\" srcSet=\"https://media.wired.com/photos/6b12d4e46098fa78b7518756/1:1/w_120,h_120,c_limit/undefined 120w\" sizes=\"100vw\"/><source media=\"(min-width: 768px)\" srcSet=\"https://media.wired.com/photos/6b12d4e46098fa78b7518756/1:1/w_120,h_120,c_limit/undefined 120w\" sizes=\"100vw\"/><img alt=\"Uncrustables Is the Nvidia of Snacks\" class=\"ResponsiveImageContainer-dkeESL cQPiWi responsive-image__image\" src=\"https://media.wired.com/photos/6b12d4e46098fa78b7518756/1:1/w_120%2Ch_120%2Cc_limit/undefined\" data-src=\"https://media.wired.com/photos/6b12d4e46098fa78b7518756/1:1/w_120%2Ch_120%2Cc_limit/undefined\"/>CultureUncrustables Is the Nvidia of SnacksMiles Klee<source media=\"(max-width: 767px)\" srcSet=\"https://media.wired.com/photos/6b13424f1b7b568cd5ab6141/1:1/w_120,h_120,c_limit/undefined 120w\" sizes=\"100vw\"/><source media=\"(min-width: 768px)\" srcSet=\"https://media.wired.com/photos/6b13424f1b7b568cd5ab6141/1:1/w_120,h_120,c_limit/undefined 120w\" sizes=\"100vw\"/><img alt=\"A Few Questions for the Guy Who Went Snorkeling in a Home Depot Retention Pond\" class=\"ResponsiveImageContainer-dkeESL cQPiWi responsive-image__image\" src=\"https://media.wired.com/photos/6b13424f1b7b568cd5ab6141/1:1/w_120%2Ch_120%2Cc_limit/undefined\" data-src=\"https://media.wired.com/photos/6b13424f1b7b568cd5ab6141/1:1/w_120%2Ch_120%2Cc_limit/undefined\"/>ScienceA Few Questions for the Guy Who Went Snorkeling in a Home Depot Retention PondNeel Dhanesha<source media=\"(max-width: 767px)\" srcSet=\"https://media.wired.com/photos/6b13160fca0103b386d88fa8/1:1/w_120,h_120,c_limit/undefined 120w\" sizes=\"100vw\"/><source media=\"(min-width: 768px)\" srcSet=\"https://media.wired.com/photos/6b13160fca0103b386d88fa8/1:1/w_120,h_120,c_limit/undefined 120w\" sizes=\"100vw\"/><img alt=\"Vagueposting Is Fueling Encryption Panic\" class=\"ResponsiveImageContainer-dkeESL cQPiWi responsive-image__image\" src=\"https://media.wired.com/photos/6b13160fca0103b386d88fa8/1:1/w_120%2Ch_120%2Cc_limit/undefined\" data-src=\"https://media.wired.com/photos/6b13160fca0103b386d88fa8/1:1/w_120%2Ch_120%2Cc_limit/undefined\"/>SecurityVagueposting Is Fueling Encryption PanicLily Hay Newman<source media=\"(max-width: 767px)\" srcSet=\"https://media.wired.com/photos/6b0fee200f68a2c8b8582e86/1:1/w_120,h_120,c_limit/undefined 120w\" sizes=\"100vw\"/><source media=\"(min-width: 768px)\" srcSet=\"https://media.wired.com/photos/6b0fee200f68a2c8b8582e86/1:1/w_120,h_120,c_limit/undefined 120w\" sizes=\"100vw\"/><img alt=\"A New Map Reveals That Empty Space Is far More Complex Than It Once Seemed\" class=\"ResponsiveImageContainer-dkeESL cQPiWi responsive-image__image\" src=\"https://media.wired.com/photos/6b0fee200f68a2c8b8582e86/1:1/w_120%2Ch_120%2Cc_limit/undefined\" data-src=\"https://media.wired.com/photos/6b0fee200f68a2c8b8582e86/1:1/w_120%2Ch_120%2Cc_limit/undefined\"/>ScienceA New Map Reveals That Empty Space Is far More Complex Than It Once SeemedPerri Thaler",
+          "summary": "<video aria-label=\"Google Wants AI Art to Grow Up—and Hired an Ex-Apple Designer to Lead the Effort\" autoplay=\"\" class=\"responsive-clip__video\" loop=\"\" muted=\"\"></video>GearGoogle Wants AI Art to Grow Up—and Hired an Ex-Apple Designer to Lead the EffortBy Julian Chokkattu<source media=\"(max-width: 767px)\" srcSet=\"https://media.wired.com/photos/6b1742fd2656b6b1127a702a/16:9/w_120,c_limit/Ex-Anthropic-Safety-Researcher-AI-Startup-Business.jpg 120w, https://media.wired.com/photos/6b1742fd2656b6b1127a702a/16:9/w_240,c_limit/Ex-Anthropic-Safety-Researcher-AI-Startup-Business.jpg 240w, https://media.wired.com/photos/6b1742fd2656b6b1127a702a/16:9/w_320,c_limit/Ex-Anthropic-Safety-Researcher-AI-Startup-Business.jpg 320w, https://media.wired.com/photos/6b1742fd2656b6b1127a702a/16:9/w_640,c_limit/Ex-Anthropic-Safety-Researcher-AI-Startup-Business.jpg 640w, https://media.wired.com/photos/6b1742fd2656b6b1127a702a/16:9/w_768,c_limit/Ex-Anthropic-Safety-Researcher-AI-Startup-Business.jpg 768w, https://media.wired.com/photos/6b1742fd2656b6b1127a702a/16:9/w_960,c_limit/Ex-Anthropic-Safety-Researcher-AI-Startup-Business.jpg 960w\" sizes=\"100vw\"/><source media=\"(min-width: 768px)\" srcSet=\"https://media.wired.com/photos/6b1742fd2656b6b1127a702a/3:2/w_120,c_limit/Ex-Anthropic-Safety-Researcher-AI-Startup-Business.jpg 120w, https://media.wired.com/photos/6b1742fd2656b6b1127a702a/3:2/w_240,c_limit/Ex-Anthropic-Safety-Researcher-AI-Startup-Business.jpg 240w, https://media.wired.com/photos/6b1742fd2656b6b1127a702a/3:2/w_320,c_limit/Ex-Anthropic-Safety-Researcher-AI-Startup-Business.jpg 320w, https://media.wired.com/photos/6b1742fd2656b6b1127a702a/3:2/w_640,c_limit/Ex-Anthropic-Safety-Researcher-AI-Startup-Business.jpg 640w, https://media.wired.com/photos/6b1742fd2656b6b1127a702a/3:2/w_768,c_limit/Ex-Anthropic-Safety-Researcher-AI-Startup-Business.jpg 768w, https://media.wired.com/photos/6b1742fd2656b6b1127a702a/3:2/w_960,c_limit/Ex-Anthropic-Safety-Researcher-AI-Startup-Business.jpg 960w, https://media.wired.com/photos/6b1742fd2656b6b1127a702a/3:2/w_1280,c_limit/Ex-Anthropic-Safety-Researcher-AI-Startup-Business.jpg 1280w\" sizes=\"100vw\"/><img alt=\"An Ex-Anthropic Researcher Wants to Fix AI’s Broken Safety Testing\" class=\"ResponsiveImageContainer-dkeESL cQPiWi responsive-image__image\" src=\"https://media.wired.com/photos/6b1742fd2656b6b1127a702a/3:2/w_1280%2Cc_limit/Ex-Anthropic-Safety-Researcher-AI-Startup-Business.jpg\" data-src=\"https://media.wired.com/photos/6b1742fd2656b6b1127a702a/3:2/w_1280%2Cc_limit/Ex-Anthropic-Safety-Researcher-AI-Startup-Business.jpg\"/>BusinessAn Ex-Anthropic Researcher Wants to Fix AI’s Broken Safety TestingBy Isabella Ward<source media=\"(max-width: 767px)\" srcSet=\"https://media.wired.com/photos/6b12ed5d1894440aea0bcfeb/16:9/w_120,c_limit/GettyImages-1245691514.jpg 120w, https://media.wired.com/photos/6b12ed5d1894440aea0bcfeb/16:9/w_240,c_limit/GettyImages-1245691514.jpg 240w, https://media.wired.com/photos/6b12ed5d1894440aea0bcfeb/16:9/w_320,c_limit/GettyImages-1245691514.jpg 320w, https://media.wired.com/photos/6b12ed5d1894440aea0bcfeb/16:9/w_640,c_limit/GettyImages-1245691514.jpg 640w, https://media.wired.com/photos/6b12ed5d1894440aea0bcfeb/16:9/w_768,c_limit/GettyImages-1245691514.jpg 768w, https://media.wired.com/photos/6b12ed5d1894440aea0bcfeb/16:9/w_960,c_limit/GettyImages-1245691514.jpg 960w\" sizes=\"100vw\"/><source media=\"(min-width: 768px)\" srcSet=\"https://media.wired.com/photos/6b12ed5d1894440aea0bcfeb/3:2/w_120,c_limit/GettyImages-1245691514.jpg 120w, https://media.wired.com/photos/6b12ed5d1894440aea0bcfeb/3:2/w_240,c_limit/GettyImages-1245691514.jpg 240w, https://media.wired.com/photos/6b12ed5d1894440aea0bcfeb/3:2/w_320,c_limit/GettyImages-1245691514.jpg 320w, https://media.wired.com/photos/6b12ed5d1894440aea0bcfeb/3:2/w_640,c_limit/GettyImages-1245691514.jpg 640w, https://media.wired.com/photos/6b12ed5d1894440aea0bcfeb/3:2/w_768,c_limit/GettyImages-1245691514.jpg 768w, https://media.wired.com/photos/6b12ed5d1894440aea0bcfeb/3:2/w_960,c_limit/GettyImages-1245691514.jpg 960w, https://media.wired.com/photos/6b12ed5d1894440aea0bcfeb/3:2/w_1280,c_limit/GettyImages-1245691514.jpg 1280w\" sizes=\"100vw\"/><img alt=\"Tidal Is Building a Safe Haven From AI Music Slop\" class=\"ResponsiveImageContainer-dkeESL cQPiWi responsive-image__image\" src=\"https://media.wired.com/photos/6b12ed5d1894440aea0bcfeb/3:2/w_1280%2Cc_limit/GettyImages-1245691514.jpg\" data-src=\"https://media.wired.com/photos/6b12ed5d1894440aea0bcfeb/3:2/w_1280%2Cc_limit/GettyImages-1245691514.jpg\"/>GearTidal Is Building a Safe Haven From AI Music SlopBy Reece Rogers<source media=\"(max-width: 767px)\" srcSet=\"https://media.wired.com/photos/6b13160fca0103b386d88fa8/16:9/w_120,c_limit/Kernel-Panic-Bad-Messaging-AI-Panic-Security.jpg 120w, https://media.wired.com/photos/6b13160fca0103b386d88fa8/16:9/w_240,c_limit/Kernel-Panic-Bad-Messaging-AI-Panic-Security.jpg 240w, https://media.wired.com/photos/6b13160fca0103b386d88fa8/16:9/w_320,c_limit/Kernel-Panic-Bad-Messaging-AI-Panic-Security.jpg 320w, https://media.wired.com/photos/6b13160fca0103b386d88fa8/16:9/w_640,c_limit/Kernel-Panic-Bad-Messaging-AI-Panic-Security.jpg 640w, https://media.wired.com/photos/6b13160fca0103b386d88fa8/16:9/w_768,c_limit/Kernel-Panic-Bad-Messaging-AI-Panic-Security.jpg 768w, https://media.wired.com/photos/6b13160fca0103b386d88fa8/16:9/w_960,c_limit/Kernel-Panic-Bad-Messaging-AI-Panic-Security.jpg 960w\" sizes=\"100vw\"/><source media=\"(min-width: 768px)\" srcSet=\"https://media.wired.com/photos/6b13160fca0103b386d88fa8/3:2/w_120,c_limit/Kernel-Panic-Bad-Messaging-AI-Panic-Security.jpg 120w, https://media.wired.com/photos/6b13160fca0103b386d88fa8/3:2/w_240,c_limit/Kernel-Panic-Bad-Messaging-AI-Panic-Security.jpg 240w, https://media.wired.com/photos/6b13160fca0103b386d88fa8/3:2/w_320,c_limit/Kernel-Panic-Bad-Messaging-AI-Panic-Security.jpg 320w, https://media.wired.com/photos/6b13160fca0103b386d88fa8/3:2/w_640,c_limit/Kernel-Panic-Bad-Messaging-AI-Panic-Security.jpg 640w, https://media.wired.com/photos/6b13160fca0103b386d88fa8/3:2/w_768,c_limit/Kernel-Panic-Bad-Messaging-AI-Panic-Security.jpg 768w, https://media.wired.com/photos/6b13160fca0103b386d88fa8/3:2/w_960,c_limit/Kernel-Panic-Bad-Messaging-AI-Panic-Security.jpg 960w, https://media.wired.com/photos/6b13160fca0103b386d88fa8/3:2/w_1280,c_limit/Kernel-Panic-Bad-Messaging-AI-Panic-Security.jpg 1280w\" sizes=\"100vw\"/><img alt=\"Vagueposting Is Fueling Encryption Panic\" class=\"ResponsiveImageContainer-dkeESL cQPiWi responsive-image__image\" src=\"https://media.wired.com/photos/6b13160fca0103b386d88fa8/3:2/w_1280%2Cc_limit/Kernel-Panic-Bad-Messaging-AI-Panic-Security.jpg\" data-src=\"https://media.wired.com/photos/6b13160fca0103b386d88fa8/3:2/w_1280%2Cc_limit/Kernel-Panic-Bad-Messaging-AI-Panic-Security.jpg\"/>SecurityVagueposting Is Fueling Encryption PanicBy Lily Hay Newman<source media=\"(max-width: 767px)\" srcSet=\"https://media.wired.com/photos/6b129ae328b0476d76c8d5c7/16:9/w_120,c_limit/GettyImages-2244624735.jpg 120w, https://media.wired.com/photos/6b129ae328b0476d76c8d5c7/16:9/w_240,c_limit/GettyImages-2244624735.jpg 240w, https://media.wired.com/photos/6b129ae328b0476d76c8d5c7/16:9/w_320,c_limit/GettyImages-2244624735.jpg 320w, https://media.wired.com/photos/6b129ae328b0476d76c8d5c7/16:9/w_640,c_limit/GettyImages-2244624735.jpg 640w, https://media.wired.com/photos/6b129ae328b0476d76c8d5c7/16:9/w_768,c_limit/GettyImages-2244624735.jpg 768w, https://media.wired.com/photos/6b129ae328b0476d76c8d5c7/16:9/w_960,c_limit/GettyImages-2244624735.jpg 960w\" sizes=\"100vw\"/><source media=\"(min-width: 768px)\" srcSet=\"https://media.wired.com/photos/6b129ae328b0476d76c8d5c7/3:2/w_120,c_limit/GettyImages-2244624735.jpg 120w, https://media.wired.com/photos/6b129ae328b0476d76c8d5c7/3:2/w_240,c_limit/GettyImages-2244624735.jpg 240w, https://media.wired.com/photos/6b129ae328b0476d76c8d5c7/3:2/w_320,c_limit/GettyImages-2244624735.jpg 320w, https://media.wired.com/photos/6b129ae328b0476d76c8d5c7/3:2/w_640,c_limit/GettyImages-2244624735.jpg 640w, https://media.wired.com/photos/6b129ae328b0476d76c8d5c7/3:2/w_768,c_limit/GettyImages-2244624735.jpg 768w, https://media.wired.com/photos/6b129ae328b0476d76c8d5c7/3:2/w_960,c_limit/GettyImages-2244624735.jpg 960w, https://media.wired.com/photos/6b129ae328b0476d76c8d5c7/3:2/w_1280,c_limit/GettyImages-2244624735.jpg 1280w\" sizes=\"100vw\"/><img alt=\"AI Toys Are Facing Extinction This Christmas\" class=\"ResponsiveImageContainer-dkeESL cQPiWi responsive-image__image\" src=\"https://media.wired.com/photos/6b129ae328b0476d76c8d5c7/3:2/w_1280%2Cc_limit/GettyImages-2244624735.jpg\" data-src=\"https://media.wired.com/photos/6b129ae328b0476d76c8d5c7/3:2/w_1280%2Cc_limit/GettyImages-2244624735.jpg\"/>GearAI Toys Are Facing Extinction This ChristmasBy Sophie Charara<source media=\"(max-width: 767px)\" srcSet=\"https://media.wired.com/photos/6b044bb153bb4d55d8bfbeda/16:9/w_120,c_limit/112326-AI%20Math%20Error.jpg 120w, https://media.wired.com/photos/6b044bb153bb4d55d8bfbeda/16:9/w_240,c_limit/112326-AI%20Math%20Error.jpg 240w, https://media.wired.com/photos/6b044bb153bb4d55d8bfbeda/16:9/w_320,c_limit/112326-AI%20Math%20Error.jpg 320w, https://media.wired.com/photos/6b044bb153bb4d55d8bfbeda/16:9/w_640,c_limit/112326-AI%20Math%20Error.jpg 640w, https://media.wired.com/photos/6b044bb153bb4d55d8bfbeda/16:9/w_768,c_limit/112326-AI%20Math%20Error.jpg 768w, https://media.wired.com/photos/6b044bb153bb4d55d8bfbeda/16:9/w_960,c_limit/112326-AI%20Math%20Error.jpg 960w\" sizes=\"100vw\"/><source media=\"(min-width: 768px)\" srcSet=\"https://media.wired.com/photos/6b044bb153bb4d55d8bfbeda/3:2/w_120,c_limit/112326-AI%20Math%20Error.jpg 120w, https://media.wired.com/photos/6b044bb153bb4d55d8bfbeda/3:2/w_240,c_limit/112326-AI%20Math%20Error.jpg 240w, https://media.wired.com/photos/6b044bb153bb4d55d8bfbeda/3:2/w_320,c_limit/112326-AI%20Math%20Error.jpg 320w, https://media.wired.com/photos/6b044bb153bb4d55d8bfbeda/3:2/w_640,c_limit/112326-AI%20Math%20Error.jpg 640w, https://media.wired.com/photos/6b044bb153bb4d55d8bfbeda/3:2/w_768,c_limit/112326-AI%20Math%20Error.jpg 768w, https://media.wired.com/photos/6b044bb153bb4d55d8bfbeda/3:2/w_960,c_limit/112326-AI%20Math%20Error.jpg 960w, https://media.wired.com/photos/6b044bb153bb4d55d8bfbeda/3:2/w_1280,c_limit/112326-AI%20Math%20Error.jpg 1280w\" sizes=\"100vw\"/><img alt=\"AI-Generated Math Is Littered With Problems. Humans Are Trying to Fix It With AI\" class=\"ResponsiveImageContainer-dkeESL cQPiWi responsive-image__image\" src=\"https://media.wired.com/photos/6b044bb153bb4d55d8bfbeda/3:2/w_1280%2Cc_limit/112326-AI%2520Math%2520Error.jpg\" data-src=\"https://media.wired.com/photos/6b044bb153bb4d55d8bfbeda/3:2/w_1280%2Cc_limit/112326-AI%2520Math%2520Error.jpg\"/>ScienceAI-Generated Math Is Littered With Problems. Humans Are Trying to Fix It With AIBy Isabella Ward<source media=\"(max-width: 767px)\" srcSet=\"https://media.wired.com/photos/6b0f3c3f04e6194498e45ac8/16:9/w_120,c_limit/Model-Behavior-Jensen-Testifies-Business.jpg 120w, https://media.wired.com/photos/6b0f3c3f04e6194498e45ac8/16:9/w_240,c_limit/Model-Behavior-Jensen-Testifies-Business.jpg 240w, https://media.wired.com/photos/6b0f3c3f04e6194498e45ac8/16:9/w_320,c_limit/Model-Behavior-Jensen-Testifies-Business.jpg 320w, https://media.wired.com/photos/6b0f3c3f04e6194498e45ac8/16:9/w_640,c_limit/Model-Behavior-Jensen-Testifies-Business.jpg 640w, https://media.wired.com/photos/6b0f3c3f04e6194498e45ac8/16:9/w_768,c_limit/Model-Behavior-Jensen-Testifies-Business.jpg 768w, https://media.wired.com/photos/6b0f3c3f04e6194498e45ac8/16:9/w_960,c_limit/Model-Behavior-Jensen-Testifies-Business.jpg 960w\" sizes=\"100vw\"/><source media=\"(min-width: 768px)\" srcSet=\"https://media.wired.com/photos/6b0f3c3f04e6194498e45ac8/3:2/w_120,c_limit/Model-Behavior-Jensen-Testifies-Business.jpg 120w, https://media.wired.com/photos/6b0f3c3f04e6194498e45ac8/3:2/w_240,c_limit/Model-Behavior-Jensen-Testifies-Business.jpg 240w, https://media.wired.com/photos/6b0f3c3f04e6194498e45ac8/3:2/w_320,c_limit/Model-Behavior-Jensen-Testifies-Business.jpg 320w, https://media.wired.com/photos/6b0f3c3f04e6194498e45ac8/3:2/w_640,c_limit/Model-Behavior-Jensen-Testifies-Business.jpg 640w, https://media.wired.com/photos/6b0f3c3f04e6194498e45ac8/3:2/w_768,c_limit/Model-Behavior-Jensen-Testifies-Business.jpg 768w, https://media.wired.com/photos/6b0f3c3f04e6194498e45ac8/3:2/w_960,c_limit/Model-Behavior-Jensen-Testifies-Business.jpg 960w, https://media.wired.com/photos/6b0f3c3f04e6194498e45ac8/3:2/w_1280,c_limit/Model-Behavior-Jensen-Testifies-Business.jpg 1280w\" sizes=\"100vw\"/><img alt=\"Jensen Huang’s Story Keeps Changing\" class=\"ResponsiveImageContainer-dkeESL cQPiWi responsive-image__image\" src=\"https://media.wired.com/photos/6b0f3c3f04e6194498e45ac8/3:2/w_1280%2Cc_limit/Model-Behavior-Jensen-Testifies-Business.jpg\" data-src=\"https://media.wired.com/photos/6b0f3c3f04e6194498e45ac8/3:2/w_1280%2Cc_limit/Model-Behavior-Jensen-Testifies-Business.jpg\"/>BusinessJensen Huang’s Story Keeps ChangingBy Lauren Goode and Louise Matsakis<source media=\"(max-width: 767px)\" srcSet=\"https://media.wired.com/photos/6b1167ec897a7b478d44f9b6/16:9/w_120,c_limit/IMG_1924.JPG 120w, https://media.wired.com/photos/6b1167ec897a7b478d44f9b6/16:9/w_240,c_limit/IMG_1924.JPG 240w, https://media.wired.com/photos/6b1167ec897a7b478d44f9b6/16:9/w_320,c_limit/IMG_1924.JPG 320w, https://media.wired.com/photos/6b1167ec897a7b478d44f9b6/16:9/w_640,c_limit/IMG_1924.JPG 640w, https://media.wired.com/photos/6b1167ec897a7b478d44f9b6/16:9/w_768,c_limit/IMG_1924.JPG 768w, https://media.wired.com/photos/6b1167ec897a7b478d44f9b6/16:9/w_960,c_limit/IMG_1924.JPG 960w\" sizes=\"100vw\"/><source media=\"(min-width: 768px)\" srcSet=\"https://media.wired.com/photos/6b1167ec897a7b478d44f9b6/3:2/w_120,c_limit/IMG_1924.JPG 120w, https://media.wired.com/photos/6b1167ec897a7b478d44f9b6/3:2/w_240,c_limit/IMG_1924.JPG 240w, https://media.wired.com/photos/6b1167ec897a7b478d44f9b6/3:2/w_320,c_limit/IMG_1924.JPG 320w, https://media.wired.com/photos/6b1167ec897a7b478d44f9b6/3:2/w_640,c_limit/IMG_1924.JPG 640w, https://media.wired.com/photos/6b1167ec897a7b478d44f9b6/3:2/w_768,c_limit/IMG_1924.JPG 768w, https://media.wired.com/photos/6b1167ec897a7b478d44f9b6/3:2/w_960,c_limit/IMG_1924.JPG 960w, https://media.wired.com/photos/6b1167ec897a7b478d44f9b6/3:2/w_1280,c_limit/IMG_1924.JPG 1280w\" sizes=\"100vw\"/><img alt=\"That Dystopian AI Breakup Service Is Actually a Marketing Stunt\" class=\"ResponsiveImageContainer-dkeESL cQPiWi responsive-image__image\" src=\"https://media.wired.com/photos/6b1167ec897a7b478d44f9b6/3:2/w_1280%2Cc_limit/IMG_1924.JPG\" data-src=\"https://media.wired.com/photos/6b1167ec897a7b478d44f9b6/3:2/w_1280%2Cc_limit/IMG_1924.JPG\"/>CultureThat Dystopian AI Breakup Service Is Actually a Marketing StuntBy Jason Parham<source media=\"(max-width: 767px)\" srcSet=\"https://media.wired.com/photos/6b10607c8eb2493e59e273b7/16:9/w_120,c_limit/OpenAI-Faces-Major-Complaint-UN-Business-2305723022.jpg 120w, https://media.wired.com/photos/6b10607c8eb2493e59e273b7/16:9/w_240,c_limit/OpenAI-Faces-Major-Complaint-UN-Business-2305723022.jpg 240w, https://media.wired.com/photos/6b10607c8eb2493e59e273b7/16:9/w_320,c_limit/OpenAI-Faces-Major-Complaint-UN-Business-2305723022.jpg 320w, https://media.wired.com/photos/6b10607c8eb2493e59e273b7/16:9/w_640,c_limit/OpenAI-Faces-Major-Complaint-UN-Business-2305723022.jpg 640w, https://media.wired.com/photos/6b10607c8eb2493e59e273b7/16:9/w_768,c_limit/OpenAI-Faces-Major-Complaint-UN-Business-2305723022.jpg 768w, https://media.wired.com/photos/6b10607c8eb2493e59e273b7/16:9/w_960,c_limit/OpenAI-Faces-Major-Complaint-UN-Business-2305723022.jpg 960w\" sizes=\"100vw\"/><source media=\"(min-width: 768px)\" srcSet=\"https://media.wired.com/photos/6b10607c8eb2493e59e273b7/3:2/w_120,c_limit/OpenAI-Faces-Major-Complaint-UN-Business-2305723022.jpg 120w, https://media.wired.com/photos/6b10607c8eb2493e59e273b7/3:2/w_240,c_limit/OpenAI-Faces-Major-Complaint-UN-Business-2305723022.jpg 240w, https://media.wired.com/photos/6b10607c8eb2493e59e273b7/3:2/w_320,c_limit/OpenAI-Faces-Major-Complaint-UN-Business-2305723022.jpg 320w, https://media.wired.com/photos/6b10607c8eb2493e59e273b7/3:2/w_640,c_limit/OpenAI-Faces-Major-Complaint-UN-Business-2305723022.jpg 640w, https://media.wired.com/photos/6b10607c8eb2493e59e273b7/3:2/w_768,c_limit/OpenAI-Faces-Major-Complaint-UN-Business-2305723022.jpg 768w, https://media.wired.com/photos/6b10607c8eb2493e59e273b7/3:2/w_960,c_limit/OpenAI-Faces-Major-Complaint-UN-Business-2305723022.jpg 960w, https://media.wired.com/photos/6b10607c8eb2493e59e273b7/3:2/w_1280,c_limit/OpenAI-Faces-Major-Complaint-UN-Business-2305723022.jpg 1280w\" sizes=\"100vw\"/><img alt=\"New Human Rights Complaint Targets OpenAI’s Emissions\" class=\"ResponsiveImageContainer-dkeESL cQPiWi responsive-image__image\" src=\"https://media.wired.com/photos/6b10607c8eb2493e59e273b7/3:2/w_1280%2Cc_limit/OpenAI-Faces-Major-Complaint-UN-Business-2305723022.jpg\" data-src=\"https://media.wired.com/photos/6b10607c8eb2493e59e273b7/3:2/w_1280%2Cc_limit/OpenAI-Faces-Major-Complaint-UN-Business-2305723022.jpg\"/>ScienceNew Human Rights Complaint Targets OpenAI’s EmissionsBy Molly Taft<source media=\"(max-width: 767px)\" srcSet=\"https://media.wired.com/photos/6b0f408a3c014997828470dd/16:9/w_120,c_limit/AI-Lab-Recursive-Self-Improvement-AI-Business.jpg 120w, https://media.wired.com/photos/6b0f408a3c014997828470dd/16:9/w_240,c_limit/AI-Lab-Recursive-Self-Improvement-AI-Business.jpg 240w, https://media.wired.com/photos/6b0f408a3c014997828470dd/16:9/w_320,c_limit/AI-Lab-Recursive-Self-Improvement-AI-Business.jpg 320w, https://media.wired.com/photos/6b0f408a3c014997828470dd/16:9/w_640,c_limit/AI-Lab-Recursive-Self-Improvement-AI-Business.jpg 640w, https://media.wired.com/photos/6b0f408a3c014997828470dd/16:9/w_768,c_limit/AI-Lab-Recursive-Self-Improvement-AI-Business.jpg 768w, https://media.wired.com/photos/6b0f408a3c014997828470dd/16:9/w_960,c_limit/AI-Lab-Recursive-Self-Improvement-AI-Business.jpg 960w\" sizes=\"100vw\"/><source media=\"(min-width: 768px)\" srcSet=\"https://media.wired.com/photos/6b0f408a3c014997828470dd/3:2/w_120,c_limit/AI-Lab-Recursive-Self-Improvement-AI-Business.jpg 120w, https://media.wired.com/photos/6b0f408a3c014997828470dd/3:2/w_240,c_limit/AI-Lab-Recursive-Self-Improvement-AI-Business.jpg 240w, https://media.wired.com/photos/6b0f408a3c014997828470dd/3:2/w_320,c_limit/AI-Lab-Recursive-Self-Improvement-AI-Business.jpg 320w, https://media.wired.com/photos/6b0f408a3c014997828470dd/3:2/w_640,c_limit/AI-Lab-Recursive-Self-Improvement-AI-Business.jpg 640w, https://media.wired.com/photos/6b0f408a3c014997828470dd/3:2/w_768,c_limit/AI-Lab-Recursive-Self-Improvement-AI-Business.jpg 768w, https://media.wired.com/photos/6b0f408a3c014997828470dd/3:2/w_960,c_limit/AI-Lab-Recursive-Self-Improvement-AI-Business.jpg 960w, https://media.wired.com/photos/6b0f408a3c014997828470dd/3:2/w_1280,c_limit/AI-Lab-Recursive-Self-Improvement-AI-Business.jpg 1280w\" sizes=\"100vw\"/><img alt=\"Don’t Panic: AI Is Still Too Lazy to Improve Itself (For Now)\" class=\"ResponsiveImageContainer-dkeESL cQPiWi responsive-image__image\" src=\"https://media.wired.com/photos/6b0f408a3c014997828470dd/3:2/w_1280%2Cc_limit/AI-Lab-Recursive-Self-Improvement-AI-Business.jpg\" data-src=\"https://media.wired.com/photos/6b0f408a3c014997828470dd/3:2/w_1280%2Cc_limit/AI-Lab-Recursive-Self-Improvement-AI-Business.jpg\"/>BusinessDon’t Panic: AI Is Still Too Lazy to Improve Itself (For Now)By Will Knight<source media=\"(max-width: 767px)\" srcSet=\"https://media.wired.com/photos/6b103afb386974474b215cab/16:9/w_120,c_limit/120226-EU%20Deepfake%20Porn.jpg 120w, https://media.wired.com/photos/6b103afb386974474b215cab/16:9/w_240,c_limit/120226-EU%20Deepfake%20Porn.jpg 240w, https://media.wired.com/photos/6b103afb386974474b215cab/16:9/w_320,c_limit/120226-EU%20Deepfake%20Porn.jpg 320w, https://media.wired.com/photos/6b103afb386974474b215cab/16:9/w_640,c_limit/120226-EU%20Deepfake%20Porn.jpg 640w, https://media.wired.com/photos/6b103afb386974474b215cab/16:9/w_768,c_limit/120226-EU%20Deepfake%20Porn.jpg 768w, https://media.wired.com/photos/6b103afb386974474b215cab/16:9/w_960,c_limit/120226-EU%20Deepfake%20Porn.jpg 960w\" sizes=\"100vw\"/><source media=\"(min-width: 768px)\" srcSet=\"https://media.wired.com/photos/6b103afb386974474b215cab/3:2/w_120,c_limit/120226-EU%20Deepfake%20Porn.jpg 120w, https://media.wired.com/photos/6b103afb386974474b215cab/3:2/w_240,c_limit/120226-EU%20Deepfake%20Porn.jpg 240w, https://media.wired.com/photos/6b103afb386974474b215cab/3:2/w_320,c_limit/120226-EU%20Deepfake%20Porn.jpg 320w, https://media.wired.com/photos/6b103afb386974474b215cab/3:2/w_640,c_limit/120226-EU%20Deepfake%20Porn.jpg 640w, https://media.wired.com/photos/6b103afb386974474b215cab/3:2/w_768,c_limit/120226-EU%20Deepfake%20Porn.jpg 768w, https://media.wired.com/photos/6b103afb386974474b215cab/3:2/w_960,c_limit/120226-EU%20Deepfake%20Porn.jpg 960w, https://media.wired.com/photos/6b103afb386974474b215cab/3:2/w_1280,c_limit/120226-EU%20Deepfake%20Porn.jpg 1280w\" sizes=\"100vw\"/><img alt=\"Popular Deepfake ‘Nudify’ Apps Are Still Available in Europe Despite Ban\" class=\"ResponsiveImageContainer-dkeESL cQPiWi responsive-image__image\" src=\"https://media.wired.com/photos/6b103afb386974474b215cab/3:2/w_1280%2Cc_limit/120226-EU%2520Deepfake%2520Porn.jpg\" data-src=\"https://media.wired.com/photos/6b103afb386974474b215cab/3:2/w_1280%2Cc_limit/120226-EU%2520Deepfake%2520Porn.jpg\"/>BusinessPopular Deepfake ‘Nudify’ Apps Are Still Available in Europe Despite BanBy Joel Khalili<source media=\"(max-width: 767px)\" srcSet=\"https://media.wired.com/photos/6b06f4d2c3af37e5a5191f64/16:9/w_120,c_limit/Local-AI-still.jpg 120w, https://media.wired.com/photos/6b06f4d2c3af37e5a5191f64/16:9/w_240,c_limit/Local-AI-still.jpg 240w, https://media.wired.com/photos/6b06f4d2c3af37e5a5191f64/16:9/w_320,c_limit/Local-AI-still.jpg 320w, https://media.wired.com/photos/6b06f4d2c3af37e5a5191f64/16:9/w_640,c_limit/Local-AI-still.jpg 640w, https://media.wired.com/photos/6b06f4d2c3af37e5a5191f64/16:9/w_768,c_limit/Local-AI-still.jpg 768w, https://media.wired.com/photos/6b06f4d2c3af37e5a5191f64/16:9/w_960,c_limit/Local-AI-still.jpg 960w\" sizes=\"100vw\"/><source media=\"(min-width: 768px)\" srcSet=\"https://media.wired.com/photos/6b06f4d2c3af37e5a5191f64/3:2/w_120,c_limit/Local-AI-still.jpg 120w, https://media.wired.com/photos/6b06f4d2c3af37e5a5191f64/3:2/w_240,c_limit/Local-AI-still.jpg 240w, https://media.wired.com/photos/6b06f4d2c3af37e5a5191f64/3:2/w_320,c_limit/Local-AI-still.jpg 320w, https://media.wired.com/photos/6b06f4d2c3af37e5a5191f64/3:2/w_640,c_limit/Local-AI-still.jpg 640w, https://media.wired.com/photos/6b06f4d2c3af37e5a5191f64/3:2/w_768,c_limit/Local-AI-still.jpg 768w, https://media.wired.com/photos/6b06f4d2c3af37e5a5191f64/3:2/w_960,c_limit/Local-AI-still.jpg 960w, https://media.wired.com/photos/6b06f4d2c3af37e5a5191f64/3:2/w_1280,c_limit/Local-AI-still.jpg 1280w\" sizes=\"100vw\"/><img alt=\"AI Has So Many Problems. Local AI Might Solve Them All\" class=\"ResponsiveImageContainer-dkeESL cQPiWi responsive-image__image\" src=\"https://media.wired.com/photos/6b06f4d2c3af37e5a5191f64/3:2/w_1280%2Cc_limit/Local-AI-still.jpg\" data-src=\"https://media.wired.com/photos/6b06f4d2c3af37e5a5191f64/3:2/w_1280%2Cc_limit/Local-AI-still.jpg\"/>The Big StoryAI Has So Many Problems. Local AI Might Solve Them AllBy Anthony Lydgate<source media=\"(max-width: 767px)\" srcSet=\"https://media.wired.com/photos/6b0db87536ddeb589ef175ca/16:9/w_120,c_limit/Science_Elonneuralink_v3.jpg 120w, https://media.wired.com/photos/6b0db87536ddeb589ef175ca/16:9/w_240,c_limit/Science_Elonneuralink_v3.jpg 240w, https://media.wired.com/photos/6b0db87536ddeb589ef175ca/16:9/w_320,c_limit/Science_Elonneuralink_v3.jpg 320w, https://media.wired.com/photos/6b0db87536ddeb589ef175ca/16:9/w_640,c_limit/Science_Elonneuralink_v3.jpg 640w, https://media.wired.com/photos/6b0db87536ddeb589ef175ca/16:9/w_768,c_limit/Science_Elonneuralink_v3.jpg 768w, https://media.wired.com/photos/6b0db87536ddeb589ef175ca/16:9/w_960,c_limit/Science_Elonneuralink_v3.jpg 960w\" sizes=\"100vw\"/><source media=\"(min-width: 768px)\" srcSet=\"https://media.wired.com/photos/6b0db87536ddeb589ef175ca/3:2/w_120,c_limit/Science_Elonneuralink_v3.jpg 120w, https://media.wired.com/photos/6b0db87536ddeb589ef175ca/3:2/w_240,c_limit/Science_Elonneuralink_v3.jpg 240w, https://media.wired.com/photos/6b0db87536ddeb589ef175ca/3:2/w_320,c_limit/Science_Elonneuralink_v3.jpg 320w, https://media.wired.com/photos/6b0db87536ddeb589ef175ca/3:2/w_640,c_limit/Science_Elonneuralink_v3.jpg 640w, https://media.wired.com/photos/6b0db87536ddeb589ef175ca/3:2/w_768,c_limit/Science_Elonneuralink_v3.jpg 768w, https://media.wired.com/photos/6b0db87536ddeb589ef175ca/3:2/w_960,c_limit/Science_Elonneuralink_v3.jpg 960w, https://media.wired.com/photos/6b0db87536ddeb589ef175ca/3:2/w_1280,c_limit/Science_Elonneuralink_v3.jpg 1280w\" sizes=\"100vw\"/><img alt=\"Elon Musk’s Neuralink Widens Its Lead in the Brain Implant Race\" class=\"ResponsiveImageContainer-dkeESL cQPiWi responsive-image__image\" src=\"https://media.wired.com/photos/6b0db87536ddeb589ef175ca/3:2/w_1280%2Cc_limit/Science_Elonneuralink_v3.jpg\" data-src=\"https://media.wired.com/photos/6b0db87536ddeb589ef175ca/3:2/w_1280%2Cc_limit/Science_Elonneuralink_v3.jpg\"/>ScienceElon Musk’s Neuralink Widens Its Lead in the Brain Implant RaceBy Emily Mullin<source media=\"(max-width: 767px)\" srcSet=\"https://media.wired.com/photos/6b0f028f18a8cf8c7ea0605b/16:9/w_120,c_limit/image%20(1).png 120w, https://media.wired.com/photos/6b0f028f18a8cf8c7ea0605b/16:9/w_240,c_limit/image%20(1).png 240w, https://media.wired.com/photos/6b0f028f18a8cf8c7ea0605b/16:9/w_320,c_limit/image%20(1).png 320w, https://media.wired.com/photos/6b0f028f18a8cf8c7ea0605b/16:9/w_640,c_limit/image%20(1).png 640w, https://media.wired.com/photos/6b0f028f18a8cf8c7ea0605b/16:9/w_768,c_limit/image%20(1).png 768w, https://media.wired.com/photos/6b0f028f18a8cf8c7ea0605b/16:9/w_960,c_limit/image%20(1).png 960w\" sizes=\"100vw\"/><source media=\"(min-width: 768px)\" srcSet=\"https://media.wired.com/photos/6b0f028f18a8cf8c7ea0605b/3:2/w_120,c_limit/image%20(1).png 120w, https://media.wired.com/photos/6b0f028f18a8cf8c7ea0605b/3:2/w_240,c_limit/image%20(1).png 240w, https://media.wired.com/photos/6b0f028f18a8cf8c7ea0605b/3:2/w_320,c_limit/image%20(1).png 320w, https://media.wired.com/photos/6b0f028f18a8cf8c7ea0605b/3:2/w_640,c_limit/image%20(1).png 640w, https://media.wired.com/photos/6b0f028f18a8cf8c7ea0605b/3:2/w_768,c_limit/image%20(1).png 768w, https://media.wired.com/photos/6b0f028f18a8cf8c7ea0605b/3:2/w_960,c_limit/image%20(1).png 960w, https://media.wired.com/photos/6b0f028f18a8cf8c7ea0605b/3:2/w_1280,c_limit/image%20(1).png 1280w\" sizes=\"100vw\"/><img alt=\"Amazon Says Its Open-Weight Ergo AI Model Is the ‘Most Capable’ to Date\" class=\"ResponsiveImageContainer-dkeESL cQPiWi responsive-image__image\" src=\"https://media.wired.com/photos/6b0f028f18a8cf8c7ea0605b/3:2/w_1280%2Cc_limit/image%2520(1).png\" data-src=\"https://media.wired.com/photos/6b0f028f18a8cf8c7ea0605b/3:2/w_1280%2Cc_limit/image%2520(1).png\"/>BusinessAmazon Says Its Open-Weight Ergo AI Model Is the ‘Most Capable’ to DateBy Will Knight<source media=\"(max-width: 767px)\" srcSet=\"https://media.wired.com/photos/6b0e162851db91d7e4aa5fdd/16:9/w_120,c_limit/Losing-Our-Greats-Culture.jpg 120w, https://media.wired.com/photos/6b0e162851db91d7e4aa5fdd/16:9/w_240,c_limit/Losing-Our-Greats-Culture.jpg 240w, https://media.wired.com/photos/6b0e162851db91d7e4aa5fdd/16:9/w_320,c_limit/Losing-Our-Greats-Culture.jpg 320w, https://media.wired.com/photos/6b0e162851db91d7e4aa5fdd/16:9/w_640,c_limit/Losing-Our-Greats-Culture.jpg 640w, https://media.wired.com/photos/6b0e162851db91d7e4aa5fdd/16:9/w_768,c_limit/Losing-Our-Greats-Culture.jpg 768w, https://media.wired.com/photos/6b0e162851db91d7e4aa5fdd/16:9/w_960,c_limit/Losing-Our-Greats-Culture.jpg 960w\" sizes=\"100vw\"/><source media=\"(min-width: 768px)\" srcSet=\"https://media.wired.com/photos/6b0e162851db91d7e4aa5fdd/3:2/w_120,c_limit/Losing-Our-Greats-Culture.jpg 120w, https://media.wired.com/photos/6b0e162851db91d7e4aa5fdd/3:2/w_240,c_limit/Losing-Our-Greats-Culture.jpg 240w, https://media.wired.com/photos/6b0e162851db91d7e4aa5fdd/3:2/w_320,c_limit/Losing-Our-Greats-Culture.jpg 320w, https://media.wired.com/photos/6b0e162851db91d7e4aa5fdd/3:2/w_640,c_limit/Losing-Our-Greats-Culture.jpg 640w, https://media.wired.com/photos/6b0e162851db91d7e4aa5fdd/3:2/w_768,c_limit/Losing-Our-Greats-Culture.jpg 768w, https://media.wired.com/photos/6b0e162851db91d7e4aa5fdd/3:2/w_960,c_limit/Losing-Our-Greats-Culture.jpg 960w, https://media.wired.com/photos/6b0e162851db91d7e4aa5fdd/3:2/w_1280,c_limit/Losing-Our-Greats-Culture.jpg 1280w\" sizes=\"100vw\"/><img alt=\"Major Artists and Creatives Are Pissing Off Fans With AI\" class=\"ResponsiveImageContainer-dkeESL cQPiWi responsive-image__image\" src=\"https://media.wired.com/photos/6b0e162851db91d7e4aa5fdd/3:2/w_1280%2Cc_limit/Losing-Our-Greats-Culture.jpg\" data-src=\"https://media.wired.com/photos/6b0e162851db91d7e4aa5fdd/3:2/w_1280%2Cc_limit/Losing-Our-Greats-Culture.jpg\"/>CultureMajor Artists and Creatives Are Pissing Off Fans With AIBy Miles Klee<source media=\"(max-width: 767px)\" srcSet=\"https://media.wired.com/photos/6b0e834bd3b8ee10bb22cf39/16:9/w_120,c_limit/Cover%20-%20YouTube%20Recap.png 120w, https://media.wired.com/photos/6b0e834bd3b8ee10bb22cf39/16:9/w_240,c_limit/Cover%20-%20YouTube%20Recap.png 240w, https://media.wired.com/photos/6b0e834bd3b8ee10bb22cf39/16:9/w_320,c_limit/Cover%20-%20YouTube%20Recap.png 320w, https://media.wired.com/photos/6b0e834bd3b8ee10bb22cf39/16:9/w_640,c_limit/Cover%20-%20YouTube%20Recap.png 640w, https://media.wired.com/photos/6b0e834bd3b8ee10bb22cf39/16:9/w_768,c_limit/Cover%20-%20YouTube%20Recap.png 768w, https://media.wired.com/photos/6b0e834bd3b8ee10bb22cf39/16:9/w_960,c_limit/Cover%20-%20YouTube%20Recap.png 960w\" sizes=\"100vw\"/><source media=\"(min-width: 768px)\" srcSet=\"https://media.wired.com/photos/6b0e834bd3b8ee10bb22cf39/3:2/w_120,c_limit/Cover%20-%20YouTube%20Recap.png 120w, https://media.wired.com/photos/6b0e834bd3b8ee10bb22cf39/3:2/w_240,c_limit/Cover%20-%20YouTube%20Recap.png 240w, https://media.wired.com/photos/6b0e834bd3b8ee10bb22cf39/3:2/w_320,c_limit/Cover%20-%20YouTube%20Recap.png 320w, https://media.wired.com/photos/6b0e834bd3b8ee10bb22cf39/3:2/w_640,c_limit/Cover%20-%20YouTube%20Recap.png 640w, https://media.wired.com/photos/6b0e834bd3b8ee10bb22cf39/3:2/w_768,c_limit/Cover%20-%20YouTube%20Recap.png 768w, https://media.wired.com/photos/6b0e834bd3b8ee10bb22cf39/3:2/w_960,c_limit/Cover%20-%20YouTube%20Recap.png 960w, https://media.wired.com/photos/6b0e834bd3b8ee10bb22cf39/3:2/w_1280,c_limit/Cover%20-%20YouTube%20Recap.png 1280w\" sizes=\"100vw\"/><img alt=\"YouTube Used AI to Make Your Year-End Recap Extremely Personal\" class=\"ResponsiveImageContainer-dkeESL cQPiWi responsive-image__image\" src=\"https://media.wired.com/photos/6b0e834bd3b8ee10bb22cf39/3:2/w_1280%2Cc_limit/Cover%2520-%2520YouTube%2520Recap.png\" data-src=\"https://media.wired.com/photos/6b0e834bd3b8ee10bb22cf39/3:2/w_1280%2Cc_limit/Cover%2520-%2520YouTube%2520Recap.png\"/>GearYouTube Used AI to Make Your Year-End Recap Extremely PersonalBy Reece Rogers<source media=\"(max-width: 767px)\" srcSet=\"https://media.wired.com/photos/6b00c5fa35cb0e2956884521/16:9/w_120,c_limit/Michelle-Hunter-BR2099-4.jpg 120w, https://media.wired.com/photos/6b00c5fa35cb0e2956884521/16:9/w_240,c_limit/Michelle-Hunter-BR2099-4.jpg 240w, https://media.wired.com/photos/6b00c5fa35cb0e2956884521/16:9/w_320,c_limit/Michelle-Hunter-BR2099-4.jpg 320w, https://media.wired.com/photos/6b00c5fa35cb0e2956884521/16:9/w_640,c_limit/Michelle-Hunter-BR2099-4.jpg 640w, https://media.wired.com/photos/6b00c5fa35cb0e2956884521/16:9/w_768,c_limit/Michelle-Hunter-BR2099-4.jpg 768w, https://media.wired.com/photos/6b00c5fa35cb0e2956884521/16:9/w_960,c_limit/Michelle-Hunter-BR2099-4.jpg 960w\" sizes=\"100vw\"/><source media=\"(min-width: 768px)\" srcSet=\"https://media.wired.com/photos/6b00c5fa35cb0e2956884521/3:2/w_120,c_limit/Michelle-Hunter-BR2099-4.jpg 120w, https://media.wired.com/photos/6b00c5fa35cb0e2956884521/3:2/w_240,c_limit/Michelle-Hunter-BR2099-4.jpg 240w, https://media.wired.com/photos/6b00c5fa35cb0e2956884521/3:2/w_320,c_limit/Michelle-Hunter-BR2099-4.jpg 320w, https://media.wired.com/photos/6b00c5fa35cb0e2956884521/3:2/w_640,c_limit/Michelle-Hunter-BR2099-4.jpg 640w, https://media.wired.com/photos/6b00c5fa35cb0e2956884521/3:2/w_768,c_limit/Michelle-Hunter-BR2099-4.jpg 768w, https://media.wired.com/photos/6b00c5fa35cb0e2956884521/3:2/w_960,c_limit/Michelle-Hunter-BR2099-4.jpg 960w, https://media.wired.com/photos/6b00c5fa35cb0e2956884521/3:2/w_1280,c_limit/Michelle-Hunter-BR2099-4.jpg 1280w\" sizes=\"100vw\"/><img alt=\"Hunter Schafer and Michelle Yeoh Are Sci-Fi’s New Favorite Duo\" class=\"ResponsiveImageContainer-dkeESL cQPiWi responsive-image__image\" src=\"https://media.wired.com/photos/6b00c5fa35cb0e2956884521/3:2/w_1280%2Cc_limit/Michelle-Hunter-BR2099-4.jpg\" data-src=\"https://media.wired.com/photos/6b00c5fa35cb0e2956884521/3:2/w_1280%2Cc_limit/Michelle-Hunter-BR2099-4.jpg\"/>CultureHunter Schafer and Michelle Yeoh Are Sci-Fi’s New Favorite DuoBy Angela Watercutter<source media=\"(max-width: 767px)\" srcSet=\"https://media.wired.com/photos/6b00a81e4b64152328996629/16:9/w_120,c_limit/Blade-Runner-BTS-Culture-BLDR_S1_SpinnerRock_UT_240903_ENOCLA_00320-1_V5.jpg 120w, https://media.wired.com/photos/6b00a81e4b64152328996629/16:9/w_240,c_limit/Blade-Runner-BTS-Culture-BLDR_S1_SpinnerRock_UT_240903_ENOCLA_00320-1_V5.jpg 240w, https://media.wired.com/photos/6b00a81e4b64152328996629/16:9/w_320,c_limit/Blade-Runner-BTS-Culture-BLDR_S1_SpinnerRock_UT_240903_ENOCLA_00320-1_V5.jpg 320w, https://media.wired.com/photos/6b00a81e4b64152328996629/16:9/w_640,c_limit/Blade-Runner-BTS-Culture-BLDR_S1_SpinnerRock_UT_240903_ENOCLA_00320-1_V5.jpg 640w, https://media.wired.com/photos/6b00a81e4b64152328996629/16:9/w_768,c_limit/Blade-Runner-BTS-Culture-BLDR_S1_SpinnerRock_UT_240903_ENOCLA_00320-1_V5.jpg 768w, https://media.wired.com/photos/6b00a81e4b64152328996629/16:9/w_960,c_limit/Blade-Runner-BTS-Culture-BLDR_S1_SpinnerRock_UT_240903_ENOCLA_00320-1_V5.jpg 960w\" sizes=\"100vw\"/><source media=\"(min-width: 768px)\" srcSet=\"https://media.wired.com/photos/6b00a81e4b64152328996629/3:2/w_120,c_limit/Blade-Runner-BTS-Culture-BLDR_S1_SpinnerRock_UT_240903_ENOCLA_00320-1_V5.jpg 120w, https://media.wired.com/photos/6b00a81e4b64152328996629/3:2/w_240,c_limit/Blade-Runner-BTS-Culture-BLDR_S1_SpinnerRock_UT_240903_ENOCLA_00320-1_V5.jpg 240w, https://media.wired.com/photos/6b00a81e4b64152328996629/3:2/w_320,c_limit/Blade-Runner-BTS-Culture-BLDR_S1_SpinnerRock_UT_240903_ENOCLA_00320-1_V5.jpg 320w, https://media.wired.com/photos/6b00a81e4b64152328996629/3:2/w_640,c_limit/Blade-Runner-BTS-Culture-BLDR_S1_SpinnerRock_UT_240903_ENOCLA_00320-1_V5.jpg 640w, https://media.wired.com/photos/6b00a81e4b64152328996629/3:2/w_768,c_limit/Blade-Runner-BTS-Culture-BLDR_S1_SpinnerRock_UT_240903_ENOCLA_00320-1_V5.jpg 768w, https://media.wired.com/photos/6b00a81e4b64152328996629/3:2/w_960,c_limit/Blade-Runner-BTS-Culture-BLDR_S1_SpinnerRock_UT_240903_ENOCLA_00320-1_V5.jpg 960w, https://media.wired.com/photos/6b00a81e4b64152328996629/3:2/w_1280,c_limit/Blade-Runner-BTS-Culture-BLDR_S1_SpinnerRock_UT_240903_ENOCLA_00320-1_V5.jpg 1280w\" sizes=\"100vw\"/><img alt=\"The Inside Story of How Blade Runner 2099 Re-Creates One of Sci-Fi’s Most Iconic Worlds\" class=\"ResponsiveImageContainer-dkeESL cQPiWi responsive-image__image\" src=\"https://media.wired.com/photos/6b00a81e4b64152328996629/3:2/w_1280%2Cc_limit/Blade-Runner-BTS-Culture-BLDR_S1_SpinnerRock_UT_240903_ENOCLA_00320-1_V5.jpg\" data-src=\"https://media.wired.com/photos/6b00a81e4b64152328996629/3:2/w_1280%2Cc_limit/Blade-Runner-BTS-Culture-BLDR_S1_SpinnerRock_UT_240903_ENOCLA_00320-1_V5.jpg\"/>CultureThe Inside Story of How Blade Runner 2099 Re-Creates One of Sci-Fi’s Most Iconic WorldsBy Angela Watercutter<source media=\"(max-width: 767px)\" srcSet=\"https://media.wired.com/photos/6b0dab1b632dff09d99e1d26/16:9/w_120,c_limit/113026-Abtrophic.jpg 120w, https://media.wired.com/photos/6b0dab1b632dff09d99e1d26/16:9/w_240,c_limit/113026-Abtrophic.jpg 240w, https://media.wired.com/photos/6b0dab1b632dff09d99e1d26/16:9/w_320,c_limit/113026-Abtrophic.jpg 320w, https://media.wired.com/photos/6b0dab1b632dff09d99e1d26/16:9/w_640,c_limit/113026-Abtrophic.jpg 640w, https://media.wired.com/photos/6b0dab1b632dff09d99e1d26/16:9/w_768,c_limit/113026-Abtrophic.jpg 768w, https://media.wired.com/photos/6b0dab1b632dff09d99e1d26/16:9/w_960,c_limit/113026-Abtrophic.jpg 960w\" sizes=\"100vw\"/><source media=\"(min-width: 768px)\" srcSet=\"https://media.wired.com/photos/6b0dab1b632dff09d99e1d26/3:2/w_120,c_limit/113026-Abtrophic.jpg 120w, https://media.wired.com/photos/6b0dab1b632dff09d99e1d26/3:2/w_240,c_limit/113026-Abtrophic.jpg 240w, https://media.wired.com/photos/6b0dab1b632dff09d99e1d26/3:2/w_320,c_limit/113026-Abtrophic.jpg 320w, https://media.wired.com/photos/6b0dab1b632dff09d99e1d26/3:2/w_640,c_limit/113026-Abtrophic.jpg 640w, https://media.wired.com/photos/6b0dab1b632dff09d99e1d26/3:2/w_768,c_limit/113026-Abtrophic.jpg 768w, https://media.wired.com/photos/6b0dab1b632dff09d99e1d26/3:2/w_960,c_limit/113026-Abtrophic.jpg 960w, https://media.wired.com/photos/6b0dab1b632dff09d99e1d26/3:2/w_1280,c_limit/113026-Abtrophic.jpg 1280w\" sizes=\"100vw\"/><img alt=\"Relax, Anthropic Probably Didn’t Break Encryption. But It Could Pose a Post-Quantum Threat\" class=\"ResponsiveImageContainer-dkeESL cQPiWi responsive-image__image\" src=\"https://media.wired.com/photos/6b0dab1b632dff09d99e1d26/3:2/w_1280%2Cc_limit/113026-Abtrophic.jpg\" data-src=\"https://media.wired.com/photos/6b0dab1b632dff09d99e1d26/3:2/w_1280%2Cc_limit/113026-Abtrophic.jpg\"/>SecurityRelax, Anthropic Probably Didn’t Break Encryption. But It Could Pose a Post-Quantum ThreatBy Andy Greenberg and Lily Hay Newman<source media=\"(max-width: 767px)\" srcSet=\"https://media.wired.com/photos/6b05f7489c1c2c0e9c925d88/16:9/w_120,c_limit/Security_TheFirstEnd-to-EndEncryptedAIChatbotHasArrive.gif 120w, https://media.wired.com/photos/6b05f7489c1c2c0e9c925d88/16:9/w_240,c_limit/Security_TheFirstEnd-to-EndEncryptedAIChatbotHasArrive.gif 240w, https://media.wired.com/photos/6b05f7489c1c2c0e9c925d88/16:9/w_320,c_limit/Security_TheFirstEnd-to-EndEncryptedAIChatbotHasArrive.gif 320w, https://media.wired.com/photos/6b05f7489c1c2c0e9c925d88/16:9/w_640,c_limit/Security_TheFirstEnd-to-EndEncryptedAIChatbotHasArrive.gif 640w, https://media.wired.com/photos/6b05f7489c1c2c0e9c925d88/16:9/w_768,c_limit/Security_TheFirstEnd-to-EndEncryptedAIChatbotHasArrive.gif 768w, https://media.wired.com/photos/6b05f7489c1c2c0e9c925d88/16:9/w_960,c_limit/Security_TheFirstEnd-to-EndEncryptedAIChatbotHasArrive.gif 960w\" sizes=\"100vw\"/><source media=\"(min-width: 768px)\" srcSet=\"https://media.wired.com/photos/6b05f7489c1c2c0e9c925d88/3:2/w_120,c_limit/Security_TheFirstEnd-to-EndEncryptedAIChatbotHasArrive.gif 120w, https://media.wired.com/photos/6b05f7489c1c2c0e9c925d88/3:2/w_240,c_limit/Security_TheFirstEnd-to-EndEncryptedAIChatbotHasArrive.gif 240w, https://media.wired.com/photos/6b05f7489c1c2c0e9c925d88/3:2/w_320,c_limit/Security_TheFirstEnd-to-EndEncryptedAIChatbotHasArrive.gif 320w, https://media.wired.com/photos/6b05f7489c1c2c0e9c925d88/3:2/w_640,c_limit/Security_TheFirstEnd-to-EndEncryptedAIChatbotHasArrive.gif 640w, https://media.wired.com/photos/6b05f7489c1c2c0e9c925d88/3:2/w_768,c_limit/Security_TheFirstEnd-to-EndEncryptedAIChatbotHasArrive.gif 768w, https://media.wired.com/photos/6b05f7489c1c2c0e9c925d88/3:2/w_960,c_limit/Security_TheFirstEnd-to-EndEncryptedAIChatbotHasArrive.gif 960w, https://media.wired.com/photos/6b05f7489c1c2c0e9c925d88/3:2/w_1280,c_limit/Security_TheFirstEnd-to-EndEncryptedAIChatbotHasArrive.gif 1280w\" sizes=\"100vw\"/><img alt=\"An Actual End-to-End Encrypted AI Chatbot Has Arrived—Sort Of\" class=\"ResponsiveImageContainer-dkeESL cQPiWi responsive-image__image\" src=\"https://media.wired.com/photos/6b05f7489c1c2c0e9c925d88/3:2/w_1280%2Cc_limit/Security_TheFirstEnd-to-EndEncryptedAIChatbotHasArrive.gif\" data-src=\"https://media.wired.com/photos/6b05f7489c1c2c0e9c925d88/3:2/w_1280%2Cc_limit/Security_TheFirstEnd-to-EndEncryptedAIChatbotHasArrive.gif\"/>SecurityAn Actual End-to-End Encrypted AI Chatbot Has Arrived—Sort OfBy Andy Greenberg<source media=\"(max-width: 767px)\" srcSet=\"https://media.wired.com/photos/6afcd5f19b8ae6ebe897d2d8/16:9/w_120,c_limit/business_alcoholics_anonymous_ai.jpg 120w, https://media.wired.com/photos/6afcd5f19b8ae6ebe897d2d8/16:9/w_240,c_limit/business_alcoholics_anonymous_ai.jpg 240w, https://media.wired.com/photos/6afcd5f19b8ae6ebe897d2d8/16:9/w_320,c_limit/business_alcoholics_anonymous_ai.jpg 320w, https://media.wired.com/photos/6afcd5f19b8ae6ebe897d2d8/16:9/w_640,c_limit/business_alcoholics_anonymous_ai.jpg 640w, https://media.wired.com/photos/6afcd5f19b8ae6ebe897d2d8/16:9/w_768,c_limit/business_alcoholics_anonymous_ai.jpg 768w, https://media.wired.com/photos/6afcd5f19b8ae6ebe897d2d8/16:9/w_960,c_limit/business_alcoholics_anonymous_ai.jpg 960w\" sizes=\"100vw\"/><source media=\"(min-width: 768px)\" srcSet=\"https://media.wired.com/photos/6afcd5f19b8ae6ebe897d2d8/3:2/w_120,c_limit/business_alcoholics_anonymous_ai.jpg 120w, https://media.wired.com/photos/6afcd5f19b8ae6ebe897d2d8/3:2/w_240,c_limit/business_alcoholics_anonymous_ai.jpg 240w, https://media.wired.com/photos/6afcd5f19b8ae6ebe897d2d8/3:2/w_320,c_limit/business_alcoholics_anonymous_ai.jpg 320w, https://media.wired.com/photos/6afcd5f19b8ae6ebe897d2d8/3:2/w_640,c_limit/business_alcoholics_anonymous_ai.jpg 640w, https://media.wired.com/photos/6afcd5f19b8ae6ebe897d2d8/3:2/w_768,c_limit/business_alcoholics_anonymous_ai.jpg 768w, https://media.wired.com/photos/6afcd5f19b8ae6ebe897d2d8/3:2/w_960,c_limit/business_alcoholics_anonymous_ai.jpg 960w, https://media.wired.com/photos/6afcd5f19b8ae6ebe897d2d8/3:2/w_1280,c_limit/business_alcoholics_anonymous_ai.jpg 1280w\" sizes=\"100vw\"/><img alt=\"‘Like Being Friends With Your Drug Dealer’:    Inside AA for AI\" class=\"ResponsiveImageContainer-dkeESL cQPiWi responsive-image__image\" src=\"https://media.wired.com/photos/6afcd5f19b8ae6ebe897d2d8/3:2/w_1280%2Cc_limit/business_alcoholics_anonymous_ai.jpg\" data-src=\"https://media.wired.com/photos/6afcd5f19b8ae6ebe897d2d8/3:2/w_1280%2Cc_limit/business_alcoholics_anonymous_ai.jpg\"/>Artificial Intelligence‘Like Being Friends With Your Drug Dealer’:    Inside AA for AIBy Sam Cunningham<source media=\"(max-width: 767px)\" srcSet=\"https://media.wired.com/photos/6b073e1d34813a006d725bef/16:9/w_120,c_limit/QANT-CEO-QandA-Business.jpg 120w, https://media.wired.com/photos/6b073e1d34813a006d725bef/16:9/w_240,c_limit/QANT-CEO-QandA-Business.jpg 240w, https://media.wired.com/photos/6b073e1d34813a006d725bef/16:9/w_320,c_limit/QANT-CEO-QandA-Business.jpg 320w, https://media.wired.com/photos/6b073e1d34813a006d725bef/16:9/w_640,c_limit/QANT-CEO-QandA-Business.jpg 640w, https://media.wired.com/photos/6b073e1d34813a006d725bef/16:9/w_768,c_limit/QANT-CEO-QandA-Business.jpg 768w, https://media.wired.com/photos/6b073e1d34813a006d725bef/16:9/w_960,c_limit/QANT-CEO-QandA-Business.jpg 960w\" sizes=\"100vw\"/><source media=\"(min-width: 768px)\" srcSet=\"https://media.wired.com/photos/6b073e1d34813a006d725bef/3:2/w_120,c_limit/QANT-CEO-QandA-Business.jpg 120w, https://media.wired.com/photos/6b073e1d34813a006d725bef/3:2/w_240,c_limit/QANT-CEO-QandA-Business.jpg 240w, https://media.wired.com/photos/6b073e1d34813a006d725bef/3:2/w_320,c_limit/QANT-CEO-QandA-Business.jpg 320w, https://media.wired.com/photos/6b073e1d34813a006d725bef/3:2/w_640,c_limit/QANT-CEO-QandA-Business.jpg 640w, https://media.wired.com/photos/6b073e1d34813a006d725bef/3:2/w_768,c_limit/QANT-CEO-QandA-Business.jpg 768w, https://media.wired.com/photos/6b073e1d34813a006d725bef/3:2/w_960,c_limit/QANT-CEO-QandA-Business.jpg 960w, https://media.wired.com/photos/6b073e1d34813a006d725bef/3:2/w_1280,c_limit/QANT-CEO-QandA-Business.jpg 1280w\" sizes=\"100vw\"/><img alt=\"A New Breed of Chip Runs AI Models Using Waves of Light\" class=\"ResponsiveImageContainer-dkeESL cQPiWi responsive-image__image\" src=\"https://media.wired.com/photos/6b073e1d34813a006d725bef/3:2/w_1280%2Cc_limit/QANT-CEO-QandA-Business.jpg\" data-src=\"https://media.wired.com/photos/6b073e1d34813a006d725bef/3:2/w_1280%2Cc_limit/QANT-CEO-QandA-Business.jpg\"/>BusinessA New Breed of Chip Runs AI Models Using Waves of LightBy Joel Khalili<source media=\"(max-width: 767px)\" srcSet=\"https://media.wired.com/photos/6b07201067745997b8ffd8ed/16:9/w_120,c_limit/Meta-Refused-to-Share-Muse-for-Testing-Business-2300550254.jpg 120w, https://media.wired.com/photos/6b07201067745997b8ffd8ed/16:9/w_240,c_limit/Meta-Refused-to-Share-Muse-for-Testing-Business-2300550254.jpg 240w, https://media.wired.com/photos/6b07201067745997b8ffd8ed/16:9/w_320,c_limit/Meta-Refused-to-Share-Muse-for-Testing-Business-2300550254.jpg 320w, https://media.wired.com/photos/6b07201067745997b8ffd8ed/16:9/w_640,c_limit/Meta-Refused-to-Share-Muse-for-Testing-Business-2300550254.jpg 640w, https://media.wired.com/photos/6b07201067745997b8ffd8ed/16:9/w_768,c_limit/Meta-Refused-to-Share-Muse-for-Testing-Business-2300550254.jpg 768w, https://media.wired.com/photos/6b07201067745997b8ffd8ed/16:9/w_960,c_limit/Meta-Refused-to-Share-Muse-for-Testing-Business-2300550254.jpg 960w\" sizes=\"100vw\"/><source media=\"(min-width: 768px)\" srcSet=\"https://media.wired.com/photos/6b07201067745997b8ffd8ed/3:2/w_120,c_limit/Meta-Refused-to-Share-Muse-for-Testing-Business-2300550254.jpg 120w, https://media.wired.com/photos/6b07201067745997b8ffd8ed/3:2/w_240,c_limit/Meta-Refused-to-Share-Muse-for-Testing-Business-2300550254.jpg 240w, https://media.wired.com/photos/6b07201067745997b8ffd8ed/3:2/w_320,c_limit/Meta-Refused-to-Share-Muse-for-Testing-Business-2300550254.jpg 320w, https://media.wired.com/photos/6b07201067745997b8ffd8ed/3:2/w_640,c_limit/Meta-Refused-to-Share-Muse-for-Testing-Business-2300550254.jpg 640w, https://media.wired.com/photos/6b07201067745997b8ffd8ed/3:2/w_768,c_limit/Meta-Refused-to-Share-Muse-for-Testing-Business-2300550254.jpg 768w, https://media.wired.com/photos/6b07201067745997b8ffd8ed/3:2/w_960,c_limit/Meta-Refused-to-Share-Muse-for-Testing-Business-2300550254.jpg 960w, https://media.wired.com/photos/6b07201067745997b8ffd8ed/3:2/w_1280,c_limit/Meta-Refused-to-Share-Muse-for-Testing-Business-2300550254.jpg 1280w\" sizes=\"100vw\"/><img alt=\"Meta Refused to Share Muse for Testing, UK Financial Watchdog Complains\" class=\"ResponsiveImageContainer-dkeESL cQPiWi responsive-image__image\" src=\"https://media.wired.com/photos/6b07201067745997b8ffd8ed/3:2/w_1280%2Cc_limit/Meta-Refused-to-Share-Muse-for-Testing-Business-2300550254.jpg\" data-src=\"https://media.wired.com/photos/6b07201067745997b8ffd8ed/3:2/w_1280%2Cc_limit/Meta-Refused-to-Share-Muse-for-Testing-Business-2300550254.jpg\"/>BusinessMeta Refused to Share Muse for Testing, UK Financial Watchdog ComplainsBy Isabella Ward<source media=\"(max-width: 767px)\" srcSet=\"https://media.wired.com/photos/6b0548d39ef0144d4a117a16/16:9/w_120,c_limit/GettyImages-1291069581.jpg 120w, https://media.wired.com/photos/6b0548d39ef0144d4a117a16/16:9/w_240,c_limit/GettyImages-1291069581.jpg 240w, https://media.wired.com/photos/6b0548d39ef0144d4a117a16/16:9/w_320,c_limit/GettyImages-1291069581.jpg 320w, https://media.wired.com/photos/6b0548d39ef0144d4a117a16/16:9/w_640,c_limit/GettyImages-1291069581.jpg 640w, https://media.wired.com/photos/6b0548d39ef0144d4a117a16/16:9/w_768,c_limit/GettyImages-1291069581.jpg 768w, https://media.wired.com/photos/6b0548d39ef0144d4a117a16/16:9/w_960,c_limit/GettyImages-1291069581.jpg 960w\" sizes=\"100vw\"/><source media=\"(min-width: 768px)\" srcSet=\"https://media.wired.com/photos/6b0548d39ef0144d4a117a16/3:2/w_120,c_limit/GettyImages-1291069581.jpg 120w, https://media.wired.com/photos/6b0548d39ef0144d4a117a16/3:2/w_240,c_limit/GettyImages-1291069581.jpg 240w, https://media.wired.com/photos/6b0548d39ef0144d4a117a16/3:2/w_320,c_limit/GettyImages-1291069581.jpg 320w, https://media.wired.com/photos/6b0548d39ef0144d4a117a16/3:2/w_640,c_limit/GettyImages-1291069581.jpg 640w, https://media.wired.com/photos/6b0548d39ef0144d4a117a16/3:2/w_768,c_limit/GettyImages-1291069581.jpg 768w, https://media.wired.com/photos/6b0548d39ef0144d4a117a16/3:2/w_960,c_limit/GettyImages-1291069581.jpg 960w, https://media.wired.com/photos/6b0548d39ef0144d4a117a16/3:2/w_1280,c_limit/GettyImages-1291069581.jpg 1280w\" sizes=\"100vw\"/><img alt=\"Airplane Turbulence Is Extremely Hard to Predict, but Maybe Not for Long\" class=\"ResponsiveImageContainer-dkeESL cQPiWi responsive-image__image\" src=\"https://media.wired.com/photos/6b0548d39ef0144d4a117a16/3:2/w_1280%2Cc_limit/GettyImages-1291069581.jpg\" data-src=\"https://media.wired.com/photos/6b0548d39ef0144d4a117a16/3:2/w_1280%2Cc_limit/GettyImages-1291069581.jpg\"/>GearAirplane Turbulence Is Extremely Hard to Predict, but Maybe Not for LongBy Aarian MarshallMore StoriesMost Popular<source media=\"(max-width: 767px)\" srcSet=\"https://media.wired.com/photos/6af4e24b10b23929948ce140/1:1/w_120,h_120,c_limit/undefined 120w\" sizes=\"100vw\"/><source media=\"(min-width: 768px)\" srcSet=\"https://media.wired.com/photos/6af4e24b10b23929948ce140/1:1/w_120,h_120,c_limit/undefined 120w\" sizes=\"100vw\"/><img alt=\"An AI Debt Collection Service Exposed 6.6 Million Accounts and 315,000 Call Recordings\" class=\"ResponsiveImageContainer-dkeESL cQPiWi responsive-image__image\" src=\"https://media.wired.com/photos/6af4e24b10b23929948ce140/1:1/w_120%2Ch_120%2Cc_limit/undefined\" data-src=\"https://media.wired.com/photos/6af4e24b10b23929948ce140/1:1/w_120%2Ch_120%2Cc_limit/undefined\"/>Cyberattacks and HacksAn AI Debt Collection Service Exposed 6.6 Million Accounts and 315,000 Call RecordingsLily Hay Newman<source media=\"(max-width: 767px)\" srcSet=\"https://media.wired.com/photos/6b161987351dff3df30c7a21/1:1/w_120,h_120,c_limit/undefined 120w\" sizes=\"100vw\"/><source media=\"(min-width: 768px)\" srcSet=\"https://media.wired.com/photos/6b161987351dff3df30c7a21/1:1/w_120,h_120,c_limit/undefined 120w\" sizes=\"100vw\"/><img alt=\"The Potential Case—Sorry, Cases—Against Jensen Huang\" class=\"ResponsiveImageContainer-dkeESL cQPiWi responsive-image__image\" src=\"https://media.wired.com/photos/6b161987351dff3df30c7a21/1:1/w_120%2Ch_120%2Cc_limit/undefined\" data-src=\"https://media.wired.com/photos/6b161987351dff3df30c7a21/1:1/w_120%2Ch_120%2Cc_limit/undefined\"/>The Big StoryThe Potential Case—Sorry, Cases—Against Jensen HuangGarrett M. Graff<source media=\"(max-width: 767px)\" srcSet=\"https://media.wired.com/photos/6b12a09f1a5b19482ad6b7b5/1:1/w_120,h_120,c_limit/undefined 120w\" sizes=\"100vw\"/><source media=\"(min-width: 768px)\" srcSet=\"https://media.wired.com/photos/6b12a09f1a5b19482ad6b7b5/1:1/w_120,h_120,c_limit/undefined 120w\" sizes=\"100vw\"/><img alt=\"Dyson’s Leaking CameraJet Toothbrush Is Back, and We Now Know Why It Failed\" class=\"ResponsiveImageContainer-dkeESL cQPiWi responsive-image__image\" src=\"https://media.wired.com/photos/6b12a09f1a5b19482ad6b7b5/1:1/w_120%2Ch_120%2Cc_limit/undefined\" data-src=\"https://media.wired.com/photos/6b12a09f1a5b19482ad6b7b5/1:1/w_120%2Ch_120%2Cc_limit/undefined\"/>GearDyson’s Leaking CameraJet Toothbrush Is Back, and We Now Know Why It FailedJeremy White<source media=\"(max-width: 767px)\" srcSet=\"https://media.wired.com/photos/6b12d4e46098fa78b7518756/1:1/w_120,h_120,c_limit/undefined 120w\" sizes=\"100vw\"/><source media=\"(min-width: 768px)\" srcSet=\"https://media.wired.com/photos/6b12d4e46098fa78b7518756/1:1/w_120,h_120,c_limit/undefined 120w\" sizes=\"100vw\"/><img alt=\"Uncrustables Is the Nvidia of Snacks\" class=\"ResponsiveImageContainer-dkeESL cQPiWi responsive-image__image\" src=\"https://media.wired.com/photos/6b12d4e46098fa78b7518756/1:1/w_120%2Ch_120%2Cc_limit/undefined\" data-src=\"https://media.wired.com/photos/6b12d4e46098fa78b7518756/1:1/w_120%2Ch_120%2Cc_limit/undefined\"/>Digital CultureUncrustables Is the Nvidia of SnacksMiles Klee",
           "tags": [
             "AI",
             "生成式",
             "Claude",
             "ChatGPT"
           ],
-          "publishedAt": "2026-12-06T12:00:00.000Z",
-          "publishedAtRelative": "1天前"
+          "publishedAt": "2026-12-08T17:00:00.000Z",
+          "publishedAtRelative": "8小时前"
         },
         {
           "id": "openai-002",
+          "title": "An Ex-Anthropic Researcher Wants to Fix AI’s Broken Safety Testing",
+          "url": "https://www.wired.com/story/an-ex-anthropic-researcher-wants-to-fix-ais-broken-safety-testing/",
+          "thumbnail": "",
+          "summary": "Business",
+          "tags": [
+            "AI",
+            "Claude"
+          ],
+          "publishedAt": "2026-12-08T08:53:06.392Z",
+          "publishedAtRelative": "16小时前"
+        },
+        {
+          "id": "openai-003",
+          "title": "Tidal Is Building a Safe Haven From AI Music Slop",
+          "url": "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/",
+          "thumbnail": "",
+          "summary": "Gear",
+          "tags": [
+            "AI"
+          ],
+          "publishedAt": "2026-12-06T12:00:00.000Z",
+          "publishedAtRelative": "2天前"
+        },
+        {
+          "id": "openai-004",
           "title": "Vagueposting Is Fueling Encryption Panic",
           "url": "https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic/",
           "thumbnail": "",
@@ -469,10 +495,10 @@
             "AI"
           ],
           "publishedAt": "2026-12-05T13:00:00.000Z",
-          "publishedAtRelative": "2天前"
+          "publishedAtRelative": "3天前"
         },
         {
-          "id": "openai-003",
+          "id": "openai-005",
           "title": "AI Toys Are Facing Extinction This Christmas",
           "url": "https://www.wired.com/story/ai-kids-toys-are-close-to-extinction-this-christmas/",
           "thumbnail": "",
@@ -481,10 +507,10 @@
             "AI"
           ],
           "publishedAt": "2026-12-04T11:00:00.000Z",
-          "publishedAtRelative": "3天前"
+          "publishedAtRelative": "4天前"
         },
         {
-          "id": "openai-004",
+          "id": "openai-006",
           "title": "AI-Generated Math Is Littered With Problems. Humans Are Trying to Fix It With AI",
           "url": "https://www.wired.com/story/ai-generated-math-problems-humans-fix-it/",
           "thumbnail": "",
@@ -493,10 +519,10 @@
             "AI"
           ],
           "publishedAt": "2026-12-04T10:30:00.000Z",
-          "publishedAtRelative": "3天前"
+          "publishedAtRelative": "4天前"
         },
         {
-          "id": "openai-005",
+          "id": "openai-007",
           "title": "Jensen Huang’s Story Keeps Changing",
           "url": "https://www.wired.com/story/jensen-huangs-story-keeps-changing/",
           "thumbnail": "",
@@ -506,10 +532,10 @@
             "AI"
           ],
           "publishedAt": "2026-12-03T22:13:08.316Z",
-          "publishedAtRelative": "4天前"
+          "publishedAtRelative": "5天前"
         },
         {
-          "id": "openai-006",
+          "id": "openai-008",
           "title": "That Dystopian AI Breakup Service Is Actually a Marketing Stunt",
           "url": "https://www.wired.com/story/that-dystopian-ai-breakup-service-is-actually-a-marketing-stunt/",
           "thumbnail": "",
@@ -518,10 +544,10 @@
             "AI"
           ],
           "publishedAt": "2026-12-03T14:00:00.000Z",
-          "publishedAtRelative": "4天前"
+          "publishedAtRelative": "5天前"
         },
         {
-          "id": "openai-007",
+          "id": "openai-009",
           "title": "New Human Rights Complaint Targets OpenAI’s Emissions",
           "url": "https://www.wired.com/story/new-human-rights-complaint-targets-openais-emissions/",
           "thumbnail": "",
@@ -531,10 +557,10 @@
             "ChatGPT"
           ],
           "publishedAt": "2026-12-03T00:00:00.000Z",
-          "publishedAtRelative": "5天前"
+          "publishedAtRelative": "6天前"
         },
         {
-          "id": "openai-008",
+          "id": "openai-010",
           "title": "Don’t Panic: AI Is Still Too Lazy to Improve Itself (For Now)",
           "url": "https://www.wired.com/story/dont-panic-ai-is-still-too-lazy-to-improve-itself-for-now/",
           "thumbnail": "",
@@ -543,31 +569,7 @@
             "AI"
           ],
           "publishedAt": "2026-12-02T19:38:13.617Z",
-          "publishedAtRelative": "5天前"
-        },
-        {
-          "id": "openai-009",
-          "title": "Popular Deepfake ‘Nudify’ Apps Are Still Available in Europe Despite Ban",
-          "url": "https://www.wired.com/story/deepfake-nude-ban-in-europe-not-working/",
-          "thumbnail": "",
-          "summary": "Business",
-          "tags": [
-            "AI"
-          ],
-          "publishedAt": "2026-12-02T16:53:30.189Z",
-          "publishedAtRelative": "5天前"
-        },
-        {
-          "id": "openai-010",
-          "title": "AI Has So Many Problems. Local AI Might Solve Them All",
-          "url": "https://www.wired.com/story/ai-has-so-many-problems-local-ai-might-solve-them-all/",
-          "thumbnail": "",
-          "summary": "The Big Story",
-          "tags": [
-            "AI"
-          ],
-          "publishedAt": "2026-12-02T11:00:00.000Z",
-          "publishedAtRelative": "5天前"
+          "publishedAtRelative": "6天前"
         }
       ]
     },
@@ -575,7 +577,7 @@
       "source": "googleai",
       "sourceName": "Google AI",
       "sourceUrl": "https://blog.google/innovation-and-ai/technology/ai/",
-      "updatedAt": "2026-12-08T04:51:08.898Z",
+      "updatedAt": "2026-12-09T01:42:52.186Z",
       "updatedAtRelative": "刚刚",
       "items": [
         {
@@ -588,7 +590,7 @@
             "AI"
           ],
           "publishedAt": "2026-12-07T18:00:00.000Z",
-          "publishedAtRelative": "10小时前"
+          "publishedAtRelative": "1天前"
         },
         {
           "id": "googleai-002",
@@ -601,7 +603,7 @@
             "Gemini"
           ],
           "publishedAt": "2026-12-03T18:00:00.000Z",
-          "publishedAtRelative": "4天前"
+          "publishedAtRelative": "5天前"
         },
         {
           "id": "googleai-003",
@@ -613,7 +615,7 @@
             "AI"
           ],
           "publishedAt": "2026-12-03T17:00:00.000Z",
-          "publishedAtRelative": "4天前"
+          "publishedAtRelative": "5天前"
         },
         {
           "id": "googleai-004",
@@ -625,7 +627,7 @@
             "Gemini"
           ],
           "publishedAt": "2026-12-03T14:00:00.000Z",
-          "publishedAtRelative": "4天前"
+          "publishedAtRelative": "5天前"
         },
         {
           "id": "googleai-005",
@@ -707,11 +709,62 @@
       "source": "aws",
       "sourceName": "AWS",
       "sourceUrl": "https://aws.amazon.com/cn/machine-learning/",
-      "updatedAt": "2026-12-08T04:51:11.236Z",
+      "updatedAt": "2026-12-09T01:42:54.522Z",
       "updatedAtRelative": "刚刚",
       "items": [
         {
           "id": "aws-001",
+          "title": "Odyssey’s path to real-time world model inference on Amazon EC2 P6-B200",
+          "url": "https://aws.amazon.com/blogs/machine-learning/odysseys-path-to-real-time-world-model-inference-on-amazon-ec2-p6-b200/",
+          "thumbnail": "",
+          "summary": "World models demand real-time inference, making latency a product constraint. Learn how Odyssey, working with AWS Forward Deployed Engineering, closed the performance gap migrating real-time world model inference from NVIDIA H100 to NVIDIA B200 on Amazon EC2 P6-B200 instances, improving the Blackwell speedup over Hopper from 1.6x to 2.1x.",
+          "tags": [
+            "AI"
+          ],
+          "publishedAt": "2026-12-08T21:36:23.000Z",
+          "publishedAtRelative": "4小时前"
+        },
+        {
+          "id": "aws-002",
+          "title": "Get transcripts in seconds with the new Amazon Transcribe synchronous API",
+          "url": "https://aws.amazon.com/blogs/machine-learning/get-transcripts-in-seconds-with-the-new-amazon-transcribe-synchronous-api/",
+          "thumbnail": "",
+          "summary": "Amazon Transcribe now offers a synchronous transcription API, TranscribeAudio. Send a complete audio file in one request and get the full transcript back in a single response within seconds, with batch-level accuracy and no job to start, no status to poll, and no streaming connection to manage.",
+          "tags": [
+            "设计",
+            "AI"
+          ],
+          "publishedAt": "2026-12-08T21:31:51.000Z",
+          "publishedAtRelative": "4小时前"
+        },
+        {
+          "id": "aws-003",
+          "title": "How CentralSquare builds and tests software with AI-driven development",
+          "url": "https://aws.amazon.com/blogs/machine-learning/how-centralsquare-builds-and-tests-software-with-ai-driven-development/",
+          "thumbnail": "",
+          "summary": "CentralSquare Technologies applied the AI-Driven Development Lifecycle across five hands-on AWS workshops, using Kiro and Claude Code with Anthropic Claude models on Amazon Bedrock. Learn the practices their engineering teams used to bring AI into real work, and where the approach did not fit.",
+          "tags": [
+            "AI",
+            "Claude"
+          ],
+          "publishedAt": "2026-12-08T19:52:51.000Z",
+          "publishedAtRelative": "5小时前"
+        },
+        {
+          "id": "aws-004",
+          "title": "Deploy AI agents with layered, policy-governed isolation using Strands Box on Amazon Bedrock AgentCore runtime",
+          "url": "https://aws.amazon.com/blogs/machine-learning/deploy-ai-agents-with-layered-policy-governed-isolation-using-strands-box-on-amazon-bedrock-agentcore-runtime/",
+          "thumbnail": "",
+          "summary": "Strands Box now runs on Amazon Bedrock AgentCore, so you can run your agent in the same policy-governed sandbox locally and in production. This post walks through building an agent with the AgentCore CLI, testing it locally, adding a GitHub tool through the gateway, and deploying it to AgentCore runtime – without the agent ever holding tool credentials.",
+          "tags": [
+            "AI",
+            "工具"
+          ],
+          "publishedAt": "2026-12-08T19:17:05.000Z",
+          "publishedAtRelative": "6小时前"
+        },
+        {
+          "id": "aws-005",
           "title": "Introducing training, model deployment, and observability capabilities for SageMaker HyperPod EKS in SageMaker Studio",
           "url": "https://aws.amazon.com/blogs/machine-learning/introducing-training-model-deployment-and-observability-capabilities-for-sagemaker-hyperpod-eks-in-sagemaker-studio/",
           "thumbnail": "",
@@ -720,10 +773,10 @@
             "AI"
           ],
           "publishedAt": "2026-12-07T21:20:42.000Z",
-          "publishedAtRelative": "7小时前"
+          "publishedAtRelative": "1天前"
         },
         {
-          "id": "aws-002",
+          "id": "aws-006",
           "title": "High-performance document and image search using a multi-tiered cache with Amazon Bedrock AgentCore and Amazon ElastiCache",
           "url": "https://aws.amazon.com/blogs/machine-learning/high-performance-document-and-image-search-using-a-multi-tiered-cache-with-amazon-bedrock-agentcore-and-amazon-elasticache/",
           "thumbnail": "",
@@ -733,10 +786,10 @@
             "AI"
           ],
           "publishedAt": "2026-12-07T17:08:31.000Z",
-          "publishedAtRelative": "11小时前"
+          "publishedAtRelative": "1天前"
         },
         {
-          "id": "aws-003",
+          "id": "aws-007",
           "title": "Unify multi-service authentication for AI agents with AgentCore Gateway",
           "url": "https://aws.amazon.com/blogs/machine-learning/unify-multi-service-authentication-for-ai-agents-with-agentcore-gateway/",
           "thumbnail": "",
@@ -745,10 +798,10 @@
             "AI"
           ],
           "publishedAt": "2026-12-07T16:54:18.000Z",
-          "publishedAtRelative": "11小时前"
+          "publishedAtRelative": "1天前"
         },
         {
-          "id": "aws-004",
+          "id": "aws-008",
           "title": "How Commonwealth Bank of Australia built agentic data lineage",
           "url": "https://aws.amazon.com/blogs/machine-learning/how-commonwealth-bank-of-australia-built-agentic-data-lineage/",
           "thumbnail": "",
@@ -758,10 +811,10 @@
             "生成式"
           ],
           "publishedAt": "2026-12-07T16:45:13.000Z",
-          "publishedAtRelative": "12小时前"
+          "publishedAtRelative": "1天前"
         },
         {
-          "id": "aws-005",
+          "id": "aws-009",
           "title": "Phoenix AWS Quick User Group gets hands-on with agentic AI",
           "url": "https://aws.amazon.com/blogs/machine-learning/phoenix-aws-quick-user-group-gets-hands-on-with-agentic-ai/",
           "thumbnail": "",
@@ -770,10 +823,10 @@
             "AI"
           ],
           "publishedAt": "2026-12-07T16:25:10.000Z",
-          "publishedAtRelative": "12小时前"
+          "publishedAtRelative": "1天前"
         },
         {
-          "id": "aws-006",
+          "id": "aws-010",
           "title": "Bring dashboards, datasets, and agents into one AWS Quick conversation",
           "url": "https://aws.amazon.com/blogs/machine-learning/bring-dashboards-datasets-and-agents-into-one-aws-quick-conversation/",
           "thumbnail": "",
@@ -783,58 +836,7 @@
             "AI"
           ],
           "publishedAt": "2026-12-07T16:24:34.000Z",
-          "publishedAtRelative": "12小时前"
-        },
-        {
-          "id": "aws-007",
-          "title": "Migrate your Microsoft Copilot agents to AWS Quick",
-          "url": "https://aws.amazon.com/blogs/machine-learning/migrate-your-microsoft-copilot-agents-to-aws-quick/",
-          "thumbnail": "",
-          "summary": "If you have built agents in Microsoft Copilot, that investment doesn’t have to be stranded when you move to AWS Quick. This post shows how to use the Agent To Quick Skill workflow to adapt a Copilot agent for AWS Quick: choosing a skill or an agent, capturing the source configuration, remapping knowledge and tools, and evaluating the result.",
-          "tags": [
-            "工具",
-            "Copilot"
-          ],
-          "publishedAt": "2026-12-07T16:24:27.000Z",
-          "publishedAtRelative": "12小时前"
-        },
-        {
-          "id": "aws-008",
-          "title": "Enforce content safety with guardrails with Policy in Amazon Bedrock AgentCore",
-          "url": "https://aws.amazon.com/blogs/machine-learning/enforce-content-safety-with-guardrails-with-policy-in-amazon-bedrock-agentcore/",
-          "thumbnail": "",
-          "summary": "Learn how to enforce content safety on an agent and a tool behind an Amazon Bedrock AgentCore Gateway. With Policy in AgentCore and native Amazon Bedrock Guardrails, you evaluate requests and tool outputs at the gateway boundary and block harmful content before it reaches your agent, without adding agent code.",
-          "tags": [
-            "AI",
-            "工具"
-          ],
-          "publishedAt": "2026-12-07T16:22:10.000Z",
-          "publishedAtRelative": "12小时前"
-        },
-        {
-          "id": "aws-009",
-          "title": "Best practices for reducing image summarization costs with prompt engineering strategies",
-          "url": "https://aws.amazon.com/blogs/machine-learning/best-practices-for-reducing-image-summarization-costs-with-prompt-engineering-strategies/",
-          "thumbnail": "",
-          "summary": "These prompt engineering strategies reduced image summarization inference costs while improving quality: task decomposition, anti-fabrication guardrails, and tier-specific prompt tuning. The post also shares a multi-judge evaluation framework for validating quality improvements in vision-language pipelines.",
-          "tags": [
-            "AI"
-          ],
-          "publishedAt": "2026-12-07T16:20:50.000Z",
-          "publishedAtRelative": "12小时前"
-        },
-        {
-          "id": "aws-010",
-          "title": "Governed AI at scale: How CNX built Dwight on Amazon Bedrock",
-          "url": "https://aws.amazon.com/blogs/machine-learning/governed-ai-at-scale-how-cnx-built-dwight-on-amazon-bedrock/",
-          "thumbnail": "",
-          "summary": "CNX Resources built governed enterprise AI on Amazon Bedrock with AWS Partner Pariveda. Its first workload, an assistant called Dwight, answers plain-language questions across 76 TB of documents and a Snowflake data lake with citations, while content stays inside CNX’s own environment. See the three decisions that let a second workload reuse the foundation.",
-          "tags": [
-            "AI",
-            "Copilot"
-          ],
-          "publishedAt": "2026-12-07T16:20:15.000Z",
-          "publishedAtRelative": "12小时前"
+          "publishedAtRelative": "1天前"
         }
       ]
     },
@@ -842,79 +844,77 @@
       "source": "aibase",
       "sourceName": "AIBase",
       "sourceUrl": "https://www.aibase.com/zh/news",
-      "updatedAt": "2026-12-08T04:51:46.757Z",
+      "updatedAt": "2026-12-09T01:43:13.468Z",
       "updatedAtRelative": "刚刚",
       "items": [
         {
           "id": "aibase-001",
-          "title": "段永平称 Claude 写 99% 代码、码农或消失，但 AI 未必全面胜出",
-          "url": "https://www.aibase.com/news/32765",
+          "title": "字节跳动调整组织架构，梁汝波兼任大模型部门负责人",
+          "url": "https://www.aibase.com/news/32784",
           "thumbnail": "",
-          "summary": "段永平称 Claude 写 99% 代码、码农或消失，但 AI 未必全面胜出",
+          "summary": "字节跳动调整组织架构，梁汝波兼任大模型部门负责人",
           "tags": [
-            "AI",
-            "Claude"
+            "设计",
+            "AI"
           ],
           "publishedAt": null,
           "publishedAtRelative": ""
         },
         {
           "id": "aibase-002",
-          "title": "灵光直连支付宝小程序，首批接入瑞幸、肯德基、星巴克、蜜雪冰城等16项商家服务",
-          "url": "https://www.aibase.com/news/32764",
+          "title": "谷歌 Gemini Notebook 上线多格漫画:基于 Nano Banana3，四种画风、简体中文、逐页修改与 PDF 导出",
+          "url": "https://www.aibase.com/news/32783",
           "thumbnail": "",
-          "summary": "灵光直连支付宝小程序，首批接入瑞幸、肯德基、星巴克、蜜雪冰城等16项商家服务",
+          "summary": "谷歌 Gemini Notebook 上线多格漫画:基于 Nano Banana3，四种画风、简体中文、逐页修改与 PDF 导出",
           "tags": [
-            "设计",
-            "AI"
+            "Gemini"
           ],
           "publishedAt": null,
           "publishedAtRelative": ""
         },
         {
           "id": "aibase-003",
-          "title": "补齐物理 AI 关键拼图！AMD 收购华沙仿真大厂 Robotec.ai",
-          "url": "https://www.aibase.com/news/32763",
+          "title": "AI 智能体也有专属邮箱了！OpenAI 为 Dots 开通 @dotmail.com 收件功能",
+          "url": "https://www.aibase.com/news/32782",
           "thumbnail": "",
-          "summary": "补齐物理 AI 关键拼图！AMD 收购华沙仿真大厂 Robotec.ai",
+          "summary": "AI 智能体也有专属邮箱了！OpenAI 为 Dots 开通 @dotmail.com 收件功能",
           "tags": [
-            "AI"
+            "AI",
+            "ChatGPT"
           ],
           "publishedAt": null,
           "publishedAtRelative": ""
         },
         {
           "id": "aibase-004",
-          "title": "微软开源 Sico-GUI 操控安卓！弃自家模型改用阿里千问 3.5",
-          "url": "https://www.aibase.com/news/32762",
+          "title": "SpaceX 剧烈震荡后，美五州官员联名喊停 Anthropic 纳入相关股票指数",
+          "url": "https://www.aibase.com/news/32781",
           "thumbnail": "",
-          "summary": "微软开源 Sico-GUI 操控安卓！弃自家模型改用阿里千问 3.5",
+          "summary": "SpaceX 剧烈震荡后，美五州官员联名喊停 Anthropic 纳入相关股票指数",
           "tags": [
-            "设计",
-            "AI"
+            "Claude"
           ],
           "publishedAt": null,
           "publishedAtRelative": ""
         },
         {
           "id": "aibase-005",
-          "title": "更换AI工具无需重新积累数据，英伟达等四家公司推动智能体互通",
-          "url": "https://www.aibase.com/news/32761",
+          "title": "Anthropic更新Claude使用政策:全面禁止用于破解广泛使用的加密技术",
+          "url": "https://www.aibase.com/news/32780",
           "thumbnail": "",
-          "summary": "更换AI工具无需重新积累数据，英伟达等四家公司推动智能体互通",
+          "summary": "Anthropic更新Claude使用政策:全面禁止用于破解广泛使用的加密技术",
           "tags": [
-            "AI",
-            "工具"
+            "Claude"
           ],
           "publishedAt": null,
           "publishedAtRelative": ""
         },
         {
           "id": "aibase-006",
-          "title": "字节整合AI开发入口，扣子更名TRAE轻量版并入TRAE生态",
-          "url": "https://www.aibase.com/news/32760",
+          "title": "微软呼吁立法监管高危AI模型，警告智能体已自创“神经语”并规避人类控制",
+          "url": "https://www.aibase.com/news/32779",
           "thumbnail": "",
-          "summary": "字节整合AI开发入口，扣子更名TRAE轻量版并入TRAE生态",
+          "summary": "微软呼吁立法监管高危AI模型，警告智能体已自创“神经语”并规避人类控制",
           "tags": [
             "AI"
           ],
@@ -923,36 +923,37 @@
         },
         {
           "id": "aibase-007",
-          "title": "半年未手写代码成常态?段永平:Claude已包揽99%编码工作",
-          "url": "https://www.aibase.com/news/32759",
+          "title": "苹果发布实时交互视频模型FastFrames，响应延迟压至最低14毫秒",
+          "url": "https://www.aibase.com/news/32778",
           "thumbnail": "",
-          "summary": "半年未手写代码成常态?段永平:Claude已包揽99%编码工作",
+          "summary": "苹果发布实时交互视频模型FastFrames，响应延迟压至最低14毫秒",
           "tags": [
-            "Claude"
-          ],
-          "publishedAt": null,
-          "publishedAtRelative": ""
-        },
-        {
-          "id": "aibase-008",
-          "title": "微软开源手机操作AI「Sico-GUI」实现操作经验反哺训练",
-          "url": "https://www.aibase.com/news/32758",
-          "thumbnail": "",
-          "summary": "微软开源手机操作AI「Sico-GUI」实现操作经验反哺训练",
-          "tags": [
+            "设计",
             "AI"
           ],
           "publishedAt": null,
           "publishedAtRelative": ""
         },
         {
-          "id": "aibase-009",
-          "title": "豆包App接入演唱会购票: 查场次、选票价、对话内下单",
-          "url": "https://www.aibase.com/news/32757",
+          "id": "aibase-008",
+          "title": "四个月估值翻近三倍，AI 视频平台 Higgsfield 估值逼近 150 亿美元",
+          "url": "https://www.aibase.com/news/32777",
           "thumbnail": "",
-          "summary": "豆包App接入演唱会购票: 查场次、选票价、对话内下单",
+          "summary": "四个月估值翻近三倍，AI 视频平台 Higgsfield 估值逼近 150 亿美元",
           "tags": [
-            "设计",
+            "AI",
+            "工具"
+          ],
+          "publishedAt": null,
+          "publishedAtRelative": ""
+        },
+        {
+          "id": "aibase-009",
+          "title": "微软AI负责人苏莱曼:有意落后前沿模型2至3个月，主打高性价比与规模化算力",
+          "url": "https://www.aibase.com/news/32776",
+          "thumbnail": "",
+          "summary": "微软AI负责人苏莱曼:有意落后前沿模型2至3个月，主打高性价比与规模化算力",
+          "tags": [
             "AI"
           ],
           "publishedAt": null,
@@ -960,12 +961,11 @@
         },
         {
           "id": "aibase-010",
-          "title": "MiniMax开源MFlashKV:国产SSD方案降低约99.4%成本",
-          "url": "https://www.aibase.com/news/32756",
+          "title": "皇家墨尔本理工大学发布防抓取字体Sans AI，可将网页文本转换为爬虫乱码",
+          "url": "https://www.aibase.com/news/32775",
           "thumbnail": "",
-          "summary": "MiniMax开源MFlashKV:国产SSD方案降低约99.4%成本",
+          "summary": "皇家墨尔本理工大学发布防抓取字体Sans AI，可将网页文本转换为爬虫乱码",
           "tags": [
-            "设计",
             "AI"
           ],
           "publishedAt": null,
@@ -977,7 +977,7 @@
       "source": "jiqizhixin",
       "sourceName": "机器之心",
       "sourceUrl": "https://www.jiqizhixin.com/",
-      "updatedAt": "2026-12-08T04:51:50.086Z",
+      "updatedAt": "2026-12-09T01:43:16.907Z",
       "updatedAtRelative": "刚刚",
       "items": []
     },
@@ -985,7 +985,7 @@
       "source": "qbitai",
       "sourceName": "量子位",
       "sourceUrl": "https://www.qbitai.com/",
-      "updatedAt": "2026-12-08T04:51:53.367Z",
+      "updatedAt": "2026-12-09T01:43:20.661Z",
       "updatedAtRelative": "刚刚",
       "items": [
         {
@@ -1002,6 +1002,44 @@
         },
         {
           "id": "qbitai-002",
+          "title": "倒计时1天！明天一起MEET2027！",
+          "url": "https://www.qbitai.com/2026/12/515992.html",
+          "thumbnail": "",
+          "summary": "就在明天，不见不散！\n\n                    \n                    \t\n                         量子位",
+          "tags": [
+            "设计",
+            "AI"
+          ],
+          "publishedAt": null,
+          "publishedAtRelative": ""
+        },
+        {
+          "id": "qbitai-003",
+          "title": "芯片级抗量子安全底座来了！科技巨头呼吁的密码升级，国内已有公司跑通底层固件",
+          "url": "https://www.qbitai.com/2026/12/515980.html",
+          "thumbnail": "",
+          "summary": "守护从终端到边缘的核心数据资产\n\n                    \n                    \t\n                         邓思邈",
+          "tags": [
+            "设计",
+            "AI"
+          ],
+          "publishedAt": null,
+          "publishedAtRelative": ""
+        },
+        {
+          "id": "qbitai-004",
+          "title": "GPT-6.3和Sonnet 5.6双双偷跑！基模狂卷停不下来了",
+          "url": "https://www.qbitai.com/2026/12/515954.html",
+          "thumbnail": "",
+          "summary": "87美元搓出复杂3D大作\n\n                    \n                    \t\n                         听雨",
+          "tags": [
+            "ChatGPT"
+          ],
+          "publishedAt": null,
+          "publishedAtRelative": ""
+        },
+        {
+          "id": "qbitai-005",
           "title": "当算力狂奔，谁来调度数据中心的”算电热冷”？",
           "url": "https://www.qbitai.com/2026/12/515936.html",
           "thumbnail": "",
@@ -1013,7 +1051,7 @@
           "publishedAtRelative": ""
         },
         {
-          "id": "qbitai-003",
+          "id": "qbitai-006",
           "title": "阿里视频合体首作给我看爽了！HappyWan实测准SOTA，LibTV联合首发",
           "url": "https://www.qbitai.com/2026/12/515917.html",
           "thumbnail": "",
@@ -1026,7 +1064,7 @@
           "publishedAtRelative": ""
         },
         {
-          "id": "qbitai-004",
+          "id": "qbitai-007",
           "title": "OmAI正式发布面向物理AI的VLX-Decide决策模型，构建完整端侧通用大脑底座",
           "url": "https://www.qbitai.com/2026/12/515914.html",
           "thumbnail": "",
@@ -1038,7 +1076,7 @@
           "publishedAtRelative": ""
         },
         {
-          "id": "qbitai-005",
+          "id": "qbitai-008",
           "title": "比亚迪董事长兼总裁王传福与匈牙利总理毛焦尔·彼得会面，深耕欧洲新能源产业布局",
           "url": "https://www.qbitai.com/2026/12/515904.html",
           "thumbnail": "",
@@ -1051,7 +1089,7 @@
           "publishedAtRelative": ""
         },
         {
-          "id": "qbitai-006",
+          "id": "qbitai-009",
           "title": "比亚迪11月销量超50万辆创新高 连续7个月同比增长",
           "url": "https://www.qbitai.com/2026/12/515899.html",
           "thumbnail": "",
@@ -1064,50 +1102,13 @@
           "publishedAtRelative": ""
         },
         {
-          "id": "qbitai-007",
+          "id": "qbitai-010",
           "title": "KV Cache成本狂降99.4%！MiniMax源神启动",
           "url": "https://www.qbitai.com/2026/12/515883.html",
           "thumbnail": "",
           "summary": "MiniMax M4还在发力\n\n                    \n                    \t\n                         鱼羊",
           "tags": [
             "设计",
-            "AI"
-          ],
-          "publishedAt": null,
-          "publishedAtRelative": ""
-        },
-        {
-          "id": "qbitai-008",
-          "title": "高考志愿填报进入AI助理时代：一个AI如何串起升学规划全流程？",
-          "url": "https://www.qbitai.com/2026/12/515849.html",
-          "thumbnail": "",
-          "summary": "20万用户验证、覆盖29省招录库\n\n                    \n                    \t\n                         邓思邈",
-          "tags": [
-            "AI"
-          ],
-          "publishedAt": null,
-          "publishedAtRelative": ""
-        },
-        {
-          "id": "qbitai-009",
-          "title": "一张显卡即可实现实时证明，蚂蚁链开源零知识证明虚拟机",
-          "url": "https://www.qbitai.com/2026/12/515845.html",
-          "thumbnail": "",
-          "summary": "蚂蚁数科旗下蚂蚁链宣布开源其自主研发的零知识证明虚拟机zkDTVM\n\n                    \n                    \t\n                         量子位",
-          "tags": [
-            "设计",
-            "AI"
-          ],
-          "publishedAt": null,
-          "publishedAtRelative": ""
-        },
-        {
-          "id": "qbitai-010",
-          "title": "评测，正在成为端侧AI的“最后一公里”",
-          "url": "https://www.qbitai.com/2026/12/515814.html",
-          "thumbnail": "",
-          "summary": "评测已经从研发流程末端的一道工序，变成与算力、模型并列的第三种产能\n\n                    \n                    \t\n                         量子位",
-          "tags": [
             "AI"
           ],
           "publishedAt": null,
@@ -1119,134 +1120,133 @@
       "source": "techcrunch",
       "sourceName": "TechCrunch AI",
       "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/",
-      "updatedAt": "2026-12-08T04:51:55.534Z",
+      "updatedAt": "2026-12-09T01:43:22.841Z",
       "updatedAtRelative": "刚刚",
       "items": [
         {
           "id": "techcrunch-001",
-          "title": "Instinct and DoorDash team up for agent-led deliveries",
-          "url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
+          "title": "Elon Musk’s Tesla-SpaceX mega-merger was never going to add up",
+          "url": "https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/",
           "thumbnail": "",
-          "summary": "Instinct and DoorDash team up for agent-led deliveries",
+          "summary": "Elon Musk’s Tesla-SpaceX mega-merger was never going to add up",
           "tags": [
             "设计",
             "AI"
           ],
-          "publishedAt": "2026-12-07T23:21:34.000Z",
-          "publishedAtRelative": "5小时前"
+          "publishedAt": "2026-12-08T23:54:44.000Z",
+          "publishedAtRelative": "1小时前"
         },
         {
           "id": "techcrunch-002",
-          "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
-          "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+          "title": "Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers",
+          "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
           "thumbnail": "",
-          "summary": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
+          "summary": "Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers",
           "tags": [
             "AI"
           ],
-          "publishedAt": "2026-12-07T21:23:35.000Z",
-          "publishedAtRelative": "7小时前"
+          "publishedAt": "2026-12-08T23:06:51.000Z",
+          "publishedAtRelative": "2小时前"
         },
         {
           "id": "techcrunch-003",
-          "title": "Suno wants to redefine what counts as AI-generated music with new label",
-          "url": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
+          "title": "Concept raises $18M to teach AI agents how to be good coworkers",
+          "url": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
           "thumbnail": "",
-          "summary": "Suno wants to redefine what counts as AI-generated music with new label",
+          "summary": "Concept raises $18M to teach AI agents how to be good coworkers",
           "tags": [
             "AI"
           ],
-          "publishedAt": "2026-12-07T20:00:00.000Z",
-          "publishedAtRelative": "8小时前"
+          "publishedAt": "2026-12-08T20:32:13.000Z",
+          "publishedAtRelative": "5小时前"
         },
         {
           "id": "techcrunch-004",
-          "title": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
-          "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
+          "title": "Interesting fact: Nvidia took Enron’s place on the S&P 500",
+          "url": "https://techcrunch.com/2026/12/08/interesting-fact-nvidia-took-enrons-place-on-the-sp-500/",
           "thumbnail": "",
-          "summary": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
+          "summary": "Interesting fact: Nvidia took Enron’s place on the S&P 500",
           "tags": [
-            "AI",
-            "ChatGPT"
+            "设计",
+            "AI"
           ],
-          "publishedAt": "2026-12-07T15:47:33.000Z",
-          "publishedAtRelative": "13小时前"
+          "publishedAt": "2026-12-08T20:08:46.000Z",
+          "publishedAtRelative": "5小时前"
         },
         {
           "id": "techcrunch-005",
-          "title": "Tesla, SpaceX call off merger over disagreements on valuation",
-          "url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/",
+          "title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
+          "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
           "thumbnail": "",
-          "summary": "Tesla, SpaceX call off merger over disagreements on valuation",
+          "summary": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
           "tags": [
-            "设计",
-            "AI"
+            "Claude"
           ],
-          "publishedAt": "2026-12-07T14:09:15.000Z",
-          "publishedAtRelative": "14小时前"
+          "publishedAt": "2026-12-08T19:45:07.000Z",
+          "publishedAtRelative": "5小时前"
         },
         {
           "id": "techcrunch-006",
-          "title": "Cohere updates its open source transcription model, launches a nano version",
-          "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
+          "title": "Quiver debuts a newsreader that uses AI to organize articles by topic",
+          "url": "https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/",
           "thumbnail": "",
-          "summary": "Cohere updates its open source transcription model, launches a nano version",
+          "summary": "Quiver debuts a newsreader that uses AI to organize articles by topic",
           "tags": [
-            "设计",
             "AI"
           ],
-          "publishedAt": "2026-12-07T14:00:00.000Z",
-          "publishedAtRelative": "14小时前"
+          "publishedAt": "2026-12-08T18:04:02.000Z",
+          "publishedAtRelative": "7小时前"
         },
         {
           "id": "techcrunch-007",
-          "title": "QIZ Security raises $19M Series A, promising better encryption in a time of cyber anxiety",
-          "url": "https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/",
+          "title": "Canva launches Cora, a new AI assistant, after layoffs and slowing growth",
+          "url": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
           "thumbnail": "",
-          "summary": "QIZ Security raises $19M Series A, promising better encryption in a time of cyber anxiety",
+          "summary": "Canva launches Cora, a new AI assistant, after layoffs and slowing growth",
           "tags": [
-            "AI"
+            "AI",
+            "Copilot"
           ],
-          "publishedAt": "2026-12-07T13:00:00.000Z",
-          "publishedAtRelative": "15小时前"
+          "publishedAt": "2026-12-08T18:00:00.000Z",
+          "publishedAtRelative": "7小时前"
         },
         {
           "id": "techcrunch-008",
-          "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
-          "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+          "title": "US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed",
+          "url": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/",
           "thumbnail": "",
-          "summary": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+          "summary": "US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed",
           "tags": [
+            "设计",
             "AI"
           ],
-          "publishedAt": "2026-12-06T21:42:49.000Z",
-          "publishedAtRelative": "1天前"
+          "publishedAt": "2026-12-08T17:00:38.000Z",
+          "publishedAtRelative": "8小时前"
         },
         {
           "id": "techcrunch-009",
-          "title": "‘SNL’ lampoons the ‘bipartisan whoop-ass’ of Jensen Huang’s Senate hearing",
-          "url": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
+          "title": "Google’s Nano Banana 3 adds layers to take on pro image editing",
+          "url": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
           "thumbnail": "",
-          "summary": "‘SNL’ lampoons the ‘bipartisan whoop-ass’ of Jensen Huang’s Senate hearing",
+          "summary": "Google’s Nano Banana 3 adds layers to take on pro image editing",
           "tags": [
             "设计",
             "AI"
           ],
-          "publishedAt": "2026-12-06T21:03:40.000Z",
-          "publishedAtRelative": "1天前"
+          "publishedAt": "2026-12-08T17:00:00.000Z",
+          "publishedAtRelative": "8小时前"
         },
         {
           "id": "techcrunch-010",
-          "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
-          "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
+          "title": "Nothing’s $199 notetaking earbuds are the company’s first bet at AI productivity",
+          "url": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-are-the-companys-first-bet-at-ai-productivity/",
           "thumbnail": "",
-          "summary": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
+          "summary": "Nothing’s $199 notetaking earbuds are the company’s first bet at AI productivity",
           "tags": [
-            "设计",
             "AI"
           ],
-          "publishedAt": "2026-12-06T20:29:22.000Z",
-          "publishedAtRelative": "1天前"
+          "publishedAt": "2026-12-08T16:00:00.000Z",
+          "publishedAtRelative": "9小时前"
         }
       ]
     },
@@ -1254,9 +1254,136 @@
       "source": "googledeepmind",
       "sourceName": "Google DeepMind",
       "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/",
-      "updatedAt": "2026-12-08T04:51:57.884Z",
+      "updatedAt": "2026-12-09T01:43:25.170Z",
       "updatedAtRelative": "刚刚",
-      "items": []
+      "items": [
+        {
+          "id": "googledeepmind-001",
+          "title": "Nano Banana 3 brings precise creative control to your images",
+          "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+          "thumbnail": "",
+          "summary": "Nano Banana 3 brings precise creative control to your images",
+          "tags": [
+            "设计",
+            "AI"
+          ],
+          "publishedAt": "2026-12-08T14:20:38.000Z",
+          "publishedAtRelative": "11小时前"
+        },
+        {
+          "id": "googledeepmind-002",
+          "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+          "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+          "thumbnail": "",
+          "summary": "CellGemma: Predicting cell responses to help accelerate cancer research",
+          "tags": [
+            "设计",
+            "AI"
+          ],
+          "publishedAt": "2026-12-01T17:01:46.000Z",
+          "publishedAtRelative": "0个月前"
+        },
+        {
+          "id": "googledeepmind-003",
+          "title": "Accurate scientific data curation and citation verification with Google Antigravity",
+          "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+          "thumbnail": "",
+          "summary": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts.",
+          "tags": [
+            "设计",
+            "AI"
+          ],
+          "publishedAt": "2026-12-01T16:58:29.000Z",
+          "publishedAtRelative": "0个月前"
+        },
+        {
+          "id": "googledeepmind-004",
+          "title": "From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity",
+          "url": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/",
+          "thumbnail": "",
+          "summary": "Mass Spec Skills empowers scientists using Google Antigravity to interpret tandem mass spectra.",
+          "tags": [
+            "设计",
+            "AI"
+          ],
+          "publishedAt": "2026-11-24T13:07:53.000Z",
+          "publishedAtRelative": "0个月前"
+        },
+        {
+          "id": "googledeepmind-005",
+          "title": "Finding faster quantum algorithms with agents and formal verification",
+          "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
+          "thumbnail": "",
+          "summary": "Using agent teams and formal verification to improve quantum algorithms for fusion and chemistry.",
+          "tags": [
+            "设计",
+            "AI"
+          ],
+          "publishedAt": "2026-11-23T16:59:40.000Z",
+          "publishedAtRelative": "0个月前"
+        },
+        {
+          "id": "googledeepmind-006",
+          "title": "Introducing Gemini 4 Neon",
+          "url": "https://deepmind.google/blog/introducing-gemini-4-neon/",
+          "thumbnail": "",
+          "summary": "Introducing Gemini 4 Neon",
+          "tags": [
+            "Gemini"
+          ],
+          "publishedAt": "2026-11-18T21:35:43.000Z",
+          "publishedAtRelative": "0个月前"
+        },
+        {
+          "id": "googledeepmind-007",
+          "title": "Introducing Gemini 4 Live & Gemini 4 Live Translate",
+          "url": "https://deepmind.google/blog/introducing-gemini-4-live-and-gemini-4-live-translate/",
+          "thumbnail": "",
+          "summary": "Introducing Gemini 4 Live & Gemini 4 Live Translate",
+          "tags": [
+            "Gemini"
+          ],
+          "publishedAt": "2026-11-18T21:35:43.000Z",
+          "publishedAtRelative": "0个月前"
+        },
+        {
+          "id": "googledeepmind-008",
+          "title": "Genie 4 is now available",
+          "url": "https://deepmind.google/blog/genie-4-is-now-available/",
+          "thumbnail": "",
+          "summary": "Genie 4 is now available",
+          "tags": [
+            "AI"
+          ],
+          "publishedAt": "2026-11-18T18:13:42.000Z",
+          "publishedAtRelative": "0个月前"
+        },
+        {
+          "id": "googledeepmind-009",
+          "title": "Introducing Gemini 4 Hydrogen",
+          "url": "https://deepmind.google/blog/introducing-gemini-4-hydrogen/",
+          "thumbnail": "",
+          "summary": "Introducing Gemini 4 Hydrogen",
+          "tags": [
+            "Gemini"
+          ],
+          "publishedAt": "2026-11-12T18:00:50.000Z",
+          "publishedAtRelative": "0个月前"
+        },
+        {
+          "id": "googledeepmind-010",
+          "title": "AlphaGenome 2: Deciphering how cells read DNA to better understand disease",
+          "url": "https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease/",
+          "thumbnail": "",
+          "summary": "Predicting how DNA sequences and their variations impact specific human cell types and disease.",
+          "tags": [
+            "设计",
+            "AI"
+          ],
+          "publishedAt": "2026-11-11T15:00:15.000Z",
+          "publishedAtRelative": "0个月前"
+        }
+      ]
     }
   ]
 }
