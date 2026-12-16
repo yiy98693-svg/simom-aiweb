@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "sites": [
     {
       "source": "microsoft",
       "sourceName": "Microsoft Design",
       "sourceUrl": "https://microsoft.design/",
-      "updatedAt": "2026-12-15T12:28:51.786Z",
+      "updatedAt": "2026-12-16T07:38:03.373Z",
       "updatedAtRelative": "刚刚",
       "items": [
         {
@@ -138,7 +138,7 @@
       "source": "google",
       "sourceName": "Google Design",
       "sourceUrl": "https://design.google/",
-      "updatedAt": "2026-12-15T12:28:54.292Z",
+      "updatedAt": "2026-12-16T07:38:06.024Z",
       "updatedAtRelative": "刚刚",
       "items": [
         {
@@ -172,11 +172,36 @@
       "source": "figma",
       "sourceName": "Figma",
       "sourceUrl": "https://www.figma.com",
-      "updatedAt": "2026-12-15T12:28:57.194Z",
+      "updatedAt": "2026-12-16T07:38:08.941Z",
       "updatedAtRelative": "刚刚",
       "items": [
         {
           "id": "figma-001",
+          "title": "9 updates that change how you work with the Figma agent",
+          "url": "https://www.figma.com/blog/9-figma-agent-updates/",
+          "thumbnail": "",
+          "summary": "From remembering your preferences across chats to acting on feedback in comments, our latest updates make the Figma agent a better collaborator on the canvas.",
+          "tags": [
+            "设计",
+            "AI"
+          ],
+          "publishedAt": "2026-12-14T16:00:00.000Z",
+          "publishedAtRelative": "1天前"
+        },
+        {
+          "id": "figma-002",
+          "title": "Explore, design, and build with the Figma plugin in ChatGPT",
+          "url": "https://www.figma.com/blog/figma-plugin-in-chatgpt/",
+          "thumbnail": "",
+          "summary": "Bring Figma’s collaborative canvas to ChatGPT, where your team can explore, edit, and build on ideas together.",
+          "tags": [
+            "ChatGPT"
+          ],
+          "publishedAt": "2026-12-14T16:00:00.000Z",
+          "publishedAtRelative": "1天前"
+        },
+        {
+          "id": "figma-003",
           "title": "Workflow lab: From existing code to editable designs with MCP",
           "url": "https://www.figma.com/blog/workflow-lab-mcp/",
           "thumbnail": "",
@@ -185,10 +210,10 @@
             "生成式"
           ],
           "publishedAt": "2026-12-13T16:00:00.000Z",
-          "publishedAtRelative": "1天前"
+          "publishedAtRelative": "2天前"
         },
         {
-          "id": "figma-002",
+          "id": "figma-004",
           "title": "How leaders are approaching AI adoption that endures",
           "url": "https://www.figma.com/blog/how-leaders-are-approaching-ai-adoption-that-endures/",
           "thumbnail": "",
@@ -197,48 +222,10 @@
             "AI"
           ],
           "publishedAt": "2026-12-08T16:00:00.000Z",
-          "publishedAtRelative": "6天前"
-        },
-        {
-          "id": "figma-003",
-          "title": "Inside a Figma PM’s AI toolkit",
-          "url": "https://www.figma.com/blog/inside-a-figma-pms-ai-toolkit/",
-          "thumbnail": "",
-          "summary": "Figma Product Manager Ezra Mechaber shares how he uses AI to keep up with everyday work, and how his team’s experiments became a shared toolkit for other PMs.",
-          "tags": [
-            "AI",
-            "工具"
-          ],
-          "publishedAt": "2026-12-08T16:00:00.000Z",
-          "publishedAtRelative": "6天前"
-        },
-        {
-          "id": "figma-004",
-          "title": "How to prevent drift in your design system",
-          "url": "https://www.figma.com/blog/how-to-prevent-drift-in-your-design-system/",
-          "thumbnail": "",
-          "summary": "Generated code can look right while losing the connections that make a design system maintainable. Here’s how to make sure your agent is using your components the way it should.",
-          "tags": [
-            "AI",
-            "设计系统"
-          ],
-          "publishedAt": "2026-12-02T16:00:00.000Z",
           "publishedAtRelative": "0个月前"
         },
         {
           "id": "figma-005",
-          "title": "The Figma agent is now available in FigJam and Slides",
-          "url": "https://www.figma.com/blog/introducing-figma-agent-in-figjam-and-slides/",
-          "thumbnail": "",
-          "summary": "Whether you’re exploring an idea, preparing for a meeting, or presenting your designs, the Figma agent can help you move work forward.",
-          "tags": [
-            "AI"
-          ],
-          "publishedAt": "2026-11-22T16:00:00.000Z",
-          "publishedAtRelative": "0个月前"
-        },
-        {
-          "id": "figma-006",
           "title": "How 3D transforms and Figma’s agent brought a launch video to life",
           "url": "https://www.figma.com/blog/how-3d-transforms-and-figmas-agent-brought-a-launch-video-to-life/",
           "thumbnail": "",
@@ -250,7 +237,7 @@
           "publishedAtRelative": "1个月前"
         },
         {
-          "id": "figma-007",
+          "id": "figma-006",
           "title": "6 easy ways to use the Figma agent right now",
           "url": "https://www.figma.com/blog/6-easy-ways-to-use-the-figma-agent-right-now/",
           "thumbnail": "",
@@ -263,7 +250,7 @@
           "publishedAtRelative": "1个月前"
         },
         {
-          "id": "figma-008",
+          "id": "figma-007",
           "title": "Workflow lab: Test ideas with code layers and the Figma agent",
           "url": "https://www.figma.com/blog/workflow-lab-build-with-code-on-the-canvas-using-the-figma-agent-and-code-layers/",
           "thumbnail": "",
@@ -276,7 +263,7 @@
           "publishedAtRelative": "1个月前"
         },
         {
-          "id": "figma-009",
+          "id": "figma-008",
           "title": "How we’re training a Figma-fluent editing model",
           "url": "https://www.figma.com/blog/training-a-figma-fluent-editing-model/",
           "thumbnail": "",
@@ -288,7 +275,7 @@
           "publishedAtRelative": "1个月前"
         },
         {
-          "id": "figma-010",
+          "id": "figma-009",
           "title": "How to put your design system to work with the Figma agent",
           "url": "https://www.figma.com/blog/how-to-put-your-design-system-to-work-with-the-figma-agent/",
           "thumbnail": "",
@@ -298,6 +285,18 @@
           ],
           "publishedAt": "2026-10-22T16:00:00.000Z",
           "publishedAtRelative": "1个月前"
+        },
+        {
+          "id": "figma-010",
+          "title": "3 ways product designers use the Figma agent for craft, speed, and creative expression",
+          "url": "https://www.figma.com/blog/3-ways-product-designers-use-the-figma-agent/",
+          "thumbnail": "",
+          "summary": "Here’s how teams at Uber, Granola, and Atlassian support high-quality, fast-moving work with the Figma agent, now generally available.",
+          "tags": [
+            "AI"
+          ],
+          "publishedAt": "2026-10-05T16:00:00.000Z",
+          "publishedAtRelative": "2个月前"
         }
       ]
     },
@@ -305,7 +304,7 @@
       "source": "anthropic",
       "sourceName": "Anthropic",
       "sourceUrl": "https://www.anthropic.com",
-      "updatedAt": "2026-12-15T12:29:02.058Z",
+      "updatedAt": "2026-12-16T07:38:13.489Z",
       "updatedAtRelative": "刚刚",
       "items": [
         {
@@ -348,6 +347,31 @@
         },
         {
           "id": "anthropic-004",
+          "title": "Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine",
+          "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+          "thumbnail": "",
+          "summary": "Disrupting the use of",
+          "tags": [
+            "设计",
+            "AI"
+          ],
+          "publishedAt": null,
+          "publishedAtRelative": ""
+        },
+        {
+          "id": "anthropic-005",
+          "title": "Policy principles for embedding independent evaluators in frontier AI companies",
+          "url": "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
+          "thumbnail": "",
+          "summary": " principles for embedding independent evaluators in frontier AI companies",
+          "tags": [
+            "AI"
+          ],
+          "publishedAt": null,
+          "publishedAtRelative": ""
+        },
+        {
+          "id": "anthropic-006",
           "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
           "url": "https://www.anthropic.com/news/risk-report-updates",
           "thumbnail": "",
@@ -360,7 +384,7 @@
           "publishedAtRelative": ""
         },
         {
-          "id": "anthropic-005",
+          "id": "anthropic-007",
           "title": "Joint statement on transition to post-quantum cryptography",
           "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
           "thumbnail": "",
@@ -373,7 +397,7 @@
           "publishedAtRelative": ""
         },
         {
-          "id": "anthropic-006",
+          "id": "anthropic-008",
           "title": "Anthropic announces closing of initial public offering, including full exercise of underwriters’ option to purchase additional shares, and closing",
           "url": "https://www.anthropic.com/news/ipo-close",
           "thumbnail": "",
@@ -385,7 +409,7 @@
           "publishedAtRelative": ""
         },
         {
-          "id": "anthropic-007",
+          "id": "anthropic-009",
           "title": "Anthropic prices initial public offering",
           "url": "https://www.anthropic.com/news/anthropic-prices-initial-public-offering",
           "thumbnail": "",
@@ -397,39 +421,13 @@
           "publishedAtRelative": ""
         },
         {
-          "id": "anthropic-008",
+          "id": "anthropic-010",
           "title": "Anthropic launches roadshow for proposed initial public offering",
           "url": "https://www.anthropic.com/news/roadshow-launch",
           "thumbnail": "",
           "summary": "Anthropic launches roadshow for proposed initial public offering",
           "tags": [
             "Claude"
-          ],
-          "publishedAt": null,
-          "publishedAtRelative": ""
-        },
-        {
-          "id": "anthropic-009",
-          "title": "Science expands to foundations and research institutions",
-          "url": "https://www.anthropic.com/news/ai-for-science-expands-foundations-research-institutions",
-          "thumbnail": "",
-          "summary": "Science expands to foundations and research institutions",
-          "tags": [
-            "设计",
-            "AI"
-          ],
-          "publishedAt": null,
-          "publishedAtRelative": ""
-        },
-        {
-          "id": "anthropic-010",
-          "title": "Expanding our partnership with",
-          "url": "https://www.anthropic.com/news/expanding-partnership-gsa",
-          "thumbnail": "",
-          "summary": "Expanding our partnership with",
-          "tags": [
-            "设计",
-            "AI"
           ],
           "publishedAt": null,
           "publishedAtRelative": ""
@@ -440,7 +438,7 @@
       "source": "openai",
       "sourceName": "Wired AI",
       "sourceUrl": "https://www.wired.com/tag/artificial-intelligence/",
-      "updatedAt": "2026-12-15T12:29:07.035Z",
+      "updatedAt": "2026-12-16T07:38:19.573Z",
       "updatedAtRelative": "刚刚",
       "items": [
         {
@@ -459,7 +457,7 @@
             "ChatGPT"
           ],
           "publishedAt": "2026-12-15T10:00:00.000Z",
-          "publishedAtRelative": "2小时前"
+          "publishedAtRelative": "21小时前"
         },
         {
           "id": "openai-002",
@@ -471,7 +469,7 @@
             "Gemini"
           ],
           "publishedAt": "2026-12-14T17:01:57.398Z",
-          "publishedAtRelative": "19小时前"
+          "publishedAtRelative": "1天前"
         },
         {
           "id": "openai-003",
@@ -533,7 +531,7 @@
             "生成式"
           ],
           "publishedAt": "2026-12-12T13:00:00.000Z",
-          "publishedAtRelative": "2天前"
+          "publishedAtRelative": "3天前"
         },
         {
           "id": "openai-008",
@@ -558,7 +556,7 @@
             "AI"
           ],
           "publishedAt": "2026-12-11T00:00:13.491Z",
-          "publishedAtRelative": "4天前"
+          "publishedAtRelative": "5天前"
         },
         {
           "id": "openai-010",
@@ -571,7 +569,7 @@
             "AI"
           ],
           "publishedAt": "2026-12-10T23:21:20.415Z",
-          "publishedAtRelative": "4天前"
+          "publishedAtRelative": "5天前"
         }
       ]
     },
@@ -579,7 +577,7 @@
       "source": "googleai",
       "sourceName": "Google AI",
       "sourceUrl": "https://ai.google/products/",
-      "updatedAt": "2026-12-15T12:29:13.379Z",
+      "updatedAt": "2026-12-16T07:38:26.619Z",
       "updatedAtRelative": "刚刚",
       "items": [
         {
@@ -714,11 +712,91 @@
       "source": "aws",
       "sourceName": "AWS",
       "sourceUrl": "https://aws.amazon.com/cn/machine-learning/",
-      "updatedAt": "2026-12-15T12:29:15.750Z",
+      "updatedAt": "2026-12-16T07:38:28.940Z",
       "updatedAtRelative": "刚刚",
       "items": [
         {
           "id": "aws-001",
+          "title": "How Churchill Downs prepared Paddock PRO for Derby scale on Amazon Bedrock",
+          "url": "https://aws.amazon.com/blogs/machine-learning/how-churchill-downs-prepared-paddock-pro-for-derby-scale-on-amazon-bedrock/",
+          "thumbnail": "",
+          "summary": "Churchill Downs prepared Paddock PRO, its agentic AI wagering assistant on Amazon Bedrock, for Kentucky Derby scale. With the AWS Generative AI Innovation Center, the team optimized throttling, prompts, caching, and tool calling, then designed the next version on Amazon Bedrock AgentCore with evaluation against ground truth and simulated players.",
+          "tags": [
+            "AI",
+            "工具",
+            "生成式",
+            "Copilot"
+          ],
+          "publishedAt": "2026-12-15T20:43:18.000Z",
+          "publishedAtRelative": "10小时前"
+        },
+        {
+          "id": "aws-002",
+          "title": "Introducing support for new effects with Amazon Bedrock Guardrails in Amazon Bedrock AgentCore Policy authoring",
+          "url": "https://aws.amazon.com/blogs/machine-learning/introducing-support-for-new-effects-with-amazon-bedrock-guardrails-in-amazon-bedrock-agentcore-policy-authoring/",
+          "thumbnail": "",
+          "summary": "Amazon Bedrock Guardrails now supports four new effects in AgentCore Policy: redactInput, redactOutput, suppressOutput, and interruptOutput. Learn how to express these controls in natural language and translate them into Dogwood policies that act on tool outputs and model inputs and outputs.",
+          "tags": [
+            "AI",
+            "工具"
+          ],
+          "publishedAt": "2026-12-15T19:38:01.000Z",
+          "publishedAtRelative": "12小时前"
+        },
+        {
+          "id": "aws-003",
+          "title": "Monitor, compare, and improve models with generative AI online model monitoring in SageMaker AI optimizer",
+          "url": "https://aws.amazon.com/blogs/machine-learning/monitor-compare-and-improve-models-with-generative-ai-online-model-monitoring-in-sagemaker-ai-optimizer/",
+          "thumbnail": "",
+          "summary": "Amazon SageMaker AI online model monitoring scores your model’s live answers against a quality bar every few minutes, with no ground-truth labels. We set it up end to end through SageMaker AI optimizer to catch a retrieval regression, shadow-test a cheaper model, and fine-tune it to match production quality.",
+          "tags": [
+            "AI",
+            "生成式"
+          ],
+          "publishedAt": "2026-12-15T19:22:56.000Z",
+          "publishedAtRelative": "12小时前"
+        },
+        {
+          "id": "aws-004",
+          "title": "When answering isn’t enough: Moving from Q&A to chat agents in AWS Quick",
+          "url": "https://aws.amazon.com/blogs/machine-learning/when-answering-isnt-enough-moving-from-qa-to-chat-agents-in-aws-quick/",
+          "thumbnail": "",
+          "summary": "Most teams start with a Q&A box wired to a knowledge base, until users stop asking and start demanding action. This post is an honest look at moving from knowledge-base Q&A to AWS Quick chat agents: what changes, what carries over, where the engineering effort goes, and how the economics shift.",
+          "tags": [
+            "设计",
+            "AI"
+          ],
+          "publishedAt": "2026-12-15T16:39:10.000Z",
+          "publishedAtRelative": "14小时前"
+        },
+        {
+          "id": "aws-005",
+          "title": "Harness engineering in practice: moving Deep Insight from development to production",
+          "url": "https://aws.amazon.com/blogs/machine-learning/harness-engineering-in-practice-moving-deep-insight-from-development-to-production/",
+          "thumbnail": "",
+          "summary": "Moving an AI agent from prototype to production raises hard questions: where to run the code it generates, how to keep session state across components, and how to keep sensitive data off the internet. This post shares how Deep Insight answers them with code execution on AWS Fargate, Amazon S3 as a shared data hub, and a layered VPC security design.",
+          "tags": [
+            "AI",
+            "设计系统"
+          ],
+          "publishedAt": "2026-12-15T16:34:45.000Z",
+          "publishedAtRelative": "15小时前"
+        },
+        {
+          "id": "aws-006",
+          "title": "Build human-in-the-loop multi-agent workflows with Amazon Bedrock AgentCore",
+          "url": "https://aws.amazon.com/blogs/machine-learning/build-human-in-the-loop-multi-agent-workflows-with-amazon-bedrock-agentcore/",
+          "thumbnail": "",
+          "summary": "Amazon Finance Technology built a human-in-the-loop, multi-agent workflow on Amazon Bedrock AgentCore to manage the lifecycle of Amazon’s corporate bank accounts. This post covers the architecture, the event-driven reconciliation loop that coordinates five specialized agents, and the design decisions that keep Treasury in control of every irreversible action.",
+          "tags": [
+            "设计",
+            "AI"
+          ],
+          "publishedAt": "2026-12-15T16:32:34.000Z",
+          "publishedAtRelative": "15小时前"
+        },
+        {
+          "id": "aws-007",
           "title": "From pilot to production: What it takes to deploy AWS Quick at enterprise scale",
           "url": "https://aws.amazon.com/blogs/machine-learning/from-pilot-to-production-what-it-takes-to-deploy-aws-quick-at-enterprise-scale/",
           "thumbnail": "",
@@ -728,10 +806,10 @@
             "AI"
           ],
           "publishedAt": "2026-12-14T20:02:11.000Z",
-          "publishedAtRelative": "16小时前"
+          "publishedAtRelative": "1天前"
         },
         {
-          "id": "aws-002",
+          "id": "aws-008",
           "title": "re:Invent 2026 recap: control AI costs and govern agent fleets with Amazon Bedrock, AgentCore and Strands",
           "url": "https://aws.amazon.com/blogs/machine-learning/reinvent-2026-recap-control-ai-costs-and-govern-agent-fleets-with-amazon-bedrock-agentcore-and-strands/",
           "thumbnail": "",
@@ -740,10 +818,10 @@
             "AI"
           ],
           "publishedAt": "2026-12-14T18:44:07.000Z",
-          "publishedAtRelative": "17小时前"
+          "publishedAtRelative": "1天前"
         },
         {
-          "id": "aws-003",
+          "id": "aws-009",
           "title": "Introducing Claude Managed Agents for Amazon Bedrock (preview)",
           "url": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview/",
           "thumbnail": "",
@@ -754,10 +832,10 @@
             "Claude"
           ],
           "publishedAt": "2026-12-11T16:12:47.000Z",
-          "publishedAtRelative": "3天前"
+          "publishedAtRelative": "4天前"
         },
         {
-          "id": "aws-004",
+          "id": "aws-010",
           "title": "How Jamf built an agentic AI assistant with Amazon Bedrock AgentCore",
           "url": "https://aws.amazon.com/blogs/machine-learning/how-jamf-built-an-agentic-ai-assistant-with-amazon-bedrock-agentcore/",
           "thumbnail": "",
@@ -767,80 +845,7 @@
             "Copilot"
           ],
           "publishedAt": "2026-12-10T22:29:27.000Z",
-          "publishedAtRelative": "4天前"
-        },
-        {
-          "id": "aws-005",
-          "title": "Build conversational voice agents on WebRTC with Amazon IVS",
-          "url": "https://aws.amazon.com/blogs/machine-learning/build-conversational-voice-agents-on-webrtc-with-amazon-ivs/",
-          "thumbnail": "",
-          "summary": "Learn how to build a conversational voice agent on WebRTC with Amazon IVS Real-Time Streaming and Amazon Nova 2.5 Sonic. A headless Linux Go service joins an Amazon IVS stage, receives browser audio over WebRTC, and connects to Nova 2.5 Sonic through Amazon Bedrock to deliver low-latency, real-time conversations.",
-          "tags": [
-            "用户体验"
-          ],
-          "publishedAt": "2026-12-10T21:29:28.000Z",
-          "publishedAtRelative": "4天前"
-        },
-        {
-          "id": "aws-006",
-          "title": "How Databox built personalization into Genie with Amazon Bedrock AgentCore Memory",
-          "url": "https://aws.amazon.com/blogs/machine-learning/how-databox-built-personalization-into-genie-with-amazon-bedrock-agentcore-memory/",
-          "thumbnail": "",
-          "summary": "Databox gave Genie, its AI analyst, long-term memory with Amazon Bedrock AgentCore Memory, so it carries each user’s context from one conversation to the next. See why a small team chose a managed memory service, how Genie loads memory before each turn, and the results after launching to every user.",
-          "tags": [
-            "AI"
-          ],
-          "publishedAt": "2026-12-10T20:12:17.000Z",
-          "publishedAtRelative": "4天前"
-        },
-        {
-          "id": "aws-007",
-          "title": "Track agent failures with continuous insights in Amazon Bedrock AgentCore",
-          "url": "https://aws.amazon.com/blogs/machine-learning/track-agent-failures-with-continuous-insights-in-amazon-bedrock-agentcore/",
-          "thumbnail": "",
-          "summary": "Continuous insights is a new capability in Amazon Bedrock AgentCore that tracks recurring agent failures over time. Starting from your first evaluated sessions, it groups failures into named insights with stable IDs, so you can see which problems recur and whether a prompt, tool, or model change fixed them.",
-          "tags": [
-            "AI",
-            "工具"
-          ],
-          "publishedAt": "2026-12-10T19:11:01.000Z",
-          "publishedAtRelative": "4天前"
-        },
-        {
-          "id": "aws-008",
-          "title": "Amazon SageMaker AI now announces integration with AWS Glue Data Catalog and AWS Context",
-          "url": "https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-ai-now-announces-integration-with-aws-glue-data-catalog-and-aws-context/",
-          "thumbnail": "",
-          "summary": "Amazon SageMaker AI now integrates with AWS Glue Data Catalog and AWS Context. Teams can discover, govern, and reuse models, feature groups, evaluators, and datasets alongside their data assets, using the same catalog, permissions, and lineage they already use for analytics.",
-          "tags": [
-            "AI"
-          ],
-          "publishedAt": "2026-12-10T18:52:09.000Z",
-          "publishedAtRelative": "4天前"
-        },
-        {
-          "id": "aws-009",
-          "title": "Accelerate data preparation with the Amazon SageMaker AI optimizer",
-          "url": "https://aws.amazon.com/blogs/machine-learning/accelerate-data-preparation-with-the-amazon-sagemaker-ai-optimizer/",
-          "thumbnail": "",
-          "summary": "Amazon SageMaker AI optimizer is an agent-guided experience that takes you from a task description to training-ready data. This post walks through the data preparation stage: generating synthetic labeled data, scoring its quality, labeling with confidence, deduplicating and formatting, then fine-tuning a small model to test the dataset.",
-          "tags": [
-            "AI"
-          ],
-          "publishedAt": "2026-12-10T17:09:29.000Z",
-          "publishedAtRelative": "4天前"
-        },
-        {
-          "id": "aws-010",
-          "title": "From approval to enforcement: How Hyland and AWS built AI agent governance with AgentCore",
-          "url": "https://aws.amazon.com/blogs/machine-learning/from-approval-to-enforcement-how-hyland-and-aws-built-ai-agent-governance-with-agentcore/",
-          "thumbnail": "",
-          "summary": "Hyland and AWS built and tested a prototype on Amazon Bedrock AgentCore that gives each AI agent version a signed, committee-approved passport and checks it on every call. See what a passport is, how a call passes two governance checkpoints, and how to pause or revoke one agent version without stopping the others.",
-          "tags": [
-            "AI"
-          ],
-          "publishedAt": "2026-12-10T17:02:23.000Z",
-          "publishedAtRelative": "4天前"
+          "publishedAtRelative": "5天前"
         }
       ]
     },
@@ -848,15 +853,15 @@
       "source": "aibase",
       "sourceName": "AIBase",
       "sourceUrl": "https://www.aibase.com/zh/news",
-      "updatedAt": "2026-12-15T12:29:27.808Z",
+      "updatedAt": "2026-12-16T07:38:39.880Z",
       "updatedAtRelative": "刚刚",
       "items": [
         {
           "id": "aibase-001",
-          "title": "阿里发布实时视频生成世界模型HappyOyster 1.5：指令响应快至 1 秒",
-          "url": "https://www.aibase.com/news/32912",
+          "title": "Seedance 2.6发布：旗舰版与Flash版本周上线，视频生成仅占字节跳动推理Token的1.4%",
+          "url": "https://www.aibase.com/news/32934",
           "thumbnail": "",
-          "summary": "阿里发布实时视频生成世界模型HappyOyster 1.5：指令响应快至 1 秒",
+          "summary": "Seedance 2.6发布：旗舰版与Flash版本周上线，视频生成仅占字节跳动推理Token的1.4%",
           "tags": [
             "生成式"
           ],
@@ -865,35 +870,34 @@
         },
         {
           "id": "aibase-002",
-          "title": "腾讯混元上线Hy3D3.6flash:20秒生成几何 调用成本节省60%",
-          "url": "https://www.aibase.com/news/32910",
+          "title": "20 分钟拼回碎纸文件，GPT-6.3 Astra 再秀惊人能力",
+          "url": "https://www.aibase.com/news/32933",
           "thumbnail": "",
-          "summary": "腾讯混元上线Hy3D3.6flash:20秒生成几何 调用成本节省60%",
+          "summary": "20 分钟拼回碎纸文件，GPT-6.3 Astra 再秀惊人能力",
           "tags": [
-            "生成式"
+            "ChatGPT"
           ],
           "publishedAt": null,
           "publishedAtRelative": ""
         },
         {
           "id": "aibase-003",
-          "title": "美团发布AI浏览器Tabbit2.0“页问”，引入本地任务模式与零代码应用生成",
-          "url": "https://www.aibase.com/news/32909",
+          "title": "只要传统搜索不要 AI 回答，芝加哥与波士顿学区出手屏蔽",
+          "url": "https://www.aibase.com/news/32932",
           "thumbnail": "",
-          "summary": "美团发布AI浏览器Tabbit2.0“页问”，引入本地任务模式与零代码应用生成",
+          "summary": "只要传统搜索不要 AI 回答，芝加哥与波士顿学区出手屏蔽",
           "tags": [
-            "AI",
-            "生成式"
+            "AI"
           ],
           "publishedAt": null,
           "publishedAtRelative": ""
         },
         {
           "id": "aibase-004",
-          "title": "字节跳动发布Seed3D3.0:新增多视图参考和部件级精修",
-          "url": "https://www.aibase.com/news/32908",
+          "title": "字节跳动Seed发布Seed3D3.0:4K几何、8K纹理，新增多视图参考与部件级精修",
+          "url": "https://www.aibase.com/news/32931",
           "thumbnail": "",
-          "summary": "字节跳动发布Seed3D3.0:新增多视图参考和部件级精修",
+          "summary": "字节跳动Seed发布Seed3D3.0:4K几何、8K纹理，新增多视图参考与部件级精修",
           "tags": [
             "设计",
             "AI"
@@ -903,22 +907,23 @@
         },
         {
           "id": "aibase-005",
-          "title": "即梦 AI 上线可灵 4.5 预览版：字节与快手再深化模型合作",
-          "url": "https://www.aibase.com/news/32907",
+          "title": "自研推理芯片亮出 17 倍能效，OpenAI 正面硬刚英伟达",
+          "url": "https://www.aibase.com/news/32930",
           "thumbnail": "",
-          "summary": "即梦 AI 上线可灵 4.5 预览版：字节与快手再深化模型合作",
+          "summary": "自研推理芯片亮出 17 倍能效，OpenAI 正面硬刚英伟达",
           "tags": [
-            "AI"
+            "AI",
+            "ChatGPT"
           ],
           "publishedAt": null,
           "publishedAtRelative": ""
         },
         {
           "id": "aibase-006",
-          "title": "OpenAI 推 Skydive：实时视频流赋能 ChatGPT，电脑操作提速超 10 倍",
-          "url": "https://www.aibase.com/news/32906",
+          "title": "避嫌还是求准？OpenAI 把 RSI 团队改名为研究智能团队",
+          "url": "https://www.aibase.com/news/32929",
           "thumbnail": "",
-          "summary": "OpenAI 推 Skydive：实时视频流赋能 ChatGPT，电脑操作提速超 10 倍",
+          "summary": "避嫌还是求准？OpenAI 把 RSI 团队改名为研究智能团队",
           "tags": [
             "AI",
             "ChatGPT"
@@ -928,51 +933,49 @@
         },
         {
           "id": "aibase-007",
-          "title": "近50家头部AI创作工具上线WorkBuddy，一站式工作台全贯通",
-          "url": "https://www.aibase.com/news/32905",
+          "title": "iOS 27.4 测试版亮相：Safari 支持传图搜图，音乐与商店或迎 AI 对话",
+          "url": "https://www.aibase.com/news/32928",
           "thumbnail": "",
-          "summary": "近50家头部AI创作工具上线WorkBuddy，一站式工作台全贯通",
+          "summary": "iOS 27.4 测试版亮相：Safari 支持传图搜图，音乐与商店或迎 AI 对话",
           "tags": [
-            "AI",
-            "工具"
+            "AI"
           ],
           "publishedAt": null,
           "publishedAtRelative": ""
         },
         {
           "id": "aibase-008",
-          "title": "可灵上线 Kling 4.5 Preview：45 秒直出与 1.6 万词提示词赋能叙事",
-          "url": "https://www.aibase.com/news/32904",
+          "title": "百度文心智能体平台宣布12月31日停止运营，相关服务将全面下线",
+          "url": "https://www.aibase.com/news/32927",
           "thumbnail": "",
-          "summary": "可灵上线 Kling 4.5 Preview：45 秒直出与 1.6 万词提示词赋能叙事",
+          "summary": "百度文心智能体平台宣布12月31日停止运营，相关服务将全面下线",
           "tags": [
-            "设计",
-            "AI"
+            "工具"
           ],
           "publishedAt": null,
           "publishedAtRelative": ""
         },
         {
           "id": "aibase-009",
-          "title": "英国 CMA 出台临时措施：要求 Meta 向第三方 AI 智能体开放 WhatsApp",
-          "url": "https://www.aibase.com/news/32903",
+          "title": "梁汝波:Seedance视频生成仅占字节推理tokens的1.4%，单芯片成本30美元",
+          "url": "https://www.aibase.com/news/32926",
           "thumbnail": "",
-          "summary": "英国 CMA 出台临时措施：要求 Meta 向第三方 AI 智能体开放 WhatsApp",
+          "summary": "梁汝波:Seedance视频生成仅占字节推理tokens的1.4%，单芯片成本30美元",
           "tags": [
-            "AI"
+            "生成式"
           ],
           "publishedAt": null,
           "publishedAtRelative": ""
         },
         {
           "id": "aibase-010",
-          "title": "百灵 Ling-3.2-flash 位居 AA 开源模型第一梯队，「智效比」思路延续",
-          "url": "https://www.aibase.com/news/32902",
+          "title": "谷歌发布新一代专业决策模型 Gemini Decision2：跳过逐字生成直接给概率",
+          "url": "https://www.aibase.com/news/32925",
           "thumbnail": "",
-          "summary": "百灵 Ling-3.2-flash 位居 AA 开源模型第一梯队，「智效比」思路延续",
+          "summary": "谷歌发布新一代专业决策模型 Gemini Decision2：跳过逐字生成直接给概率",
           "tags": [
-            "设计",
-            "AI"
+            "生成式",
+            "Gemini"
           ],
           "publishedAt": null,
           "publishedAtRelative": ""
@@ -983,7 +986,7 @@
       "source": "jiqizhixin",
       "sourceName": "机器之心",
       "sourceUrl": "https://www.jiqizhixin.com/",
-      "updatedAt": "2026-12-15T12:29:31.484Z",
+      "updatedAt": "2026-12-16T07:38:43.486Z",
       "updatedAtRelative": "刚刚",
       "items": []
     },
@@ -991,7 +994,7 @@
       "source": "qbitai",
       "sourceName": "量子位",
       "sourceUrl": "https://www.qbitai.com/",
-      "updatedAt": "2026-12-15T12:29:36.649Z",
+      "updatedAt": "2026-12-16T07:38:47.942Z",
       "updatedAtRelative": "刚刚",
       "items": [
         {
@@ -1008,6 +1011,69 @@
         },
         {
           "id": "qbitai-002",
+          "title": "AI迈向持续在线，模思智能发布MOSS-Live 1.1",
+          "url": "https://www.qbitai.com/2026/12/517531.html",
+          "thumbnail": "",
+          "summary": "模思智能MOSS正式发布旗下全双工实时交互系统 MOSS-Live 的全新迭代版本 MOSS-Live 1.1\n\n                    \n                    \t\n                         量子位",
+          "tags": [
+            "AI"
+          ],
+          "publishedAt": null,
+          "publishedAtRelative": ""
+        },
+        {
+          "id": "qbitai-003",
+          "title": "华为云携手任意门、元汐发布多场景交互AI硬件解决方案",
+          "url": "https://www.qbitai.com/2026/12/517527.html",
+          "thumbnail": "",
+          "summary": "多场景交互AI硬件解决方案发布\n\n                    \n                    \t\n                         量子位",
+          "tags": [
+            "AI"
+          ],
+          "publishedAt": null,
+          "publishedAtRelative": ""
+        },
+        {
+          "id": "qbitai-004",
+          "title": "OpenAI Skydive刚发就被逆向！GitHub光速6.3k星",
+          "url": "https://www.qbitai.com/2026/12/517519.html",
+          "thumbnail": "",
+          "summary": "怎么开的？没准你也能自己搓一个\n\n                    \n                    \t\n                         henry",
+          "tags": [
+            "AI",
+            "ChatGPT"
+          ],
+          "publishedAt": null,
+          "publishedAtRelative": ""
+        },
+        {
+          "id": "qbitai-005",
+          "title": "刚刚，OpenAI自研芯片推理性能超过英伟达！GPT参与研发",
+          "url": "https://www.qbitai.com/2026/12/517511.html",
+          "thumbnail": "",
+          "summary": "“每瓦吞吐量就是收入。”\n\n                    \n                    \t\n                         鱼羊",
+          "tags": [
+            "AI",
+            "ChatGPT"
+          ],
+          "publishedAt": null,
+          "publishedAtRelative": ""
+        },
+        {
+          "id": "qbitai-006",
+          "title": "别再死磕参数规模了！FaceMind钱金阳：大模型Scaling正转向计算深度 | MEET2027",
+          "url": "https://www.qbitai.com/2026/12/517503.html",
+          "thumbnail": "",
+          "summary": "重塑算力分配\n\n                    \n                    \t\n                         Jay",
+          "tags": [
+            "设计",
+            "AI"
+          ],
+          "publishedAt": null,
+          "publishedAtRelative": ""
+        },
+        {
+          "id": "qbitai-007",
           "title": "物理AI撞墙？群核用机器狗+3D高斯爆改数据流水线，硅谷巨头排队上车",
           "url": "https://www.qbitai.com/2026/12/517395.html",
           "thumbnail": "",
@@ -1019,7 +1085,7 @@
           "publishedAtRelative": ""
         },
         {
-          "id": "qbitai-003",
+          "id": "qbitai-008",
           "title": "国产超节点，“旗舰”来了！",
           "url": "https://www.qbitai.com/2026/12/517388.html",
           "thumbnail": "",
@@ -1032,7 +1098,7 @@
           "publishedAtRelative": ""
         },
         {
-          "id": "qbitai-004",
+          "id": "qbitai-009",
           "title": "阿里发布世界模型HappyOyster 1.5：新增实时文本指令控制，画面1秒响应",
           "url": "https://www.qbitai.com/2026/12/517377.html",
           "thumbnail": "",
@@ -1045,75 +1111,13 @@
           "publishedAtRelative": ""
         },
         {
-          "id": "qbitai-005",
+          "id": "qbitai-010",
           "title": "倒反天罡！纯仿真训练效果逼近遥操，整套训练系统开源了",
           "url": "https://www.qbitai.com/2026/12/517350.html",
           "thumbnail": "",
           "summary": "林方舟",
           "tags": [
             "设计",
-            "AI"
-          ],
-          "publishedAt": null,
-          "publishedAtRelative": ""
-        },
-        {
-          "id": "qbitai-006",
-          "title": "正行创新开源Lento 1.0，真机端到端闭环决策比GPT-6 Astra快12.5倍",
-          "url": "https://www.qbitai.com/2026/12/517336.html",
-          "thumbnail": "",
-          "summary": "真机闭环决策迈入亚秒级\n\n                    \n                    \t\n                         量子位",
-          "tags": [
-            "ChatGPT"
-          ],
-          "publishedAt": null,
-          "publishedAtRelative": ""
-        },
-        {
-          "id": "qbitai-007",
-          "title": "成立仅两个月，斩获双项第一！逻辑起源登顶RoboDojo「珠峰」",
-          "url": "https://www.qbitai.com/2026/12/517316.html",
-          "thumbnail": "",
-          "summary": "刚官宣超亿元融资就交卷\n\n                    \n                    \t\n                         邓思邈",
-          "tags": [
-            "设计",
-            "AI"
-          ],
-          "publishedAt": null,
-          "publishedAtRelative": ""
-        },
-        {
-          "id": "qbitai-008",
-          "title": "从云端到终端，Soul、华为云、元汐联合打造AI硬件新方案",
-          "url": "https://www.qbitai.com/2026/12/517305.html",
-          "thumbnail": "",
-          "summary": "给出AI走出手机的新方向\n\n                    \n                    \t\n                         量子位",
-          "tags": [
-            "AI"
-          ],
-          "publishedAt": null,
-          "publishedAtRelative": ""
-        },
-        {
-          "id": "qbitai-009",
-          "title": "AI Coding新基准！清华、北大、同济、UNSW、厦大、自动化所联合发布首个参数化三维资产生成评测榜单",
-          "url": "https://www.qbitai.com/2026/12/517293.html",
-          "thumbnail": "",
-          "summary": "Param3DBench：面向编程智能体的参数化三维资产评测体系\n\n                    \n                    \t\n                         量子位",
-          "tags": [
-            "AI",
-            "生成式"
-          ],
-          "publishedAt": null,
-          "publishedAtRelative": ""
-        },
-        {
-          "id": "qbitai-010",
-          "title": "AI视频年终战可灵扔了个王炸！一个Preview干到SOTA，45秒一镜到底，高难度打斗戏全拿捏",
-          "url": "https://www.qbitai.com/2026/12/517263.html",
-          "thumbnail": "",
-          "summary": "AI动作戏迈入专业影视级\n\n                    \n                    \t\n                         梦瑶",
-          "tags": [
             "AI"
           ],
           "publishedAt": null,
@@ -1125,134 +1129,133 @@
       "source": "techcrunch",
       "sourceName": "TechCrunch AI",
       "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/",
-      "updatedAt": "2026-12-15T12:29:38.801Z",
+      "updatedAt": "2026-12-16T07:38:50.047Z",
       "updatedAtRelative": "刚刚",
       "items": [
         {
           "id": "techcrunch-001",
-          "title": "Claude now lets you create widgets on iOS and Android",
-          "url": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/",
+          "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
+          "url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
           "thumbnail": "",
-          "summary": "Claude now lets you create widgets on iOS and Android",
-          "tags": [
-            "生成式",
-            "Claude"
-          ],
-          "publishedAt": "2026-12-15T12:24:20.000Z",
-          "publishedAtRelative": "5分钟前"
-        },
-        {
-          "id": "techcrunch-002",
-          "title": "Neuralwatt says it can double inference capacity without new power plants — here’s how",
-          "url": "https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how/",
-          "thumbnail": "",
-          "summary": "Neuralwatt says it can double inference capacity without new power plants — here’s how",
+          "summary": "Meta brings Muse to India after forcing Instinct off WhatsApp",
           "tags": [
             "设计",
             "AI"
           ],
-          "publishedAt": "2026-12-15T12:00:00.000Z",
-          "publishedAtRelative": "29分钟前"
+          "publishedAt": "2026-12-16T03:42:00.000Z",
+          "publishedAtRelative": "3小时前"
+        },
+        {
+          "id": "techcrunch-002",
+          "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
+          "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
+          "thumbnail": "",
+          "summary": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
+          "tags": [
+            "AI"
+          ],
+          "publishedAt": "2026-12-15T23:48:41.000Z",
+          "publishedAtRelative": "7小时前"
         },
         {
           "id": "techcrunch-003",
-          "title": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build-out",
-          "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
+          "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
+          "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
           "thumbnail": "",
-          "summary": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build-out",
-          "tags": [
-            "AI"
-          ],
-          "publishedAt": "2026-12-15T00:46:47.000Z",
-          "publishedAtRelative": "11小时前"
-        },
-        {
-          "id": "techcrunch-004",
-          "title": "Perplexity raises at $35B valuation with participation from Nvidia",
-          "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
-          "thumbnail": "",
-          "summary": "Perplexity raises at $35B valuation with participation from Nvidia",
-          "tags": [
-            "AI"
-          ],
-          "publishedAt": "2026-12-14T20:41:52.000Z",
-          "publishedAtRelative": "15小时前"
-        },
-        {
-          "id": "techcrunch-005",
-          "title": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
-          "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
-          "thumbnail": "",
-          "summary": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
+          "summary": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
           "tags": [
             "AI",
             "ChatGPT"
           ],
-          "publishedAt": "2026-12-14T19:38:11.000Z",
-          "publishedAtRelative": "16小时前"
+          "publishedAt": "2026-12-15T23:35:00.000Z",
+          "publishedAtRelative": "8小时前"
+        },
+        {
+          "id": "techcrunch-004",
+          "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
+          "url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
+          "thumbnail": "",
+          "summary": "Nvidia is latest to challenge Jev with its first open weight decision model",
+          "tags": [
+            "设计",
+            "AI"
+          ],
+          "publishedAt": "2026-12-15T21:34:10.000Z",
+          "publishedAtRelative": "10小时前"
+        },
+        {
+          "id": "techcrunch-005",
+          "title": "A new kind of cyberattack is targeting coding agents",
+          "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
+          "thumbnail": "",
+          "summary": "A new kind of cyberattack is targeting coding agents",
+          "tags": [
+            "设计",
+            "AI"
+          ],
+          "publishedAt": "2026-12-15T20:49:47.000Z",
+          "publishedAtRelative": "10小时前"
         },
         {
           "id": "techcrunch-006",
-          "title": "Apple says Siri Recap and Live Rewind won’t ship with its latest software update",
-          "url": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/",
+          "title": "Will a cuter robot get physical AI into homes faster?",
+          "url": "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/",
           "thumbnail": "",
-          "summary": "Apple says Siri Recap and Live Rewind won’t ship with its latest software update",
+          "summary": "Will a cuter robot get physical AI into homes faster?",
           "tags": [
-            "设计",
             "AI"
           ],
-          "publishedAt": "2026-12-14T19:32:28.000Z",
-          "publishedAtRelative": "16小时前"
+          "publishedAt": "2026-12-15T20:28:45.000Z",
+          "publishedAtRelative": "11小时前"
         },
         {
           "id": "techcrunch-007",
-          "title": "Kara raises $8.2M to cool AI chips with lab-grown diamonds",
-          "url": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/",
+          "title": "AI agents are running into a busywork problem",
+          "url": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/",
           "thumbnail": "",
-          "summary": "Kara raises $8.2M to cool AI chips with lab-grown diamonds",
+          "summary": "AI agents are running into a busywork problem",
           "tags": [
             "AI"
           ],
-          "publishedAt": "2026-12-14T17:00:00.000Z",
-          "publishedAtRelative": "19小时前"
+          "publishedAt": "2026-12-15T19:48:51.000Z",
+          "publishedAtRelative": "11小时前"
         },
         {
           "id": "techcrunch-008",
-          "title": "Google’s new Gemini agent takes on Muse and Instinct",
-          "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
+          "title": "Nvidia reportedly pauses AI chip shipments to China",
+          "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
           "thumbnail": "",
-          "summary": "Google’s new Gemini agent takes on Muse and Instinct",
+          "summary": "Nvidia reportedly pauses AI chip shipments to China",
           "tags": [
-            "Gemini"
+            "AI"
           ],
-          "publishedAt": "2026-12-14T17:00:00.000Z",
-          "publishedAtRelative": "19小时前"
+          "publishedAt": "2026-12-15T15:11:14.000Z",
+          "publishedAtRelative": "16小时前"
         },
         {
           "id": "techcrunch-009",
-          "title": "In 2027, Apple could launch smart glasses and so many iPhones",
-          "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
+          "title": "Freebuff raises $15M as it bets ads can pay for free AI tools",
+          "url": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
           "thumbnail": "",
-          "summary": "In 2027, Apple could launch smart glasses and so many iPhones",
+          "summary": "Freebuff raises $15M as it bets ads can pay for free AI tools",
           "tags": [
-            "设计",
-            "AI"
+            "AI",
+            "工具"
           ],
-          "publishedAt": "2026-12-13T21:51:05.000Z",
-          "publishedAtRelative": "1天前"
+          "publishedAt": "2026-12-15T14:00:00.000Z",
+          "publishedAtRelative": "17小时前"
         },
         {
           "id": "techcrunch-010",
-          "title": "Claude users’ biggest request is AI safety",
-          "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+          "title": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
+          "url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
           "thumbnail": "",
-          "summary": "Claude users’ biggest request is AI safety",
+          "summary": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
           "tags": [
-            "AI",
-            "Claude"
+            "AI"
           ],
-          "publishedAt": "2026-12-13T19:33:17.000Z",
-          "publishedAtRelative": "1天前"
+          "publishedAt": "2026-12-15T12:41:58.000Z",
+          "publishedAtRelative": "18小时前"
         }
       ]
     },
@@ -1260,7 +1263,7 @@
       "source": "googledeepmind",
       "sourceName": "Google DeepMind",
       "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/",
-      "updatedAt": "2026-12-15T12:29:41.084Z",
+      "updatedAt": "2026-12-16T07:38:52.651Z",
       "updatedAtRelative": "刚刚",
       "items": []
     }
